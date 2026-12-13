@@ -1,21 +1,39 @@
 import SwiftUI
-import SwiftData
 
-/// Temporary root used while the feature screens are being built.
+/// Main navigation: Home · History · Manage.
 struct RootView: View {
-    @Query private var activities: [Activity]
+    @Environment(AppCoordinator.self) private var coordinator
 
     var body: some View {
-        VStack(spacing: AppSpacing.l) {
-            AppLogo()
-            Text("Less Thinking. More Living!")
-                .font(AppTypography.headline)
-                .foregroundStyle(AppColors.secondary)
-            Text("\(activities.count) activities ready")
-                .font(AppTypography.body)
-                .foregroundStyle(AppColors.textMuted)
+        @Bindable var coordinator = coordinator
+        NavigationStack(path: $coordinator.homePath) {
+            HomeView()
+                .navigationDestination(for: AppCoordinator.Route.self) { route in
+                    RouteDestination(route: route, context: .home)
+                }
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .appBackground()
+    }
+}
+
+/// Where each navigation route leads.
+struct RouteDestination: View {
+    enum Context {
+        case home
+        case history
+    }
+
+    let route: AppCoordinator.Route
+    let context: Context
+
+    var body: some View {
+        switch route {
+        case .wheel(let mode):
+            Text("\(mode.emoji) The \(mode.title) wheel arrives in feature/wheel-engine")
+                .font(AppTypography.headline)
+                .padding()
+        case .result(let item, _), .details(let item, _):
+            Text(item.displayTitle)
+                .font(AppTypography.title)
+        }
     }
 }
