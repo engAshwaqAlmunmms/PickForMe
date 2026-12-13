@@ -28,9 +28,7 @@ struct RouteDestination: View {
     var body: some View {
         switch route {
         case .wheel(let mode):
-            Text("\(mode.emoji) The \(mode.title) wheel arrives in feature/wheel-engine")
-                .font(AppTypography.headline)
-                .padding()
+            WheelView(mode: mode)
         case .result(let item, _), .details(let item, _):
             Text(item.displayTitle)
                 .font(AppTypography.title)
