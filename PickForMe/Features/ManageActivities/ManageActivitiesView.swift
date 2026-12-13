@@ -7,6 +7,7 @@ struct ManageActivitiesView: View {
     @Query(sort: \Activity.title) private var activities: [Activity]
     @AppStorage(SpinFeedback.soundEnabledKey) private var soundEnabled = true
     @AppStorage(AppSettings.endlessIdeasKey) private var endlessIdeas = true
+    @AppStorage(AppAppearance.storageKey) private var appearance: AppAppearance = .system
 
     @State private var viewModel: ManageActivitiesViewModel
     @State private var showRestoreConfirmation = false
@@ -148,13 +149,20 @@ struct ManageActivitiesView: View {
                 Label("Spin sounds", systemImage: soundEnabled ? "speaker.wave.2.fill" : "speaker.slash.fill")
             }
             .tint(AppColors.primary)
+            Picker(selection: $appearance) {
+                ForEach(AppAppearance.allCases) { option in
+                    Label(option.title, systemImage: option.symbol).tag(option)
+                }
+            } label: {
+                Label("Appearance", systemImage: "paintpalette.fill")
+            }
             Button {
                 showRestoreConfirmation = true
             } label: {
                 Label("Restore default activities", systemImage: "arrow.counterclockwise")
             }
         } header: {
-            Text("Wheel Settings")
+            Text("Settings")
                 .font(AppTypography.headline)
                 .foregroundStyle(AppColors.secondary)
                 .textCase(nil)

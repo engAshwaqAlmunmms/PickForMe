@@ -5,6 +5,7 @@ import SwiftData
 struct PickForMeApp: App {
     private let container: ModelContainer
     @State private var coordinator = AppCoordinator()
+    @AppStorage(AppAppearance.storageKey) private var appearance: AppAppearance = .system
 
     init() {
         let isUITesting = ProcessInfo.processInfo.arguments.contains("-uiTesting")
@@ -16,6 +17,7 @@ struct PickForMeApp: App {
             RootView()
                 .environment(coordinator)
                 .tint(AppColors.primary)
+                .preferredColorScheme(appearance.colorScheme)
         }
         .modelContainer(container)
     }

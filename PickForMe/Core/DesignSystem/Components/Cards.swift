@@ -10,7 +10,7 @@ struct CardBackground: ViewModifier {
             .background(
                 RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
                     .fill(fill)
-                    .shadow(color: AppColors.text.opacity(0.08), radius: 12, y: 6)
+                    .shadow(color: AppColors.shadow.opacity(0.08), radius: 12, y: 6)
             )
     }
 }
@@ -38,7 +38,7 @@ struct Chip: View {
             Text(text)
         }
         .font(AppTypography.caption)
-        .foregroundStyle(color == AppColors.yellow ? AppColors.text : .white)
+        .foregroundStyle(color == AppColors.yellow ? AppColors.ink : .white)
         .padding(.horizontal, 10)
         .padding(.vertical, 6)
         .background(Capsule().fill(color))
