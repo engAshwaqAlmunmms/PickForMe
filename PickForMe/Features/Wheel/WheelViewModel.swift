@@ -90,10 +90,12 @@ final class WheelViewModel {
         var keeping: [ActivityItem] = []
         if keepingCurrent {
             let latest = Dictionary(library.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
-            keeping = deck.compactMap { item in
+            keeping = deck.compactMap { item -> ActivityItem? in
                 switch item.source {
-                case .library(let id): latest[id] // nil if deleted or disabled
-                case .generated: item
+                case .library(let id):
+                    return latest[id] // nil if deleted or disabled
+                case .generated:
+                    return item
                 }
             }
         }
