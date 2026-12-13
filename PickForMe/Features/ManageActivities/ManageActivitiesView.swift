@@ -21,7 +21,7 @@ struct ManageActivitiesView: View {
             content
                 .navigationTitle("Manage")
                 .searchable(text: $viewModel.searchText, prompt: "Search activities")
-                .toolbar { toolbar }
+                .toolbar { toolbarItems }
                 .sheet(isPresented: $viewModel.isAdding) {
                     AddActivityView(activity: nil, defaultCategory: defaultCategory)
                 }
@@ -154,7 +154,7 @@ struct ManageActivitiesView: View {
     }
 
     @ToolbarContentBuilder
-    private var toolbar: some ToolbarContent {
+    private var toolbarItems: some ToolbarContent {
         if presentedAsSheet {
             ToolbarItem(placement: .cancellationAction) {
                 Button("Done") { dismiss() }
