@@ -6,11 +6,19 @@ struct RootView: View {
 
     var body: some View {
         @Bindable var coordinator = coordinator
-        NavigationStack(path: $coordinator.homePath) {
-            HomeView()
-                .navigationDestination(for: AppCoordinator.Route.self) { route in
-                    RouteDestination(route: route, context: .home)
-                }
+        TabView(selection: $coordinator.selectedTab) {
+            NavigationStack(path: $coordinator.homePath) {
+                HomeView()
+                    .navigationDestination(for: AppCoordinator.Route.self) { route in
+                        RouteDestination(route: route, context: .home)
+                    }
+            }
+            .tabItem { Label("Home", systemImage: "house.fill") }
+            .tag(AppCoordinator.Tab.home)
+
+            HistoryView()
+                .tabItem { Label("History", systemImage: "clock.fill") }
+                .tag(AppCoordinator.Tab.history)
         }
     }
 }
