@@ -1,0 +1,154 @@
+# Title|Emoji|Minutes|Difficulty(e/m/c)|Description|Steps separated by ;|Required items separated by ,
+Bake Something|🍪|45|e|Warm cookies fresh from your own oven.|Choose your favorite recipe;Prepare the ingredients;Mix everything together;Bake and enjoy!|Flour,Butter,Sugar,Chocolate Chips
+Movie Night|🍿|120|e|Tonight is for popcorn and a good movie.|Choose your movie;Prepare your favorite snacks;Get comfortable and enjoy!|Popcorn,Blanket
+Make Pancakes|🥞|30|e|Fluffy stacks with all the toppings you love.|Whisk the batter;Heat a lightly buttered pan;Flip when bubbles appear;Stack and add toppings|Flour,Eggs,Milk,Syrup
+Paint Something|🎨|30|e|No talent needed, just colors and a free mind.|Pick a simple subject;Lay out paper and colors;Paint without judging;Sign your masterpiece|Paper,Paints,Brushes
+Self Care Night|🧴|45|e|Slow down and treat yourself kindly.|Put on calm music;Do a face mask or skincare routine;Make a warm drink;Rest without your phone|Face mask,Candle
+Rearrange Your Room|🪴|30|m|A fresh layout makes the room feel new.|Clear the floor;Try one new furniture position;Move the decor around;Enjoy your new space|
+Create a Playlist|🎵|20|e|Build the soundtrack of your current mood.|Pick a theme or mood;Add at least 15 songs;Give it a fun name and cover;Play it from the top|
+Karaoke Night|🎤|30|e|Sing loud, sing proud, nobody is judging.|Pick five songs you love;Pull up lyric videos;Grab a hairbrush microphone;Perform like a star|
+DIY Something|✂️|45|m|Turn simple supplies into something useful.|Find a quick DIY idea;Gather supplies around the house;Follow the steps;Show off your creation|Scissors,Glue
+Try a New Hairstyle|💇‍♀️|20|e|Experiment with a look you have never tried.|Find a tutorial you like;Prep your hair tools;Follow along slowly;Snap a picture of the result|Hair ties,Comb
+Organize Your Photos|📸|30|e|Rediscover memories hiding in your camera roll.|Delete blurry duplicates;Create albums by theme;Pick your top 10 favorites;Share one with a friend|
+Board Game Night|🎲|60|e|Bring out the games and some friendly rivalry.|Choose a game;Invite family or friends;Set up snacks;Play and crown a winner|Board game
+Make a Vision Board|✨|45|m|Picture the life you are building.|Write down your goals;Collect images and words;Arrange them on a board;Hang it where you will see it|Magazines,Glue,Board
+Read a Book|📖|30|e|Escape into a story for a while.|Pick a book;Find a cozy corner;Silence notifications;Read at least one chapter|Book
+Indoor Picnic|🧺|45|e|A picnic vibe without leaving home.|Spread a blanket on the floor;Prepare finger foods;Add music and lights;Enjoy your picnic|Blanket,Snacks
+Learn a Dance|💃|30|m|Learn a fun routine one step at a time.|Pick a beginner tutorial;Practice each eight-count slowly;Put it all together;Record your final run|
+Do a Puzzle|🧩|45|m|A calm challenge for your brain.|Find a puzzle;Sort edge pieces first;Group pieces by color;Finish a section at a time|Puzzle
+Write a Letter|💌|20|e|Words on paper mean more than a text.|Choose someone special;Write what you appreciate about them;Decorate the envelope;Send or hand-deliver it|Paper,Pen
+Try a New Makeup Look|💄|30|e|Play with colors and have fun.|Pick an inspiration look;Lay out your products;Follow along step by step;Take a selfie|Makeup
+Make Homemade Pizza|🍕|45|m|Build the pizza of your dreams.|Prepare or buy dough;Spread sauce and toppings;Bake until golden;Slice and share|Dough,Tomato sauce,Cheese
+Digital Detox|📵|60|m|One hour of real life, no screens.|Put your phone in another room;Choose an offline activity;Notice how you feel;Write down one thought|
+Try Origami|🦢|20|m|Fold a simple sheet into art.|Find a beginner model;Use a square sheet;Fold carefully along creases;Display your creation|Square paper
+Call an Old Friend|📞|15|e|Reconnect with someone you miss.|Pick a friend you have not talked to lately;Send a quick hello;Call and catch up;Plan your next chat|
+Make a Dessert|🍰|45|m|Something sweet made by you.|Pick a dessert recipe;Prepare the ingredients;Follow the steps;Plate it nicely and enjoy|
+Decorate Your Desk|🖇️|30|e|Make your workspace a happy place.|Clear the clutter;Add one plant or photo;Organize your supplies;Add a little color|
+Learn Something New|🧠|30|e|Feed your curiosity with a mini lesson.|Pick a topic you know nothing about;Watch or read a short lesson;Write three things you learned;Tell someone about it|
+Indoor Workout|🏋️|30|m|Get moving right in your living room.|Pick a 20-minute routine;Warm up for 5 minutes;Complete the workout;Stretch and hydrate|Water bottle
+Try Journaling|📓|20|e|Get your thoughts out of your head.|Find a quiet spot;Answer: how do I feel today?;Write freely for 10 minutes;Note one thing you are grateful for|Notebook,Pen
+Make Your Own Coffee|☕|15|e|Become your own favorite barista.|Pick a drink to recreate;Brew your coffee;Froth or flavor your milk;Serve it in your best mug|Coffee,Milk
+Closet Refresh|👗|45|m|Clear out and rediscover your wardrobe.|Take everything out of one section;Sort into keep, donate and repair;Fold and organize;Style a new outfit|Bags
+Watch a Documentary|🎬|60|e|Learn something fascinating from your couch.|Pick a topic that interests you;Grab a snack;Watch with full attention;Share one surprising fact|
+Make a Photo Collage|🖼️|30|e|Turn favorite memories into one picture.|Choose 6 to 12 photos;Pick a collage app or print them;Arrange the layout;Save or hang it|
+Try a New Mocktail|🍹|15|e|A fancy drink with zero effort.|Pick a recipe;Mix juices and soda;Add ice and garnish;Serve in a pretty glass|Juice,Sparkling water,Ice
+Flower Arranging|💐|30|e|Bring a little nature indoors.|Get some flowers or greenery;Trim the stems at an angle;Arrange tall to short;Place in a sunny spot|Flowers,Vase
+Learn a Magic Trick|🎩|20|m|Amaze your family with a simple illusion.|Find a beginner card or coin trick;Practice the move slowly;Rehearse in a mirror;Perform for someone|Deck of cards
+Write a Bucket List|📝|20|e|Dream big and write it down.|List 20 things you want to try;Mark three for this year;Pick one first step;Keep the list somewhere visible|
+Make Homemade Ice Cream|🍨|45|m|Creamy and cool, made by you.|Whip cream and condensed milk;Fold in your flavor;Pour into a container;Freeze and scoop later|Cream,Condensed milk
+Try a New Craft|🧶|45|m|Learn a craft with your hands.|Pick a beginner craft;Gather the materials;Follow a tutorial;Finish one small piece|
+Plan Your Dream Trip|✈️|30|e|Travel there in your imagination first.|Pick a destination;List places to visit;Estimate a budget;Save inspiring photos|
+Have a Relaxing Night|🌙|60|e|Slow down and recharge for tomorrow.|Dim the lights;Take a warm shower;Make a calming tea;Go to bed early|Herbal tea
+Build a Blanket Fort|🏰|30|e|Childhood magic with pillows and blankets.|Gather blankets and pillows;Drape them over chairs;Add fairy lights;Hang out inside|Blankets,Pillows
+Have a Spa Day|🛁|60|e|Turn your bathroom into a spa.|Prepare towels and products;Light a candle;Do a hair and face mask;Relax with calm music|Face mask,Towels
+Start a Mini Herb Garden|🌿|30|m|Grow your own mint, basil or parsley.|Get small pots and soil;Plant seeds or cuttings;Place near a window;Water and label them|Pots,Soil,Seeds
+Make Sushi Rolls|🍣|60|c|Roll your own sushi at home.|Cook and season the rice;Prepare your fillings;Roll with a mat;Slice and serve|Rice,Nori,Fillings
+Paint Your Nails|💅|30|e|Try a fun color or nail art.|Clean and shape your nails;Apply base coat;Paint two thin coats;Add a design and top coat|Nail polish
+Learn a Card Game|🃏|30|e|Pick up a classic card game.|Choose a game like Baloot or Uno;Learn the rules;Play a practice round;Challenge someone|Deck of cards
+Write a Short Story|✍️|45|m|Create a world in a few pages.|Pick a character and a problem;Write the beginning;Add a twist;Finish with a surprising ending|
+Make a Scrapbook Page|📒|45|m|Save a memory in a creative way.|Pick a memory;Print photos or tickets;Decorate the page;Add a short caption|Paper,Glue,Stickers
+Try a Breathing Exercise|🫁|10|e|Calm your mind in minutes.|Sit comfortably;Breathe in for 4 counts;Hold for 4 and exhale for 6;Repeat for 5 minutes|
+Do a Yoga Session|🧘|30|e|Stretch, breathe and feel lighter.|Lay out a mat;Follow a beginner flow;Hold each pose gently;End lying down to relax|Yoga mat
+Bake Bread|🍞|120|c|Nothing smells better than fresh bread.|Mix and knead the dough;Let it rise;Shape and bake;Let it cool before slicing|Flour,Yeast,Salt
+Make Smoothie Bowls|🥣|20|e|A colorful bowl full of goodness.|Blend frozen fruit thick;Pour into a bowl;Add toppings in rows;Snap a photo then eat|Frozen fruit,Granola
+Learn to Draw Faces|🙂|30|m|Learn the basic proportions of a face.|Draw an oval guide;Mark the eye and nose lines;Sketch the features;Add shading|Pencil,Paper
+Host a Trivia Night|❓|60|e|Test your family's knowledge.|Prepare 20 questions;Split into teams;Keep score;Award a silly prize|
+Make Friendship Bracelets|📿|30|e|Tie colorful threads into gifts.|Pick three colors of thread;Learn a basic knot pattern;Braid to wrist length;Gift one to a friend|Embroidery thread
+Try Calligraphy|🖋️|30|m|Turn letters into art.|Learn basic strokes;Practice the alphabet;Write a favorite word;Frame your best piece|Brush pen,Paper
+Clean Out Your Phone|📱|20|e|A lighter, faster phone.|Delete unused apps;Clear old screenshots;Organize your home screen;Pick a new wallpaper|
+Have a Tea Party|🫖|45|e|Fancy tea and tiny treats.|Brew two kinds of tea;Prepare small snacks;Set a pretty table;Invite someone to join|Tea,Snacks
+Make Popsicles|🍡|20|e|Frozen fruity treats for later.|Blend fruit and juice;Pour into molds;Add sticks;Freeze for a few hours|Fruit,Juice,Molds
+Watch a Sunset From Home|🌇|20|e|Catch the sky changing colors.|Check the sunset time;Find a window or balcony;Bring a warm drink;Watch until the last light|
+Have a Themed Dinner|🍽️|90|m|Pick a country and cook its food.|Choose a country;Find one main and one dessert recipe;Cook together;Play that country's music|
+Learn Sign Language Basics|🤟|20|m|Learn to sign simple words.|Find a beginner lesson;Learn the alphabet;Practice ten common words;Sign your name|
+Do a Room Deep Clean|🧹|60|m|A clean room is a clear mind.|Open the windows;Dust from top to bottom;Vacuum and wipe surfaces;Add a fresh scent|Cleaning supplies
+Plan a Week of Meals|🥗|30|e|Make the week easier and healthier.|List seven dinners;Write a grocery list;Prep one ingredient now;Stick it on the fridge|
+Learn a Song on an Instrument|🎸|45|c|Play your first song.|Pick an instrument or app;Learn three basic chords;Practice a simple song;Play it start to finish|Instrument
+Make a Time Capsule|⏳|30|e|A message to your future self.|Write a letter to yourself;Add small keepsakes;Seal it in a box;Write the open date on it|Box,Paper
+Try Watercolor Painting|🖌️|45|m|Soft colors that blend like magic.|Wet the paper lightly;Drop colors in;Let them blend;Add details when dry|Watercolors,Paper
+Stargaze From Your Window|🔭|30|e|Find the brightest stars tonight.|Turn off the lights;Use a star app;Find three constellations;Make a wish|
+Make Lemonade|🍋|15|e|Fresh, sweet and sour.|Squeeze lemons;Mix with water and sugar;Add mint and ice;Serve chilled|Lemons,Sugar,Mint
+Have a Pajama Day|🩳|120|e|No plans, maximum comfort.|Put on your comfiest pajamas;Make a lazy breakfast;Watch or read something fun;Nap if you want|
+Write Your Goals for the Month|🎯|20|e|Small goals, big progress.|Write three goals;Break each into weekly steps;Schedule the first step;Celebrate when done|
+Try a New Podcast|🎧|30|e|Find a new voice to learn from.|Pick a topic;Find a highly rated show;Listen to one episode;Note one idea|
+Build Something With LEGO|🧱|45|e|Create anything with bricks.|Dump out your bricks;Pick a challenge;Build without instructions;Give your build a name|LEGO bricks
+Make Handmade Cards|🎴|30|e|A card made by hand feels special.|Fold cardstock;Decorate the front;Write a kind message;Save it for the right person|Cardstock,Markers
+Try a Home Escape Puzzle|🔐|60|c|Solve riddles to escape.|Find a printable escape game;Gather the players;Solve the puzzles in order;Beat the clock|Printer
+Learn to Juggle|🤹|20|m|Two balls, then three.|Start with one ball;Add a second ball;Practice the pattern;Try three|Three soft balls
+Make Fresh Juice|🧃|15|e|Fresh fruit, full of vitamins.|Pick your fruits;Wash and chop;Blend or juice;Pour over ice|Fruit
+Redecorate With Lights|💡|30|e|Light changes everything.|Get fairy lights or lamps;Find dark corners;Hang or place them;Turn off the big light|Fairy lights
+Do a Coloring Book Page|🖍️|30|e|Relaxing color therapy.|Pick a page;Choose a color palette;Color slowly;Display it|Coloring book,Pencils
+Learn Basic Coding|💻|45|m|Write your first lines of code.|Pick a beginner site;Learn print and variables;Write a tiny program;Run it|Computer
+Bake Cupcakes and Decorate|🧁|60|m|Tiny cakes, big creativity.|Bake simple cupcakes;Make frosting;Pipe and add sprinkles;Share them|Flour,Sugar,Frosting
+Make a Gratitude Jar|🫙|20|e|Collect happy moments.|Find a jar;Write ten good things on papers;Fold them in;Add one every day|Jar,Paper
+Learn a Language for 20 Minutes|🗣️|20|e|Small daily steps to a new language.|Pick a language;Open a learning app;Learn ten new words;Use one in a sentence|
+Create a Comic Strip|💬|45|m|Tell a story in four boxes.|Draw four panels;Create a character;Add a funny problem;Write speech bubbles|Paper,Pens
+Make Breakfast in Bed|🍳|30|e|Spoil yourself or someone else.|Make a simple breakfast;Set up a tray;Add a flower or note;Serve in bed|Tray
+Do a Plank Challenge|💪|10|m|How long can you hold?|Warm up;Hold a plank as long as you can;Rest and try again;Write your record|
+Make a Mood Board|🧷|30|e|Collect a vibe in pictures.|Pick a mood or season;Collect images online;Arrange on one canvas;Save it as a wallpaper|
+Try Mindful Eating|🍓|20|e|Taste food like it is the first time.|Pick a small snack;Look and smell it;Eat very slowly;Notice every flavor|
+Make a Family Recipe|👵|60|m|Cook a dish full of memories.|Ask a relative for a recipe;Gather the ingredients;Cook it together;Write the recipe down|
+Organize a Drawer|🗄️|15|e|One small win for order.|Empty one drawer;Toss what you do not need;Group similar things;Put back neatly|
+Have a Game Tournament|🎮|60|e|Video games with a bracket.|Pick a game;Make a bracket;Play the matches;Crown the champion|Game console
+Learn Chess Openings|♟️|30|m|Start every game stronger.|Set up the board;Learn one classic opening;Play it ten times;Play a real game|Chess set
+Make Candles|🕯️|60|c|Pour your own scented candle.|Melt wax gently;Add fragrance;Pour into a jar with a wick;Let it set overnight|Wax,Wick,Jar
+Read Poetry Aloud|📜|20|e|Give words a voice.|Pick a poetry book or site;Choose three poems;Read them out loud;Write a line of your own|
+Make a Fruit Platter|🍉|20|e|Turn fruit into art.|Pick colorful fruit;Cut into shapes;Arrange on a big plate;Share with family|Fruit
+Write a Thank You Note|🙏|10|e|Gratitude makes two people happy.|Think of someone who helped you;Write what they did;Say how it helped;Send it|
+Do a Stretching Routine|🤸|15|e|Loosen up tight muscles.|Start with your neck;Move to shoulders and back;Stretch your legs;Breathe deeply|
+Learn to Knit|🧶|60|c|Start your first scarf.|Get yarn and needles;Learn to cast on;Practice the knit stitch;Knit ten rows|Yarn,Knitting needles
+Make a Healthy Snack Box|🥕|20|e|Prep snacks for the week.|Wash and chop veggies;Portion nuts and fruit;Pack into boxes;Store in the fridge|Containers
+Dance Party for One|🪩|15|e|Turn up the music and move.|Pick upbeat songs;Clear some space;Dance like nobody is watching;Cool down with water|
+Try a Brain Game App|🧩|15|e|Quick puzzles for a sharp mind.|Download a puzzle app;Play three games;Beat your best score;Try a harder level|
+Make Homemade Pasta|🍝|60|c|Fresh pasta tastes amazing.|Mix flour and eggs;Knead the dough;Roll and cut thin;Boil for two minutes|Flour,Eggs
+Decorate a Tote Bag|👜|30|e|A bag that is truly yours.|Get a plain tote bag;Sketch a design;Paint with fabric paint;Let it dry|Tote bag,Fabric paint
+Rewatch a Childhood Cartoon|📺|30|e|A nostalgic trip back in time.|Pick a favorite cartoon;Make a childhood snack;Watch an episode;Share a memory|
+Learn Basic First Aid|🩹|30|m|A skill that can help someone.|Watch a trusted first aid video;Learn how to treat small cuts;Learn the emergency number;Check your first aid kit|
+Practice Photography at Home|📷|30|e|Find beauty in everyday objects.|Pick five objects;Find good window light;Try different angles;Edit your best shot|
+Make a Recipe Book|📚|45|e|Collect your favorite recipes.|Gather recipes you love;Write or print them;Group by meal type;Decorate the cover|Notebook
+Try Embroidery|🪡|45|m|Stitch a small design.|Draw a simple design on fabric;Put it in a hoop;Practice the backstitch;Finish the outline|Fabric,Hoop,Thread
+Rate Your Snacks|🍫|20|e|Become a snack critic.|Pick five snacks;Taste each one;Rate taste and crunch;Crown the winner|Snacks
+Write a Song|🎶|45|m|Put your feelings to music.|Pick a theme;Write a chorus first;Add two verses;Hum a melody|
+Make a Dream Room Plan|🛋️|30|e|Design your perfect room.|Measure your room;Collect inspiration pictures;Sketch the layout;List what to change first|
+Learn to Make Arabic Coffee|🫘|20|e|Master the classic gahwa.|Lightly roast or prepare coffee;Boil with cardamom;Let it settle;Serve with dates|Arabic coffee,Cardamom,Dates
+Try a Silent Hour|🤫|60|m|One hour of quiet focus.|Turn off sounds;Pick a calm activity;Stay silent for one hour;Notice how you feel|
+Make Shadow Puppets|🦊|15|e|Make animals with your hands.|Turn off the lights;Shine a flashlight on a wall;Learn three shapes;Tell a story|Flashlight
+Play Charades|🎭|30|e|Act it out, no talking.|Write movie or animal names;Split into teams;Act without words;Keep score|
+Start a Daily Habit|📅|10|e|Small steps, big change.|Pick one tiny habit;Attach it to something you already do;Do it today;Track it for a week|
+Make a Map of Your Dreams|🗺️|30|e|Places you want to see.|Print or draw a world map;Mark places you want to visit;Add pictures;Hang it up|Map,Markers
+Make Chocolate Covered Fruit|🍓|30|e|A simple fancy treat.|Melt chocolate;Dip strawberries or bananas;Add sprinkles;Chill until set|Chocolate,Fruit
+Learn Basic Sewing|🧵|30|m|Fix a button like a pro.|Thread a needle;Learn a running stitch;Sew on a button;Fix one piece of clothing|Needle,Thread
+Clean Up Your Inbox|📧|20|e|Inbox zero feels amazing.|Unsubscribe from junk;Delete old emails;Archive the rest;Make folders|
+Do a Room Tour Video|🎥|20|e|Show off your space.|Tidy up;Plan the route;Record smoothly;Add music|
+Create a Family Tree|🌳|45|m|Discover where you come from.|Ask relatives about names;Draw the tree;Add dates and photos;Share it with family|
+Learn Mental Math Tricks|🔢|20|m|Be fast with numbers.|Learn multiplying by 11;Learn quick percentages;Practice ten problems;Challenge someone|
+Make Rice Krispie Treats|🍬|20|e|Crunchy, gooey, easy.|Melt butter and marshmallows;Mix in the cereal;Press into a pan;Cut into squares|Cereal,Marshmallows,Butter
+Write Down Your Life Story|📖|45|m|The first chapter of your memoir.|Pick your earliest memory;Write about it in detail;Add how it shaped you;Save it in a folder|
+Play Would You Rather|🤔|20|e|Funny tough choices.|Write ten questions;Take turns answering;Explain your choices;Laugh a lot|
+Make a Cozy Reading Nook|🛋️|30|e|Build a corner made for books.|Pick a corner;Add pillows and a blanket;Add a lamp;Stack books nearby|Pillows,Lamp
+Learn About Space|🪐|30|e|Explore the universe from your couch.|Pick a planet;Watch a short video;Learn five facts;Find it in the sky tonight|
+Make Tie-Dye Shirts|👕|60|m|Swirls of bright color.|Twist a white shirt;Apply dye;Wrap and wait;Rinse and reveal|White shirt,Fabric dye
+Have a Memory Lane Night|🎞️|45|e|Look back at good times.|Find old photos or videos;Watch them together;Share stories;Pick a favorite|
+Make Granola|🥜|40|e|Crunchy and better than store-bought.|Mix oats, nuts and honey;Spread on a tray;Bake until golden;Store in a jar|Oats,Nuts,Honey
+Try Speed Cleaning|⏱️|15|e|Set a timer and race it.|Set a 15-minute timer;Clean one room fast;Put on upbeat music;Stop when time is up|
+Design Your Own T-Shirt|🎽|30|e|Wear your own art.|Sketch ideas;Pick colors;Draw the final design;Save it for printing|Paper,Markers
+Make a Birthday Calendar|🎂|20|e|Never forget a birthday again.|List friends and family;Add birthdays to a calendar;Set reminders;Decorate it|
+Play a Memory Game|🧠|20|e|Train your memory.|Lay out cards face down;Flip two at a time;Find matching pairs;Beat your time|Cards
+Learn Basic Photoshop|🖥️|45|m|Edit like a designer.|Open a free editor;Learn layers;Remove a background;Make a fun edit|Computer
+Make Kunafa|🧀|60|m|A sweet Middle Eastern classic.|Prepare the dough with butter;Layer cheese or cream;Bake until golden;Pour syrup and serve|Kunafa dough,Cheese,Syrup
+Play Pictionary|✏️|30|e|Draw it, guess it.|Write words on papers;Split into teams;Draw without letters;Guess before the timer|Paper,Pen
+Have a No Spend Day|💰|120|m|Enjoy a day without buying anything.|Plan free activities;Remove shopping apps for the day;Cook from what you have;Note how much you saved|
+Make a Personal Website Plan|🌐|30|m|Plan your corner of the internet.|Decide what it is for;Sketch the pages;Write a short bio;Pick a name|
+Learn Bird Calls|🐦|20|e|Recognize the birds around you.|Find a bird sounds app;Learn three common calls;Listen at the window;Record what you hear|
+Make Stuffed Dates|🌴|20|e|A simple, elegant treat.|Pit the dates;Fill with nuts or cream;Dip in chocolate if you like;Arrange on a plate|Dates,Nuts
+Teach Someone a Skill|👩‍🏫|30|e|Teaching is learning twice.|Pick something you are good at;Plan a mini lesson;Teach a friend or family member;Ask how it went|
+Do a Puzzle Box Challenge|🎁|30|m|Hide a gift inside riddles.|Pick a small gift;Write three riddles;Hide clues around the house;Watch someone solve it|
+Make a Cozy Hot Chocolate|🍫|15|e|The coziest drink there is.|Heat milk;Melt in chocolate;Top with marshmallows;Sip under a blanket|Milk,Chocolate
+Practice Public Speaking|🎙️|20|m|Gain confidence with your voice.|Pick a topic you love;Prepare a 2-minute talk;Record yourself;Watch and improve|
+Make an Herbal Tea Blend|🍵|20|e|Your own signature tea.|Gather mint, chamomile or sage;Mix in a jar;Brew a cup;Name your blend|Dried herbs,Jar
+Have a Quiet Art Hour|🖼️|60|e|Art with no rules.|Gather any art supplies;Play calm music;Create freely for an hour;Keep your favorite piece|
+Make a Balcony Garden Corner|🪴|45|m|Turn a small corner green.|Pick a sunny corner;Add pots and plants;Place a small seat;Water and enjoy|Plants,Pots
+Try a Cold Brew Coffee|🧊|15|e|Smooth coffee for tomorrow.|Mix coarse coffee with cold water;Leave it in the fridge overnight;Strain in the morning;Serve over ice|Coffee,Jar
+Build a Paper Airplane Contest|✈️|20|e|Whose plane flies the farthest?|Fold three different designs;Mark a start line;Throw each plane;Measure the winner|Paper
+Learn Five Arabic Proverbs|📜|20|e|Wisdom in a few words.|Find five proverbs;Learn what each means;Write them nicely;Use one today|
+Make a Cozy Soup|🍲|45|m|A warm bowl of comfort.|Chop vegetables;Simmer with broth;Season to taste;Serve with bread|Vegetables,Broth
