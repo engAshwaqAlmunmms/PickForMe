@@ -19,6 +19,10 @@ struct RootView: View {
             HistoryView()
                 .tabItem { Label("History", systemImage: "clock.fill") }
                 .tag(AppCoordinator.Tab.history)
+
+            ManageActivitiesView()
+                .tabItem { Label("Manage", systemImage: "slider.horizontal.3") }
+                .tag(AppCoordinator.Tab.manage)
         }
     }
 }
