@@ -68,7 +68,7 @@ struct ResultView: View {
                 Chip(text: item.difficulty.title, color: AppColors.color(for: item.difficulty))
             }
             if item.isGenerated {
-                Chip(text: "Fresh idea", emoji: "✨", color: AppColors.purple)
+                Chip(text: String(localized: "Fresh idea"), emoji: "✨", color: AppColors.purple)
             }
         }
         .accessibilityElement(children: .combine)

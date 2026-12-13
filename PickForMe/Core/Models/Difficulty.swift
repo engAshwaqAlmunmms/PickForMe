@@ -9,9 +9,9 @@ enum Difficulty: String, Codable, CaseIterable, Identifiable, Hashable {
 
     var title: String {
         switch self {
-        case .easy: "Easy"
-        case .medium: "Medium"
-        case .challenging: "Challenging"
+        case .easy: String(localized: "Easy")
+        case .medium: String(localized: "Medium")
+        case .challenging: String(localized: "Challenging")
         }
     }
 

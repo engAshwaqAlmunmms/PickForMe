@@ -4,6 +4,7 @@ import SwiftData
 struct ManageActivitiesView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.openURL) private var openURL
     @Query(sort: \Activity.title) private var activities: [Activity]
     @AppStorage(SpinFeedback.soundEnabledKey) private var soundEnabled = true
     @AppStorage(AppSettings.endlessIdeasKey) private var endlessIdeas = true
@@ -31,7 +32,7 @@ struct ManageActivitiesView: View {
                     AddActivityView(activity: activity)
                 }
                 .alert(
-                    "Delete \(viewModel.pendingDeletion?.title ?? "activity")?",
+                    String(localized: "Delete \(viewModel.pendingDeletion?.item.title ?? "")?"),
                     isPresented: deletionBinding
                 ) {
                     Button("Delete", role: .destructive) { viewModel.confirmDeletion(context: modelContext) }
@@ -72,7 +73,7 @@ struct ManageActivitiesView: View {
             List {
                 Section {
                     Picker("Category", selection: $viewModel.filter) {
-                        ForEach(ManageActivitiesViewModel.Filter.allCases) { Text($0.rawValue).tag($0) }
+                        ForEach(ManageActivitiesViewModel.Filter.allCases) { Text($0.title).tag($0) }
                     }
                     .pickerStyle(.segmented)
                     .listRowBackground(Color.clear)
@@ -128,8 +129,8 @@ struct ManageActivitiesView: View {
 
     private var summary: some View {
         HStack(spacing: AppSpacing.s) {
-            Chip(text: "\(viewModel.enabledCount(activities, category: .atHome)) on the wheel", emoji: "🏠", color: AppColors.hotPink)
-            Chip(text: "\(viewModel.enabledCount(activities, category: .goOut)) on the wheel", emoji: "🌎", color: AppColors.cyan)
+            Chip(text: String(localized: "\(viewModel.enabledCount(activities, category: .atHome)) on the wheel"), emoji: "🏠", color: AppColors.hotPink)
+            Chip(text: String(localized: "\(viewModel.enabledCount(activities, category: .goOut)) on the wheel"), emoji: "🌎", color: AppColors.cyan)
             Spacer(minLength: 0)
         }
     }
@@ -149,6 +150,19 @@ struct ManageActivitiesView: View {
                 Label("Spin sounds", systemImage: soundEnabled ? "speaker.wave.2.fill" : "speaker.slash.fill")
             }
             .tint(AppColors.primary)
+            Button {
+                openAppSettings()
+            } label: {
+                HStack {
+                    Label("Language", systemImage: "globe")
+                    Spacer()
+                    Text(AppLanguage.displayName)
+                        .foregroundStyle(AppColors.textMuted)
+                    Image(systemName: "arrow.up.forward.app")
+                        .foregroundStyle(AppColors.textMuted)
+                }
+            }
+            .accessibilityHint("Opens Settings, where you can choose the app language")
             Picker(selection: $appearance) {
                 ForEach(AppAppearance.allCases) { option in
                     Label(option.title, systemImage: option.symbol).tag(option)
@@ -205,6 +219,12 @@ struct ManageActivitiesView: View {
         }
     }
 
+    private func openAppSettings() {
+        if let url = URL(string: UIApplication.openSettingsURLString) {
+            openURL(url)
+        }
+    }
+
     private var deletionBinding: Binding<Bool> {
         Binding(
             get: { viewModel.pendingDeletion != nil },
@@ -226,12 +246,13 @@ struct ManageActivityRow: View {
     let onEdit: () -> Void
 
     var body: some View {
+        let item = activity.item
         HStack(spacing: AppSpacing.m) {
             Button(action: onEdit) {
                 HStack(spacing: AppSpacing.m) {
-                    EmojiBadge(emoji: activity.emoji, color: AppColors.color(for: activity.category), size: 46)
+                    EmojiBadge(emoji: item.emoji, color: AppColors.color(for: item.category), size: 46)
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(activity.title)
+                        Text(item.title)
                             .font(AppTypography.headline)
                             .foregroundStyle(AppColors.text)
                             .lineLimit(2)
@@ -255,7 +276,7 @@ struct ManageActivityRow: View {
             Toggle("On the wheel", isOn: $activity.isEnabled)
                 .labelsHidden()
                 .tint(AppColors.green)
-                .accessibilityLabel("\(activity.title) on the wheel")
+                .accessibilityLabel("\(item.title) on the wheel")
         }
         .padding(AppSpacing.m)
         .card(cornerRadius: AppSpacing.cornerSmall)

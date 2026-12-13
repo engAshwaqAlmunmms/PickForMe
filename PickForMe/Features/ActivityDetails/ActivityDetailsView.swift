@@ -76,7 +76,7 @@ struct ActivityDetailsView: View {
         }
     }
 
-    private func fact(title: String, value: String, emoji: String, color: Color) -> some View {
+    private func fact(title: LocalizedStringKey, value: String, emoji: String, color: Color) -> some View {
         VStack(spacing: 4) {
             Text(emoji).font(.title2)
             Text(title)

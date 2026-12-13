@@ -51,14 +51,16 @@ struct HistoryView: View {
             List {
                 Section {
                     Picker("Filter", selection: $viewModel.filter) {
-                        ForEach(HistoryViewModel.Filter.allCases) { Text($0.rawValue).tag($0) }
+                        ForEach(HistoryViewModel.Filter.allCases) { Text($0.title).tag($0) }
                     }
                     .pickerStyle(.segmented)
                     .listRowBackground(Color.clear)
                     .listRowInsets(EdgeInsets())
                 }
                 if sections.isEmpty {
-                    Text(viewModel.filter == .completed ? "Nothing completed yet. You've got this! 💪" : "Everything is done. Amazing! 🎉")
+                    Text(viewModel.filter == .completed
+                         ? LocalizedStringKey("Nothing completed yet. You've got this! 💪")
+                         : LocalizedStringKey("Everything is done. Amazing! 🎉"))
                         .font(AppTypography.body)
                         .foregroundStyle(AppColors.textMuted)
                         .frame(maxWidth: .infinity)

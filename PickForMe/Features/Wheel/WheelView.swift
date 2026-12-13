@@ -36,7 +36,7 @@ struct WheelView: View {
                     Image(systemName: soundEnabled ? "speaker.wave.2.fill" : "speaker.slash.fill")
                         .foregroundStyle(AppColors.secondary)
                 }
-                .accessibilityLabel(soundEnabled ? "Mute sounds" : "Unmute sounds")
+                .accessibilityLabel(soundEnabled ? Text("Mute sounds") : Text("Unmute sounds"))
             }
         }
         .navigationBarBackButtonHidden(viewModel.isSpinning)
@@ -106,7 +106,7 @@ struct WheelView: View {
         .disabled(!viewModel.canSpin)
         .opacity(viewModel.hasEnoughActivities ? 1 : 0)
         .accessibilityLabel("Spin the wheel")
-        .accessibilityHint(viewModel.isSpinning ? "The wheel is spinning" : "Picks a random activity")
+        .accessibilityHint(viewModel.isSpinning ? Text("The wheel is spinning") : Text("Picks a random activity"))
     }
 
     private var notEnoughActivities: some View {
@@ -167,7 +167,7 @@ struct WheelView: View {
 
     private var wheelAccessibilityLabel: String {
         let names = viewModel.deck.map(\.title).joined(separator: ", ")
-        return "Wheel with \(viewModel.deck.count) activities: \(names)"
+        return String(localized: "Wheel with \(viewModel.deck.count) activities: \(names)")
     }
 
     private func refreshDeck() {

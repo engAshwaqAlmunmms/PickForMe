@@ -21,7 +21,7 @@ struct AddActivityView: View {
     private var isEditing: Bool { activity != nil }
 
     private var existingTitles: Set<String> {
-        Set(allActivities.filter { $0.id != activity?.id }.map { $0.title.lowercased() })
+        Set(allActivities.filter { $0.id != activity?.id }.flatMap { [$0.title.lowercased(), $0.item.title.lowercased()] })
     }
 
     private var errors: [String] { draft.validationErrors(existingTitles: existingTitles) }
@@ -45,7 +45,7 @@ struct AddActivityView: View {
             }
             .scrollContentBackground(.hidden)
             .appBackground()
-            .navigationTitle(isEditing ? "Edit Activity" : "New Activity")
+            .navigationTitle(isEditing ? Text("Edit Activity") : Text("New Activity"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -64,7 +64,7 @@ struct AddActivityView: View {
             HStack(spacing: AppSpacing.m) {
                 EmojiBadge(emoji: draft.emoji.isEmpty ? "❔" : draft.emoji, color: AppColors.color(for: draft.category), size: 60)
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(draft.trimmedTitle.isEmpty ? "Your activity" : draft.trimmedTitle)
+                    Text(draft.trimmedTitle.isEmpty ? String(localized: "Your activity") : draft.trimmedTitle)
                         .font(AppTypography.title2)
                         .foregroundStyle(AppColors.text)
                     Text("\(draft.category.emoji) \(draft.category.title) · \(DurationText.short(draft.duration))")

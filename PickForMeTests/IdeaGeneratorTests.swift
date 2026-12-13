@@ -10,7 +10,7 @@ final class IdeaGeneratorTests: XCTestCase {
 
     func testIdeasMatchCategoryAndAreUnique() {
         var rng = SeededRandomNumberGenerator(seed: 11)
-        let ideas = IdeaGenerator().ideas(count: 50, category: .goOut, using: &rng)
+        let ideas = IdeaGenerator(language: AppLanguage.english).ideas(count: 50, category: .goOut, using: &rng)
         XCTAssertEqual(ideas.count, 50)
         XCTAssertTrue(ideas.allSatisfy { $0.category == .goOut && $0.isGenerated })
         XCTAssertEqual(Set(ideas.map(\.dedupeKey)).count, ideas.count)
@@ -19,12 +19,14 @@ final class IdeaGeneratorTests: XCTestCase {
     func testNoPlaceholderLeftBehind() {
         let generator = IdeaGenerator()
         for template in generator.templates {
-            for option in template.options {
-                let idea = template.makeIdea(option: option, twist: nil)
-                XCTAssertFalse(idea.title.contains("{x}"), idea.title)
-                XCTAssertFalse(idea.details.contains("{x}"), idea.details)
-                XCTAssertFalse(idea.instructions.joined().contains("{x}"), idea.title)
-                XCTAssertFalse(idea.emoji.isEmpty)
+            for index in template.options.indices {
+                for language in [AppLanguage.english, AppLanguage.arabic] {
+                    let idea = template.makeIdea(optionIndex: index, language: language)
+                    XCTAssertFalse(idea.title.contains("{x}"), idea.title)
+                    XCTAssertFalse(idea.details.contains("{x}"), idea.details)
+                    XCTAssertFalse(idea.instructions.joined().contains("{x}"), idea.title)
+                    XCTAssertFalse(idea.emoji.isEmpty)
+                }
             }
         }
     }
@@ -39,9 +41,12 @@ final class IdeaGeneratorTests: XCTestCase {
 
     func testSameTitleGivesSameStableID() {
         let template = IdeaGenerator().templates[0]
-        let a = template.makeIdea(option: template.options[0], twist: nil)
-        let b = template.makeIdea(option: template.options[0], twist: "Invite someone to join you.")
+        let a = template.makeIdea(optionIndex: 0)
+        let b = template.makeIdea(optionIndex: 0, twistIndex: 0)
+        let arabic = template.makeIdea(optionIndex: 0, language: AppLanguage.arabic)
         XCTAssertEqual(a.id, b.id)
+        XCTAssertEqual(a.id, arabic.id, "The same idea keeps its identity in every language")
+        XCTAssertNotEqual(a.title, arabic.title)
     }
 
     func testComposerMixesIdeasIntoTheWheel() {
@@ -68,5 +73,23 @@ final class IdeaGeneratorTests: XCTestCase {
         let library = (0..<30).map { ActivityItem(title: "Out \($0)", emoji: "🌎", details: "", category: .goOut, duration: 10, source: .library(UUID())) }
         let deck = DeckComposer().compose(mode: .goOut, library: library, using: &rng)
         XCTAssertFalse(deck.contains(where: \.isGenerated))
+    }
+
+    func testEveryTemplateHasAMatchingArabicTranslation() {
+        for template in IdeaLibrary.templates {
+            let arabic = IdeaLibrary.arabic[template.title]
+            XCTAssertNotNil(arabic, "Missing Arabic for \(template.title)")
+            XCTAssertEqual(arabic?.options.count, template.options.count, template.title)
+        }
+        XCTAssertEqual(IdeaLibrary.arabicTwists.count, IdeaLibrary.twists.count)
+    }
+
+    func testArabicIdeasAreWrittenInArabic() {
+        var rng = SeededRandomNumberGenerator(seed: 16)
+        let ideas = IdeaGenerator(language: AppLanguage.arabic).ideas(count: 20, category: .atHome, using: &rng)
+        XCTAssertEqual(ideas.count, 20)
+        for idea in ideas {
+            XCTAssertTrue(idea.title.unicodeScalars.contains { (0x0600...0x06FF).contains($0.value) }, idea.title)
+        }
     }
 }
