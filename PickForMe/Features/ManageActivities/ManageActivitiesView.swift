@@ -6,6 +6,7 @@ struct ManageActivitiesView: View {
     @Environment(\.dismiss) private var dismiss
     @Query(sort: \Activity.title) private var activities: [Activity]
     @AppStorage(SpinFeedback.soundEnabledKey) private var soundEnabled = true
+    @AppStorage(AppSettings.endlessIdeasKey) private var endlessIdeas = true
 
     @State private var viewModel: ManageActivitiesViewModel
     @State private var showRestoreConfirmation = false
@@ -134,6 +135,15 @@ struct ManageActivitiesView: View {
 
     private var settings: some View {
         Section {
+            Toggle(isOn: $endlessIdeas) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Label("Endless ideas ♾️", systemImage: "sparkles")
+                    Text("Mix fresh generated ideas into the wheel so it never runs out.")
+                        .font(AppTypography.caption)
+                        .foregroundStyle(AppColors.textMuted)
+                }
+            }
+            .tint(AppColors.primary)
             Toggle(isOn: $soundEnabled) {
                 Label("Spin sounds", systemImage: soundEnabled ? "speaker.wave.2.fill" : "speaker.slash.fill")
             }

@@ -8,8 +8,14 @@ import Foundation
 /// - Surprise Me gives both categories the same number of slots.
 /// - Activities that are already on the wheel (`keeping`) stay where they are, so editing
 ///   an activity updates the wheel without reshuffling it.
+/// - With an `IdeaGenerator`, about a quarter of the slots are brand-new generated ideas,
+///   and generated ideas also fill in whenever the library is too small.
 struct DeckComposer {
     var maxSegments: Int = 8
+    /// When set, generated ideas are mixed in and fill any gaps, so the wheel never runs dry.
+    var ideas: IdeaGenerator?
+    /// Share of each category's slots reserved for generated ideas when `ideas` is set.
+    var ideaShare: Double = 0.25
 
     func compose<R: RandomNumberGenerator>(
         mode: SpinMode,
@@ -31,7 +37,9 @@ struct DeckComposer {
 
         for (category, quota) in zip(categories, quotas) {
             let alreadyThere = kept.filter { $0.category == category }.count
-            var remaining = max(quota - alreadyThere, 0)
+            let open = max(quota - alreadyThere, 0)
+            let ideaSlots = ideas == nil ? 0 : min(Int((Double(quota) * ideaShare).rounded()), open)
+            var remaining = open - ideaSlots
             let pool = library.filter { $0.category == category }
             for item in Self.prioritized(pool, recentKeys: recentKeys, using: &rng) {
                 guard !used.contains(item.dedupeKey) else { continue }
@@ -41,6 +49,13 @@ struct DeckComposer {
                     remaining -= 1
                 } else {
                     leftovers.append(item)
+                }
+            }
+            if let ideas {
+                // Reserved idea slots, plus any slots the library could not fill.
+                let fresh = ideas.ideas(count: ideaSlots + remaining, category: category, excluding: used.union(recentKeys), using: &rng)
+                for idea in fresh where used.insert(idea.dedupeKey).inserted {
+                    added.append(idea)
                 }
             }
         }

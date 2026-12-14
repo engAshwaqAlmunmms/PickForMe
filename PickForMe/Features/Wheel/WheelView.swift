@@ -6,6 +6,7 @@ struct WheelView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @AppStorage(SpinFeedback.soundEnabledKey) private var soundEnabled = true
+    @AppStorage(AppSettings.endlessIdeasKey) private var endlessIdeas = true
 
     @Query(filter: #Predicate<Activity> { $0.isEnabled }, sort: \Activity.title) private var activities: [Activity]
     @Query(sort: \ActivityHistory.selectedAt, order: .reverse) private var history: [ActivityHistory]
@@ -45,6 +46,7 @@ struct WheelView: View {
         .onAppear(perform: refreshDeck)
         .onChange(of: librarySignature) { refreshDeck() }
         .onChange(of: history.count) { refreshDeck() }
+        .onChange(of: endlessIdeas) { refreshDeck() }
     }
 
     // MARK: Sections
@@ -169,7 +171,7 @@ struct WheelView: View {
     }
 
     private func refreshDeck() {
-        viewModel.update(library: activities.map(\.item), recentKeys: recentKeys)
+        viewModel.update(library: activities.map(\.item), recentKeys: recentKeys, endlessIdeas: endlessIdeas)
     }
 
     private func recordAndShowResult(_ item: ActivityItem) {

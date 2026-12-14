@@ -28,9 +28,10 @@ final class WheelViewModel {
 
     /// Called whenever the enabled activities or the history change.
     /// Keeps slices that still exist (with their latest edits) and fills the gaps.
-    func update(library: [ActivityItem], recentKeys: Set<String>) {
+    func update(library: [ActivityItem], recentKeys: Set<String>, endlessIdeas: Bool) {
         self.library = library
         self.recentKeys = recentKeys
+        composer.ideas = endlessIdeas ? IdeaGenerator() : nil
         guard !isSpinning else {
             needsRefreshAfterSpin = true
             return
