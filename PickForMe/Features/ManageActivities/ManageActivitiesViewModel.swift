@@ -12,6 +12,14 @@ final class ManageActivitiesViewModel {
 
         var id: String { rawValue }
 
+        var title: String {
+            switch self {
+            case .all: String(localized: "All")
+            case .atHome: String(localized: "At Home")
+            case .goOut: String(localized: "Go Out")
+            }
+        }
+
         init(category: ActivityCategory?) {
             switch category {
             case .atHome: self = .atHome
@@ -40,12 +48,20 @@ final class ManageActivitiesViewModel {
         self.filter = filter
     }
 
+    /// Activities matching the filter and search, sorted by their name in the current language.
     func visible(_ activities: [Activity]) -> [Activity] {
         let query = searchText.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
-        return activities.filter { activity in
-            filter.includes(activity.category)
-                && (query.isEmpty || activity.title.lowercased().contains(query) || activity.emoji == query)
-        }
+        return activities
+            .map { (activity: $0, title: $0.item.title) }
+            .filter { entry in
+                filter.includes(entry.activity.category)
+                    && (query.isEmpty
+                        || entry.title.lowercased().contains(query)
+                        || entry.activity.title.lowercased().contains(query)
+                        || entry.activity.emoji == query)
+            }
+            .sorted { $0.title.localizedStandardCompare($1.title) == .orderedAscending }
+            .map(\.activity)
     }
 
     func enabledCount(_ activities: [Activity], category: ActivityCategory) -> Int {
@@ -67,9 +83,11 @@ final class ManageActivitiesViewModel {
     func restoreDefaults(context: ModelContext) {
         do {
             let restored = try PersistenceManager.restoreMissingDefaults(context: context)
-            message = restored == 0 ? "All default activities are already here." : "Restored \(restored) activities."
+            message = restored == 0
+                ? String(localized: "All default activities are already here.")
+                : String(localized: "Restored \(restored) activities.")
         } catch {
-            message = "Could not restore the default activities."
+            message = String(localized: "Could not restore the default activities.")
         }
     }
 }

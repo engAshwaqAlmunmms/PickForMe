@@ -3,6 +3,7 @@ import SwiftData
 
 struct HomeView: View {
     @Environment(AppCoordinator.self) private var coordinator
+    @Environment(\.openURL) private var openURL
     @State private var viewModel = HomeViewModel()
     @Query(sort: \ActivityHistory.selectedAt, order: .reverse) private var history: [ActivityHistory]
 
@@ -29,7 +30,23 @@ struct HomeView: View {
 
     private var header: some View {
         VStack(alignment: .leading, spacing: AppSpacing.s) {
-            AppLogo()
+            HStack {
+                AppLogo()
+                Spacer()
+                Button {
+                    if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+                } label: {
+                    Label(AppLanguage.isArabic ? "English" : "العربية", systemImage: "globe")
+                        .font(AppTypography.caption)
+                        .foregroundStyle(AppColors.secondary)
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 8)
+                        .background(Capsule().fill(AppColors.card))
+                        .overlay(Capsule().stroke(AppColors.secondary, lineWidth: 2))
+                }
+                .accessibilityLabel("Language")
+                .accessibilityHint("Opens Settings, where you can choose the app language")
+            }
             ZStack(alignment: .leading) {
                 StickerDecor(seed: 1)
                     .frame(height: 110)

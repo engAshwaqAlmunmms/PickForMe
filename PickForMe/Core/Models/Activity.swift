@@ -17,6 +17,9 @@ final class Activity {
     var difficultyRaw: String
     /// Stable key for default activities (nil for user-created ones).
     var seedKey: String?
+    /// True once the user edits the activity. Edited text is shown as written,
+    /// instead of the built-in translation.
+    var isUserEdited: Bool = false
     var createdAt: Date
 
     init(
@@ -59,8 +62,11 @@ final class Activity {
 
     var isCustom: Bool { seedKey == nil }
 
-    var item: ActivityItem {
-        ActivityItem(
+    /// The activity in the app's current language.
+    var item: ActivityItem { item(language: AppLanguage.current) }
+
+    func item(language: String) -> ActivityItem {
+        var result = ActivityItem(
             id: id,
             title: title,
             emoji: emoji,
@@ -72,5 +78,12 @@ final class Activity {
             requiredItems: requiredItems,
             source: .library(id)
         )
+        if !isUserEdited, let seedKey, let translation = SeedLibrary.translation(for: seedKey, language: language) {
+            result.title = translation.title
+            result.details = translation.description
+            result.instructions = translation.instructions
+            result.requiredItems = translation.requiredItems
+        }
+        return result
     }
 }

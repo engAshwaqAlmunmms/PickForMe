@@ -18,9 +18,9 @@ enum SpinMode: String, Codable, CaseIterable, Identifiable, Hashable {
 
     var title: String {
         switch self {
-        case .atHome: "At Home"
-        case .goOut: "Go Out"
-        case .surprise: "Surprise Me"
+        case .atHome: String(localized: "At Home")
+        case .goOut: String(localized: "Go Out")
+        case .surprise: String(localized: "Surprise Me")
         }
     }
 
@@ -34,9 +34,9 @@ enum SpinMode: String, Codable, CaseIterable, Identifiable, Hashable {
 
     var subtitle: String {
         switch self {
-        case .atHome: "Activities to enjoy at home"
-        case .goOut: "Outdoor activities and places"
-        case .surprise: "Mix of both categories"
+        case .atHome: String(localized: "Activities to enjoy at home")
+        case .goOut: String(localized: "Outdoor activities and places")
+        case .surprise: String(localized: "Mix of both categories")
         }
     }
 }

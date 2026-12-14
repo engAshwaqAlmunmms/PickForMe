@@ -14,6 +14,8 @@ Pick for Me is a playful iOS app that helps you decide what to do today. Choose 
 - ✏️ **Manage activities**: add, edit, enable or disable, and delete activities, with an emoji picker. The wheel updates right away.
 - 🎉 Confetti, haptics, an optional spin sound with mute, and empty states.
 - 💾 Everything is stored on the device with **SwiftData**. No account and no backend.
+- 🌍 **English and Arabic**: the interface, all 305 activities and the endless ideas are translated, with a right-to-left layout in Arabic. The app follows the phone's language, and a **Language** button opens iOS Settings so you can pick the app's language.
+- 🌙 **Light and dark mode**, with an Appearance setting (System, Light, Dark).
 
 > No Favorites. The app intentionally has only three tabs: **Home · History · Manage**.
 
@@ -59,7 +61,7 @@ Unit tests check across thousands of random spins that the pointer always lands 
 
 ## Editing the default activity library
 
-The built-in activities are kept in `Scripts/activities_at_home.txt` and `Scripts/activities_go_out.txt`, one activity per line. After editing them, regenerate the JSON:
+The built-in activities are kept in `Scripts/activities_at_home.txt` and `Scripts/activities_go_out.txt`, one activity per line. Their Arabic translations are in the matching `.ar.txt` files, line by line in the same order. After editing them, regenerate the JSON:
 
 ```bash
 python3 Scripts/generate_activities.py
@@ -79,3 +81,5 @@ Each feature was built on its own branch, and each branch has its own pull reque
 | `feature/manage-activities` | Add, edit, delete, enable and disable activities, emoji picker, validation |
 | `feature/endless-activities` | Endless idea generator mixed into the wheel |
 | `feature/polish-and-tests` | Accessibility, settings, more tests |
+| `feature/dark-mode` | Adaptive colors and an Appearance setting |
+| `feature/arabic-localization` | Arabic for the interface, activities and ideas, a Language button, RTL |

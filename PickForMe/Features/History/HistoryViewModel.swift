@@ -11,6 +11,14 @@ final class HistoryViewModel {
 
         var id: String { rawValue }
 
+        var title: String {
+            switch self {
+            case .all: String(localized: "All")
+            case .completed: String(localized: "Completed")
+            case .notCompleted: String(localized: "Not Completed")
+            }
+        }
+
         func includes(isCompleted: Bool) -> Bool {
             switch self {
             case .all: true
@@ -43,9 +51,9 @@ final class HistoryViewModel {
     }
 
     nonisolated static func title(for day: Date, now: Date = .now, calendar: Calendar = .current) -> String {
-        if calendar.isDate(day, inSameDayAs: now) { return "Today" }
+        if calendar.isDate(day, inSameDayAs: now) { return String(localized: "Today") }
         if let yesterday = calendar.date(byAdding: .day, value: -1, to: now), calendar.isDate(day, inSameDayAs: yesterday) {
-            return "Yesterday"
+            return String(localized: "Yesterday")
         }
         return day.formatted(.dateTime.weekday(.wide).day().month(.wide))
     }

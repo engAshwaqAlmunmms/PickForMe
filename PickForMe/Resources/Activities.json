@@ -18,7 +18,23 @@
       "Butter",
       "Sugar",
       "Chocolate Chips"
-    ]
+    ],
+    "ar": {
+      "title": "اخبز شيئًا لذيذًا",
+      "description": "كوكيز دافئة طازجة من فرنك.",
+      "instructions": [
+        "اختر وصفتك المفضلة",
+        "جهّز المكونات",
+        "اخلط كل شيء معًا",
+        "اخبز واستمتع!"
+      ],
+      "requiredItems": [
+        "طحين",
+        "زبدة",
+        "سكر",
+        "رقائق شوكولاتة"
+      ]
+    }
   },
   {
     "seedKey": "atHome.movie-night",
@@ -36,7 +52,20 @@
     "requiredItems": [
       "Popcorn",
       "Blanket"
-    ]
+    ],
+    "ar": {
+      "title": "ليلة أفلام",
+      "description": "الليلة للفشار وفيلم حلو.",
+      "instructions": [
+        "اختر فيلمك",
+        "جهّز سناكاتك المفضلة",
+        "تجهّز للجلسة واستمتع!"
+      ],
+      "requiredItems": [
+        "فشار",
+        "بطانية"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-pancakes",
@@ -57,7 +86,23 @@
       "Eggs",
       "Milk",
       "Syrup"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل بان كيك",
+      "description": "طبقات هشة مع كل الإضافات اللي تحبها.",
+      "instructions": [
+        "اخفق الخليط",
+        "سخّن مقلاة مدهونة بقليل من الزبدة",
+        "اقلبها لما تظهر الفقاعات",
+        "رتّبها وأضف الإضافات"
+      ],
+      "requiredItems": [
+        "طحين",
+        "بيض",
+        "حليب",
+        "شراب القيقب"
+      ]
+    }
   },
   {
     "seedKey": "atHome.paint-something",
@@ -77,7 +122,22 @@
       "Paper",
       "Paints",
       "Brushes"
-    ]
+    ],
+    "ar": {
+      "title": "ارسم أي شيء",
+      "description": "ما تحتاج موهبة، بس ألوان وبال رايق.",
+      "instructions": [
+        "اختر موضوعًا بسيطًا",
+        "جهّز الورق والألوان",
+        "ارسم بدون ما تحكم على نفسك",
+        "وقّع على تحفتك"
+      ],
+      "requiredItems": [
+        "ورق",
+        "ألوان",
+        "فرش"
+      ]
+    }
   },
   {
     "seedKey": "atHome.self-care-night",
@@ -96,7 +156,21 @@
     "requiredItems": [
       "Face mask",
       "Candle"
-    ]
+    ],
+    "ar": {
+      "title": "ليلة عناية بنفسك",
+      "description": "هدّي السرعة ودلّل نفسك.",
+      "instructions": [
+        "شغّل موسيقى هادئة",
+        "سوِّ ماسك أو روتين عناية بالبشرة",
+        "حضّر مشروبًا دافئًا",
+        "استرخِ بعيد عن جوالك"
+      ],
+      "requiredItems": [
+        "ماسك للوجه",
+        "شمعة"
+      ]
+    }
   },
   {
     "seedKey": "atHome.rearrange-your-room",
@@ -112,7 +186,18 @@
       "Move the decor around",
       "Enjoy your new space"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "غيّر ترتيب غرفتك",
+      "description": "ترتيب جديد يخلي الغرفة كأنها جديدة.",
+      "instructions": [
+        "فضِّ الأرضية",
+        "جرّب مكانًا جديدًا لقطعة أثاث",
+        "حرّك الديكور",
+        "استمتع بمساحتك الجديدة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.create-a-playlist",
@@ -128,7 +213,18 @@
       "Give it a fun name and cover",
       "Play it from the top"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "سوِّ قائمة أغاني",
+      "description": "اصنع موسيقى تصويرية لمزاجك الحالي.",
+      "instructions": [
+        "اختر فكرة أو مزاجًا",
+        "أضف 15 أغنية على الأقل",
+        "سمّها اسمًا ممتعًا وحط لها غلاف",
+        "شغّلها من البداية"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.karaoke-night",
@@ -144,7 +240,18 @@
       "Grab a hairbrush microphone",
       "Perform like a star"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "ليلة كاريوكي",
+      "description": "غنِّ بصوت عالٍ، ما أحد بيحكم عليك.",
+      "instructions": [
+        "اختر خمس أغاني تحبها",
+        "افتح فيديوهات الكلمات",
+        "امسك فرشاة الشعر كمايك",
+        "أدِّ مثل النجوم"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.diy-something",
@@ -163,7 +270,21 @@
     "requiredItems": [
       "Scissors",
       "Glue"
-    ]
+    ],
+    "ar": {
+      "title": "اصنع شيئًا بيدك",
+      "description": "حوّل أدوات بسيطة لشيء مفيد.",
+      "instructions": [
+        "ابحث عن فكرة سريعة",
+        "اجمع الأدوات من البيت",
+        "اتبع الخطوات",
+        "استعرض النتيجة"
+      ],
+      "requiredItems": [
+        "مقص",
+        "غراء"
+      ]
+    }
   },
   {
     "seedKey": "atHome.try-a-new-hairstyle",
@@ -182,7 +303,21 @@
     "requiredItems": [
       "Hair ties",
       "Comb"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب تسريحة جديدة",
+      "description": "جرّب ستايل ما سويته من قبل.",
+      "instructions": [
+        "ابحث عن شرح يعجبك",
+        "جهّز أدوات الشعر",
+        "طبّق الخطوات على مهلك",
+        "صوّر النتيجة"
+      ],
+      "requiredItems": [
+        "ربطات شعر",
+        "مشط"
+      ]
+    }
   },
   {
     "seedKey": "atHome.organize-your-photos",
@@ -198,7 +333,18 @@
       "Pick your top 10 favorites",
       "Share one with a friend"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "رتّب صورك",
+      "description": "اكتشف ذكريات مخبأة في ألبوم الكاميرا.",
+      "instructions": [
+        "احذف الصور المكررة والمهزوزة",
+        "سوِّ ألبومات حسب المواضيع",
+        "اختر أفضل 10 صور",
+        "شارك وحدة مع صديق"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.board-game-night",
@@ -216,7 +362,20 @@
     ],
     "requiredItems": [
       "Board game"
-    ]
+    ],
+    "ar": {
+      "title": "ليلة ألعاب طاولة",
+      "description": "طلّع الألعاب ونافس بروح حلوة.",
+      "instructions": [
+        "اختر لعبة",
+        "ادعُ العائلة أو الأصدقاء",
+        "جهّز سناكات",
+        "العبوا وتوّجوا الفائز"
+      ],
+      "requiredItems": [
+        "لعبة طاولة"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-a-vision-board",
@@ -236,7 +395,22 @@
       "Magazines",
       "Glue",
       "Board"
-    ]
+    ],
+    "ar": {
+      "title": "اصنع لوحة أحلام",
+      "description": "تخيّل الحياة اللي تبنيها.",
+      "instructions": [
+        "اكتب أهدافك",
+        "اجمع صورًا وكلمات",
+        "رتّبها على لوحة",
+        "علّقها في مكان تشوفه"
+      ],
+      "requiredItems": [
+        "مجلات",
+        "غراء",
+        "لوح"
+      ]
+    }
   },
   {
     "seedKey": "atHome.read-a-book",
@@ -254,7 +428,20 @@
     ],
     "requiredItems": [
       "Book"
-    ]
+    ],
+    "ar": {
+      "title": "اقرأ كتابًا",
+      "description": "اهرب لقصة شوي.",
+      "instructions": [
+        "اختر كتابًا",
+        "لقِ زاوية مريحة",
+        "أسكت التنبيهات",
+        "اقرأ فصلًا واحدًا على الأقل"
+      ],
+      "requiredItems": [
+        "كتاب"
+      ]
+    }
   },
   {
     "seedKey": "atHome.indoor-picnic",
@@ -273,7 +460,21 @@
     "requiredItems": [
       "Blanket",
       "Snacks"
-    ]
+    ],
+    "ar": {
+      "title": "نزهة داخل البيت",
+      "description": "أجواء النزهة بدون ما تطلع من البيت.",
+      "instructions": [
+        "افرش بطانية على الأرض",
+        "جهّز أكلات خفيفة",
+        "أضف موسيقى وإضاءة",
+        "استمتع بنزهتك"
+      ],
+      "requiredItems": [
+        "بطانية",
+        "سناكات"
+      ]
+    }
   },
   {
     "seedKey": "atHome.learn-a-dance",
@@ -289,7 +490,18 @@
       "Put it all together",
       "Record your final run"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تعلّم رقصة",
+      "description": "تعلّم رقصة ممتعة خطوة بخطوة.",
+      "instructions": [
+        "اختر شرحًا للمبتدئين",
+        "تدرّب على كل جزء ببطء",
+        "اجمع الأجزاء مع بعض",
+        "صوّر المحاولة الأخيرة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.do-a-puzzle",
@@ -307,7 +519,20 @@
     ],
     "requiredItems": [
       "Puzzle"
-    ]
+    ],
+    "ar": {
+      "title": "حلّ أحجية",
+      "description": "تحدٍّ هادئ لعقلك.",
+      "instructions": [
+        "جيب أحجية",
+        "رتّب قطع الأطراف أولًا",
+        "جمّع القطع حسب الألوان",
+        "خلّص جزءًا جزءًا"
+      ],
+      "requiredItems": [
+        "أحجية (بزل)"
+      ]
+    }
   },
   {
     "seedKey": "atHome.write-a-letter",
@@ -326,7 +551,21 @@
     "requiredItems": [
       "Paper",
       "Pen"
-    ]
+    ],
+    "ar": {
+      "title": "اكتب رسالة",
+      "description": "الكلام على الورق أغلى من رسالة نصية.",
+      "instructions": [
+        "اختر شخصًا مميزًا",
+        "اكتب وش تقدّر فيه",
+        "زيّن الظرف",
+        "أرسلها أو سلّمها بيدك"
+      ],
+      "requiredItems": [
+        "ورق",
+        "قلم"
+      ]
+    }
   },
   {
     "seedKey": "atHome.try-a-new-makeup-look",
@@ -344,7 +583,20 @@
     ],
     "requiredItems": [
       "Makeup"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب لوك مكياج جديد",
+      "description": "العب بالألوان واستمتع.",
+      "instructions": [
+        "اختر لوكًا يلهمك",
+        "جهّز منتجاتك",
+        "طبّق الخطوات وحدة وحدة",
+        "صوّر سيلفي"
+      ],
+      "requiredItems": [
+        "مكياج"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-homemade-pizza",
@@ -364,7 +616,22 @@
       "Dough",
       "Tomato sauce",
       "Cheese"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل بيتزا في البيت",
+      "description": "اصنع بيتزا أحلامك.",
+      "instructions": [
+        "جهّز العجينة أو اشترها",
+        "افرد الصوص والإضافات",
+        "اخبزها لين تتحمّر",
+        "قطّعها وشاركها"
+      ],
+      "requiredItems": [
+        "عجينة",
+        "صلصة طماطم",
+        "جبن"
+      ]
+    }
   },
   {
     "seedKey": "atHome.digital-detox",
@@ -380,7 +647,18 @@
       "Notice how you feel",
       "Write down one thought"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "ساعة بلا شاشات",
+      "description": "ساعة من الحياة الحقيقية بدون شاشات.",
+      "instructions": [
+        "حط جوالك في غرفة ثانية",
+        "اختر نشاطًا بدون إنترنت",
+        "لاحظ وش تحس",
+        "اكتب فكرة وحدة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.try-origami",
@@ -398,7 +676,20 @@
     ],
     "requiredItems": [
       "Square paper"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب الأوريغامي",
+      "description": "حوّل ورقة بسيطة لفن.",
+      "instructions": [
+        "اختر نموذجًا للمبتدئين",
+        "استخدم ورقة مربعة",
+        "اطوِ بدقة على الخطوط",
+        "اعرض النتيجة"
+      ],
+      "requiredItems": [
+        "ورق مربع"
+      ]
+    }
   },
   {
     "seedKey": "atHome.call-an-old-friend",
@@ -414,7 +705,18 @@
       "Call and catch up",
       "Plan your next chat"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اتصل بصديق قديم",
+      "description": "تواصل مع شخص اشتقت له.",
+      "instructions": [
+        "اختر صديقًا ما كلمته من زمان",
+        "أرسل له سلام سريع",
+        "اتصل وسولفوا",
+        "اتفقوا على المكالمة الجاية"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-dessert",
@@ -430,7 +732,18 @@
       "Follow the steps",
       "Plate it nicely and enjoy"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "سوِّ حلى",
+      "description": "شيء حلو من صنع يدك.",
+      "instructions": [
+        "اختر وصفة حلى",
+        "جهّز المكونات",
+        "اتبع الخطوات",
+        "قدّمه بشكل حلو واستمتع"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.decorate-your-desk",
@@ -446,7 +759,18 @@
       "Organize your supplies",
       "Add a little color"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زيّن مكتبك",
+      "description": "خلِّ مكان شغلك مكانًا يفرّح.",
+      "instructions": [
+        "فضِّ الفوضى",
+        "أضف نبتة أو صورة",
+        "رتّب أدواتك",
+        "أضف لمسة لون"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.learn-something-new",
@@ -462,7 +786,18 @@
       "Write three things you learned",
       "Tell someone about it"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تعلّم شيئًا جديدًا",
+      "description": "غذِّ فضولك بدرس صغير.",
+      "instructions": [
+        "اختر موضوعًا ما تعرف عنه شيء",
+        "شاهد أو اقرأ درسًا قصيرًا",
+        "اكتب ثلاث أشياء تعلمتها",
+        "علّم أحدًا عنها"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.indoor-workout",
@@ -480,7 +815,20 @@
     ],
     "requiredItems": [
       "Water bottle"
-    ]
+    ],
+    "ar": {
+      "title": "تمرين في البيت",
+      "description": "تحرّك وأنت في صالة بيتك.",
+      "instructions": [
+        "اختر تمرينًا مدته 20 دقيقة",
+        "سوِّ إحماء 5 دقائق",
+        "كمّل التمرين",
+        "تمدّد واشرب ماء"
+      ],
+      "requiredItems": [
+        "قارورة ماء"
+      ]
+    }
   },
   {
     "seedKey": "atHome.try-journaling",
@@ -499,7 +847,21 @@
     "requiredItems": [
       "Notebook",
       "Pen"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب كتابة اليوميات",
+      "description": "طلّع أفكارك من راسك.",
+      "instructions": [
+        "لقِ مكانًا هادئًا",
+        "جاوب: كيف أحس اليوم؟",
+        "اكتب بحرية 10 دقائق",
+        "اكتب شيئًا واحدًا ممتن له"
+      ],
+      "requiredItems": [
+        "دفتر",
+        "قلم"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-your-own-coffee",
@@ -518,7 +880,21 @@
     "requiredItems": [
       "Coffee",
       "Milk"
-    ]
+    ],
+    "ar": {
+      "title": "سوِّ قهوتك بنفسك",
+      "description": "كن الباريستا المفضل عندك.",
+      "instructions": [
+        "اختر مشروبًا تقلّده",
+        "حضّر قهوتك",
+        "رغّ الحليب أو أضف نكهة",
+        "قدّمها في أحلى كوب"
+      ],
+      "requiredItems": [
+        "قهوة",
+        "حليب"
+      ]
+    }
   },
   {
     "seedKey": "atHome.closet-refresh",
@@ -536,7 +912,20 @@
     ],
     "requiredItems": [
       "Bags"
-    ]
+    ],
+    "ar": {
+      "title": "جدّد خزانتك",
+      "description": "فرّغ واكتشف ملابسك من جديد.",
+      "instructions": [
+        "طلّع كل شيء من قسم واحد",
+        "صنّفها: تبقى، تتبرع فيها، تصلّحها",
+        "اطوِ ورتّب",
+        "نسّق لبسة جديدة"
+      ],
+      "requiredItems": [
+        "أكياس"
+      ]
+    }
   },
   {
     "seedKey": "atHome.watch-a-documentary",
@@ -552,7 +941,18 @@
       "Watch with full attention",
       "Share one surprising fact"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "شاهد فيلمًا وثائقيًا",
+      "description": "تعلّم شيئًا مدهشًا وأنت على الكنب.",
+      "instructions": [
+        "اختر موضوعًا يهمك",
+        "جيب سناك",
+        "شاهد بتركيز",
+        "شارك معلومة مدهشة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-photo-collage",
@@ -568,7 +968,18 @@
       "Arrange the layout",
       "Save or hang it"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "سوِّ كولاج صور",
+      "description": "حوّل أحلى ذكرياتك لصورة وحدة.",
+      "instructions": [
+        "اختر من 6 إلى 12 صورة",
+        "اختر تطبيق كولاج أو اطبعها",
+        "رتّب التصميم",
+        "احفظها أو علّقها"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.try-a-new-mocktail",
@@ -588,7 +999,22 @@
       "Juice",
       "Sparkling water",
       "Ice"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب موكتيل جديد",
+      "description": "مشروب فخم بدون تعب.",
+      "instructions": [
+        "اختر وصفة",
+        "اخلط العصائر والصودا",
+        "أضف الثلج والزينة",
+        "قدّمه في كأس حلو"
+      ],
+      "requiredItems": [
+        "عصير",
+        "ماء فوار",
+        "ثلج"
+      ]
+    }
   },
   {
     "seedKey": "atHome.flower-arranging",
@@ -607,7 +1033,21 @@
     "requiredItems": [
       "Flowers",
       "Vase"
-    ]
+    ],
+    "ar": {
+      "title": "نسّق ورودًا",
+      "description": "دخّل شوية طبيعة للبيت.",
+      "instructions": [
+        "جيب ورودًا أو أغصانًا خضراء",
+        "قص السيقان بشكل مائل",
+        "رتّبها من الطويل للقصير",
+        "حطها في مكان مشمس"
+      ],
+      "requiredItems": [
+        "ورود",
+        "مزهرية"
+      ]
+    }
   },
   {
     "seedKey": "atHome.learn-a-magic-trick",
@@ -625,7 +1065,20 @@
     ],
     "requiredItems": [
       "Deck of cards"
-    ]
+    ],
+    "ar": {
+      "title": "تعلّم خدعة سحرية",
+      "description": "أبهر عائلتك بخدعة بسيطة.",
+      "instructions": [
+        "ابحث عن خدعة ورق أو عملة للمبتدئين",
+        "تدرّب على الحركة ببطء",
+        "تمرّن قدام المراية",
+        "قدّمها لأحد"
+      ],
+      "requiredItems": [
+        "ورق لعب"
+      ]
+    }
   },
   {
     "seedKey": "atHome.write-a-bucket-list",
@@ -641,7 +1094,18 @@
       "Pick one first step",
       "Keep the list somewhere visible"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اكتب قائمة أمنياتك",
+      "description": "احلم كبير واكتبه.",
+      "instructions": [
+        "اكتب 20 شيئًا تبي تجربه",
+        "حدّد ثلاثة لهالسنة",
+        "اختر أول خطوة",
+        "خلِّ القائمة في مكان واضح"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-homemade-ice-cream",
@@ -660,7 +1124,21 @@
     "requiredItems": [
       "Cream",
       "Condensed milk"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل آيس كريم في البيت",
+      "description": "كريمي وبارد ومن صنعك.",
+      "instructions": [
+        "اخفق الكريمة مع الحليب المكثف",
+        "أضف النكهة بلطف",
+        "صبّه في علبة",
+        "جمّده واغرف لاحقًا"
+      ],
+      "requiredItems": [
+        "كريمة",
+        "حليب مكثف"
+      ]
+    }
   },
   {
     "seedKey": "atHome.try-a-new-craft",
@@ -676,7 +1154,18 @@
       "Follow a tutorial",
       "Finish one small piece"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب حرفة جديدة",
+      "description": "تعلّم حرفة بيدك.",
+      "instructions": [
+        "اختر حرفة للمبتدئين",
+        "اجمع المواد",
+        "اتبع شرحًا",
+        "خلّص قطعة صغيرة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.plan-your-dream-trip",
@@ -692,7 +1181,18 @@
       "Estimate a budget",
       "Save inspiring photos"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "خطّط لرحلة أحلامك",
+      "description": "سافر لها في خيالك أول.",
+      "instructions": [
+        "اختر وجهة",
+        "اكتب الأماكن اللي تبي تزورها",
+        "قدّر الميزانية",
+        "احفظ صورًا ملهمة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.have-a-relaxing-night",
@@ -710,7 +1210,20 @@
     ],
     "requiredItems": [
       "Herbal tea"
-    ]
+    ],
+    "ar": {
+      "title": "ليلة استرخاء",
+      "description": "هدّي السرعة واشحن طاقتك لبكرة.",
+      "instructions": [
+        "خفّف الإضاءة",
+        "خذ شور دافي",
+        "حضّر شاي مهدّي",
+        "نم بدري"
+      ],
+      "requiredItems": [
+        "شاي أعشاب"
+      ]
+    }
   },
   {
     "seedKey": "atHome.build-a-blanket-fort",
@@ -729,7 +1242,21 @@
     "requiredItems": [
       "Blankets",
       "Pillows"
-    ]
+    ],
+    "ar": {
+      "title": "ابنِ خيمة بطانيات",
+      "description": "سحر الطفولة بالمخدات والبطانيات.",
+      "instructions": [
+        "اجمع البطانيات والمخدات",
+        "غطِّ فيها الكراسي",
+        "أضف إضاءة صغيرة",
+        "اقعد داخلها"
+      ],
+      "requiredItems": [
+        "بطانيات",
+        "مخدات"
+      ]
+    }
   },
   {
     "seedKey": "atHome.have-a-spa-day",
@@ -748,7 +1275,21 @@
     "requiredItems": [
       "Face mask",
       "Towels"
-    ]
+    ],
+    "ar": {
+      "title": "سوِّ يوم سبا",
+      "description": "حوّل حمامك لسبا.",
+      "instructions": [
+        "جهّز المناشف والمنتجات",
+        "أشعل شمعة",
+        "سوِّ ماسك للشعر والوجه",
+        "استرخِ مع موسيقى هادئة"
+      ],
+      "requiredItems": [
+        "ماسك للوجه",
+        "مناشف"
+      ]
+    }
   },
   {
     "seedKey": "atHome.start-a-mini-herb-garden",
@@ -768,7 +1309,22 @@
       "Pots",
       "Soil",
       "Seeds"
-    ]
+    ],
+    "ar": {
+      "title": "ازرع حديقة أعشاب صغيرة",
+      "description": "ازرع نعناعك أو ريحانك أو بقدونسك.",
+      "instructions": [
+        "جيب أصص صغيرة وتربة",
+        "ازرع البذور أو العُقل",
+        "حطها جنب الشباك",
+        "اسقها واكتب أسماءها"
+      ],
+      "requiredItems": [
+        "أصص",
+        "تربة",
+        "بذور"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-sushi-rolls",
@@ -788,7 +1344,22 @@
       "Rice",
       "Nori",
       "Fillings"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل سوشي",
+      "description": "لفّ السوشي بنفسك في البيت.",
+      "instructions": [
+        "اطبخ الرز وتبّله",
+        "جهّز الحشوات",
+        "لفّها بالحصيرة",
+        "قطّعها وقدّمها"
+      ],
+      "requiredItems": [
+        "رز",
+        "أعشاب بحرية",
+        "حشوات"
+      ]
+    }
   },
   {
     "seedKey": "atHome.paint-your-nails",
@@ -806,7 +1377,20 @@
     ],
     "requiredItems": [
       "Nail polish"
-    ]
+    ],
+    "ar": {
+      "title": "لوّن أظافرك",
+      "description": "جرّب لونًا ممتعًا أو رسمة.",
+      "instructions": [
+        "نظّف أظافرك وشكّلها",
+        "حط الطبقة الأساسية",
+        "لوّن طبقتين خفيفتين",
+        "أضف رسمة وطبقة لمعة"
+      ],
+      "requiredItems": [
+        "مناكير"
+      ]
+    }
   },
   {
     "seedKey": "atHome.learn-a-card-game",
@@ -824,7 +1408,20 @@
     ],
     "requiredItems": [
       "Deck of cards"
-    ]
+    ],
+    "ar": {
+      "title": "تعلّم لعبة ورق",
+      "description": "تعلّم لعبة ورق مشهورة.",
+      "instructions": [
+        "اختر لعبة مثل البلوت أو الأونو",
+        "تعلّم القوانين",
+        "العب جولة تجريبية",
+        "تحدَّ أحدًا"
+      ],
+      "requiredItems": [
+        "ورق لعب"
+      ]
+    }
   },
   {
     "seedKey": "atHome.write-a-short-story",
@@ -840,7 +1437,18 @@
       "Add a twist",
       "Finish with a surprising ending"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اكتب قصة قصيرة",
+      "description": "اصنع عالمًا في كم صفحة.",
+      "instructions": [
+        "اختر شخصية ومشكلة",
+        "اكتب البداية",
+        "أضف مفاجأة",
+        "اختمها بنهاية غير متوقعة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-scrapbook-page",
@@ -860,7 +1468,22 @@
       "Paper",
       "Glue",
       "Stickers"
-    ]
+    ],
+    "ar": {
+      "title": "سوِّ صفحة سكراب بوك",
+      "description": "احفظ ذكرى بطريقة مبدعة.",
+      "instructions": [
+        "اختر ذكرى",
+        "اطبع صورًا أو تذاكر",
+        "زيّن الصفحة",
+        "أضف تعليقًا قصيرًا"
+      ],
+      "requiredItems": [
+        "ورق",
+        "غراء",
+        "ملصقات"
+      ]
+    }
   },
   {
     "seedKey": "atHome.try-a-breathing-exercise",
@@ -876,7 +1499,18 @@
       "Hold for 4 and exhale for 6",
       "Repeat for 5 minutes"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب تمرين تنفس",
+      "description": "هدّي بالك في دقائق.",
+      "instructions": [
+        "اجلس بارتياح",
+        "خذ نفسًا لعدّة 4",
+        "احبسه 4 وأخرجه على 6",
+        "كرّر لمدة 5 دقائق"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.do-a-yoga-session",
@@ -894,7 +1528,20 @@
     ],
     "requiredItems": [
       "Yoga mat"
-    ]
+    ],
+    "ar": {
+      "title": "سوِّ جلسة يوغا",
+      "description": "تمدّد وتنفّس وحس بالخفة.",
+      "instructions": [
+        "افرش السجادة",
+        "اتبع تمرينًا للمبتدئين",
+        "اثبت على كل وضعية بلطف",
+        "اختم وأنت مستلقي ومسترخي"
+      ],
+      "requiredItems": [
+        "سجادة يوغا"
+      ]
+    }
   },
   {
     "seedKey": "atHome.bake-bread",
@@ -914,7 +1561,22 @@
       "Flour",
       "Yeast",
       "Salt"
-    ]
+    ],
+    "ar": {
+      "title": "اخبز خبزًا",
+      "description": "ما فيه ريحة أحلى من الخبز الطازج.",
+      "instructions": [
+        "اخلط العجينة واعجنها",
+        "خلّها تخمّر",
+        "شكّلها واخبزها",
+        "خلّها تبرد قبل التقطيع"
+      ],
+      "requiredItems": [
+        "طحين",
+        "خميرة",
+        "ملح"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-smoothie-bowls",
@@ -933,7 +1595,21 @@
     "requiredItems": [
       "Frozen fruit",
       "Granola"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل سموذي بول",
+      "description": "وعاء ملوّن ومليان فايدة.",
+      "instructions": [
+        "اخلط فواكه مجمّدة بقوام ثخين",
+        "صبّها في وعاء",
+        "رتّب الإضافات صفوفًا",
+        "صوّرها وبعدين كُلها"
+      ],
+      "requiredItems": [
+        "فواكه مجمدة",
+        "جرانولا"
+      ]
+    }
   },
   {
     "seedKey": "atHome.learn-to-draw-faces",
@@ -952,7 +1628,21 @@
     "requiredItems": [
       "Pencil",
       "Paper"
-    ]
+    ],
+    "ar": {
+      "title": "تعلّم رسم الوجوه",
+      "description": "تعلّم النسب الأساسية للوجه.",
+      "instructions": [
+        "ارسم شكلًا بيضاويًا كدليل",
+        "حدّد خطوط العيون والأنف",
+        "ارسم الملامح",
+        "أضف الظلال"
+      ],
+      "requiredItems": [
+        "قلم رصاص",
+        "ورق"
+      ]
+    }
   },
   {
     "seedKey": "atHome.host-a-trivia-night",
@@ -968,7 +1658,18 @@
       "Keep score",
       "Award a silly prize"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "نظّم ليلة أسئلة ومعلومات",
+      "description": "اختبر معلومات عائلتك.",
+      "instructions": [
+        "جهّز 20 سؤالًا",
+        "قسّموا أنفسكم فرقًا",
+        "سجّلوا النقاط",
+        "أعطوا الفائز جائزة مضحكة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-friendship-bracelets",
@@ -986,7 +1687,20 @@
     ],
     "requiredItems": [
       "Embroidery thread"
-    ]
+    ],
+    "ar": {
+      "title": "اصنع أساور صداقة",
+      "description": "اربط خيوطًا ملونة وحوّلها هدايا.",
+      "instructions": [
+        "اختر ثلاثة ألوان خيوط",
+        "تعلّم عقدة أساسية",
+        "اجدلها بطول المعصم",
+        "أهدِ وحدة لصديق"
+      ],
+      "requiredItems": [
+        "خيوط تطريز"
+      ]
+    }
   },
   {
     "seedKey": "atHome.try-calligraphy",
@@ -1005,7 +1719,21 @@
     "requiredItems": [
       "Brush pen",
       "Paper"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب الخط العربي",
+      "description": "حوّل الحروف لفن.",
+      "instructions": [
+        "تعلّم الضربات الأساسية",
+        "تدرّب على الحروف",
+        "اكتب كلمة تحبها",
+        "أطّر أحلى قطعة"
+      ],
+      "requiredItems": [
+        "قلم خط",
+        "ورق"
+      ]
+    }
   },
   {
     "seedKey": "atHome.clean-out-your-phone",
@@ -1021,7 +1749,18 @@
       "Organize your home screen",
       "Pick a new wallpaper"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "نظّف جوالك",
+      "description": "جوال أخف وأسرع.",
+      "instructions": [
+        "احذف التطبيقات اللي ما تستخدمها",
+        "امسح لقطات الشاشة القديمة",
+        "رتّب الشاشة الرئيسية",
+        "اختر خلفية جديدة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.have-a-tea-party",
@@ -1040,7 +1779,21 @@
     "requiredItems": [
       "Tea",
       "Snacks"
-    ]
+    ],
+    "ar": {
+      "title": "سوِّ حفلة شاي",
+      "description": "شاي فاخر وحلويات صغيرة.",
+      "instructions": [
+        "حضّر نوعين من الشاي",
+        "جهّز سناكات صغيرة",
+        "رتّب طاولة حلوة",
+        "ادعُ أحدًا يشاركك"
+      ],
+      "requiredItems": [
+        "شاي",
+        "سناكات"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-popsicles",
@@ -1060,7 +1813,22 @@
       "Fruit",
       "Juice",
       "Molds"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل مصاصات مثلجة",
+      "description": "حلويات فواكه مجمّدة لبعدين.",
+      "instructions": [
+        "اخلط الفواكه مع العصير",
+        "صبّه في القوالب",
+        "حط الأعواد",
+        "جمّدها كم ساعة"
+      ],
+      "requiredItems": [
+        "فواكه",
+        "عصير",
+        "قوالب"
+      ]
+    }
   },
   {
     "seedKey": "atHome.watch-a-sunset-from-home",
@@ -1076,7 +1844,18 @@
       "Bring a warm drink",
       "Watch until the last light"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تأمّل الغروب من البيت",
+      "description": "شوف السما وهي تغيّر ألوانها.",
+      "instructions": [
+        "شيّك وقت الغروب",
+        "لقِ شباكًا أو بلكونة",
+        "خذ معك مشروبًا دافئًا",
+        "تأمّل لين آخر ضوء"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.have-a-themed-dinner",
@@ -1092,7 +1871,18 @@
       "Cook together",
       "Play that country's music"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "عشاء بفكرة دولة",
+      "description": "اختر دولة واطبخ أكلها.",
+      "instructions": [
+        "اختر دولة",
+        "لقِ وصفة طبق رئيسي وحلى",
+        "اطبخوا مع بعض",
+        "شغّلوا موسيقى من هالدولة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.learn-sign-language-basics",
@@ -1108,7 +1898,18 @@
       "Practice ten common words",
       "Sign your name"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تعلّم أساسيات لغة الإشارة",
+      "description": "تعلّم كلمات بسيطة بالإشارة.",
+      "instructions": [
+        "لقِ درسًا للمبتدئين",
+        "تعلّم الحروف",
+        "تدرّب على عشر كلمات شائعة",
+        "اكتب اسمك بالإشارة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.do-a-room-deep-clean",
@@ -1126,7 +1927,20 @@
     ],
     "requiredItems": [
       "Cleaning supplies"
-    ]
+    ],
+    "ar": {
+      "title": "نظّف غرفتك تنظيفًا عميقًا",
+      "description": "غرفة نظيفة تعني بال صافي.",
+      "instructions": [
+        "افتح الشبابيك",
+        "امسح الغبار من فوق لتحت",
+        "شفّط وامسح الأسطح",
+        "أضف ريحة حلوة"
+      ],
+      "requiredItems": [
+        "أدوات تنظيف"
+      ]
+    }
   },
   {
     "seedKey": "atHome.plan-a-week-of-meals",
@@ -1142,7 +1956,18 @@
       "Prep one ingredient now",
       "Stick it on the fridge"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "خطّط وجبات الأسبوع",
+      "description": "خلِّ أسبوعك أسهل وأصح.",
+      "instructions": [
+        "اكتب سبع وجبات عشاء",
+        "اكتب قائمة مقاضي",
+        "جهّز مكوّنًا واحدًا الحين",
+        "علّقها على الثلاجة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.learn-a-song-on-an-instrument",
@@ -1160,7 +1985,20 @@
     ],
     "requiredItems": [
       "Instrument"
-    ]
+    ],
+    "ar": {
+      "title": "تعلّم أغنية على آلة موسيقية",
+      "description": "اعزف أول أغنية لك.",
+      "instructions": [
+        "اختر آلة أو تطبيقًا",
+        "تعلّم ثلاث نوتات أساسية",
+        "تدرّب على أغنية بسيطة",
+        "اعزفها من البداية للنهاية"
+      ],
+      "requiredItems": [
+        "آلة موسيقية"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-a-time-capsule",
@@ -1179,7 +2017,21 @@
     "requiredItems": [
       "Box",
       "Paper"
-    ]
+    ],
+    "ar": {
+      "title": "اصنع كبسولة زمنية",
+      "description": "رسالة لنفسك في المستقبل.",
+      "instructions": [
+        "اكتب رسالة لنفسك",
+        "أضف تذكارات صغيرة",
+        "أغلقها في صندوق",
+        "اكتب عليها تاريخ الفتح"
+      ],
+      "requiredItems": [
+        "صندوق",
+        "ورق"
+      ]
+    }
   },
   {
     "seedKey": "atHome.try-watercolor-painting",
@@ -1198,7 +2050,21 @@
     "requiredItems": [
       "Watercolors",
       "Paper"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب الرسم المائي",
+      "description": "ألوان ناعمة تمتزج كأنها سحر.",
+      "instructions": [
+        "بلّل الورقة شوي",
+        "نقّط الألوان",
+        "خلّها تمتزج",
+        "أضف التفاصيل لما تنشف"
+      ],
+      "requiredItems": [
+        "ألوان مائية",
+        "ورق"
+      ]
+    }
   },
   {
     "seedKey": "atHome.stargaze-from-your-window",
@@ -1214,7 +2080,18 @@
       "Find three constellations",
       "Make a wish"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تأمّل النجوم من شباكك",
+      "description": "لقِ ألمع النجوم الليلة.",
+      "instructions": [
+        "طفِّ الأنوار",
+        "استخدم تطبيق نجوم",
+        "لقِ ثلاث مجموعات نجمية",
+        "تمنَّ أمنية"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-lemonade",
@@ -1234,7 +2111,22 @@
       "Lemons",
       "Sugar",
       "Mint"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل ليمونادة",
+      "description": "منعشة، حلوة وحامضة.",
+      "instructions": [
+        "اعصر الليمون",
+        "اخلطه مع الماء والسكر",
+        "أضف النعناع والثلج",
+        "قدّمها باردة"
+      ],
+      "requiredItems": [
+        "ليمون",
+        "سكر",
+        "نعناع"
+      ]
+    }
   },
   {
     "seedKey": "atHome.have-a-pajama-day",
@@ -1250,7 +2142,18 @@
       "Watch or read something fun",
       "Nap if you want"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "يوم بالبيجامة",
+      "description": "بلا خطط، وراحة على الآخر.",
+      "instructions": [
+        "البس أريح بيجامة",
+        "سوِّ فطور بدون تعب",
+        "شاهد أو اقرأ شيئًا ممتعًا",
+        "نم قيلولة إذا تبي"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.write-your-goals-for-the-month",
@@ -1266,7 +2169,18 @@
       "Schedule the first step",
       "Celebrate when done"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اكتب أهدافك لهالشهر",
+      "description": "أهداف صغيرة وتقدم كبير.",
+      "instructions": [
+        "اكتب ثلاث أهداف",
+        "قسّم كل هدف لخطوات أسبوعية",
+        "حدّد موعد أول خطوة",
+        "احتفل لما تخلص"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.try-a-new-podcast",
@@ -1282,7 +2196,18 @@
       "Listen to one episode",
       "Note one idea"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب بودكاست جديد",
+      "description": "لقِ صوتًا جديدًا تتعلم منه.",
+      "instructions": [
+        "اختر موضوعًا",
+        "لقِ برنامجًا تقييمه عالي",
+        "اسمع حلقة وحدة",
+        "اكتب فكرة وحدة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.build-something-with-lego",
@@ -1300,7 +2225,20 @@
     ],
     "requiredItems": [
       "LEGO bricks"
-    ]
+    ],
+    "ar": {
+      "title": "ابنِ شيئًا بالمكعبات",
+      "description": "اصنع أي شيء بالمكعبات.",
+      "instructions": [
+        "طلّع مكعباتك",
+        "اختر تحديًا",
+        "ابنِ بدون تعليمات",
+        "سمِّ اللي بنيته"
+      ],
+      "requiredItems": [
+        "مكعبات بناء"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-handmade-cards",
@@ -1319,7 +2257,21 @@
     "requiredItems": [
       "Cardstock",
       "Markers"
-    ]
+    ],
+    "ar": {
+      "title": "اصنع بطاقات بيدك",
+      "description": "البطاقة المصنوعة باليد لها طعم ثاني.",
+      "instructions": [
+        "اطوِ ورقًا مقوّى",
+        "زيّن الواجهة",
+        "اكتب رسالة لطيفة",
+        "احفظها للشخص المناسب"
+      ],
+      "requiredItems": [
+        "ورق مقوى",
+        "أقلام تلوين"
+      ]
+    }
   },
   {
     "seedKey": "atHome.try-a-home-escape-puzzle",
@@ -1337,7 +2289,20 @@
     ],
     "requiredItems": [
       "Printer"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب لعبة هروب في البيت",
+      "description": "حل الألغاز عشان تهرب.",
+      "instructions": [
+        "لقِ لعبة هروب للطباعة",
+        "اجمع اللاعبين",
+        "حلّوا الألغاز بالترتيب",
+        "اسبقوا الوقت"
+      ],
+      "requiredItems": [
+        "طابعة"
+      ]
+    }
   },
   {
     "seedKey": "atHome.learn-to-juggle",
@@ -1355,7 +2320,20 @@
     ],
     "requiredItems": [
       "Three soft balls"
-    ]
+    ],
+    "ar": {
+      "title": "تعلّم الخفّة بالكرات",
+      "description": "كرتين، وبعدين ثلاث.",
+      "instructions": [
+        "ابدأ بكرة وحدة",
+        "أضف كرة ثانية",
+        "تدرّب على النمط",
+        "جرّب ثلاث"
+      ],
+      "requiredItems": [
+        "ثلاث كرات طرية"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-fresh-juice",
@@ -1373,7 +2351,20 @@
     ],
     "requiredItems": [
       "Fruit"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل عصيرًا طازجًا",
+      "description": "فواكه طازجة مليانة فيتامينات.",
+      "instructions": [
+        "اختر فواكهك",
+        "اغسلها وقطّعها",
+        "اخلطها أو اعصرها",
+        "صبّها على الثلج"
+      ],
+      "requiredItems": [
+        "فواكه"
+      ]
+    }
   },
   {
     "seedKey": "atHome.redecorate-with-lights",
@@ -1391,7 +2382,20 @@
     ],
     "requiredItems": [
       "Fairy lights"
-    ]
+    ],
+    "ar": {
+      "title": "زيّن بالإضاءة",
+      "description": "الإضاءة تغيّر كل شيء.",
+      "instructions": [
+        "جيب إضاءة صغيرة أو أباجورات",
+        "لقِ الزوايا المظلمة",
+        "علّقها أو حطها",
+        "طفِّ النور الكبير"
+      ],
+      "requiredItems": [
+        "إضاءة زينة"
+      ]
+    }
   },
   {
     "seedKey": "atHome.do-a-coloring-book-page",
@@ -1410,7 +2414,21 @@
     "requiredItems": [
       "Coloring book",
       "Pencils"
-    ]
+    ],
+    "ar": {
+      "title": "لوّن صفحة من كتاب تلوين",
+      "description": "علاج بالألوان يريّح.",
+      "instructions": [
+        "اختر صفحة",
+        "اختر مجموعة ألوان",
+        "لوّن على مهلك",
+        "اعرضها"
+      ],
+      "requiredItems": [
+        "كتاب تلوين",
+        "أقلام ملونة"
+      ]
+    }
   },
   {
     "seedKey": "atHome.learn-basic-coding",
@@ -1428,7 +2446,20 @@
     ],
     "requiredItems": [
       "Computer"
-    ]
+    ],
+    "ar": {
+      "title": "تعلّم أساسيات البرمجة",
+      "description": "اكتب أول أسطر كود لك.",
+      "instructions": [
+        "اختر موقعًا للمبتدئين",
+        "تعلّم الطباعة والمتغيرات",
+        "اكتب برنامجًا صغيرًا",
+        "شغّله"
+      ],
+      "requiredItems": [
+        "كمبيوتر"
+      ]
+    }
   },
   {
     "seedKey": "atHome.bake-cupcakes-and-decorate",
@@ -1448,7 +2479,22 @@
       "Flour",
       "Sugar",
       "Frosting"
-    ]
+    ],
+    "ar": {
+      "title": "اخبز كب كيك وزيّنه",
+      "description": "كيكات صغيرة وإبداع كبير.",
+      "instructions": [
+        "اخبز كب كيك بسيط",
+        "حضّر الكريمة",
+        "زيّنه وأضف السبرينكلز",
+        "شاركه"
+      ],
+      "requiredItems": [
+        "طحين",
+        "سكر",
+        "كريمة تزيين"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-a-gratitude-jar",
@@ -1467,7 +2513,21 @@
     "requiredItems": [
       "Jar",
       "Paper"
-    ]
+    ],
+    "ar": {
+      "title": "اصنع برطمان الامتنان",
+      "description": "اجمع اللحظات السعيدة.",
+      "instructions": [
+        "جيب برطمانًا",
+        "اكتب عشر أشياء حلوة على أوراق",
+        "اطوِها وحطها فيه",
+        "أضف وحدة كل يوم"
+      ],
+      "requiredItems": [
+        "برطمان",
+        "ورق"
+      ]
+    }
   },
   {
     "seedKey": "atHome.learn-a-language-for-20-minutes",
@@ -1483,7 +2543,18 @@
       "Learn ten new words",
       "Use one in a sentence"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تعلّم لغة لمدة 20 دقيقة",
+      "description": "خطوات يومية صغيرة للغة جديدة.",
+      "instructions": [
+        "اختر لغة",
+        "افتح تطبيق تعليم",
+        "تعلّم عشر كلمات جديدة",
+        "استخدم وحدة في جملة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.create-a-comic-strip",
@@ -1502,7 +2573,21 @@
     "requiredItems": [
       "Paper",
       "Pens"
-    ]
+    ],
+    "ar": {
+      "title": "ارسم قصة مصورة",
+      "description": "احكِ قصة في أربع مربعات.",
+      "instructions": [
+        "ارسم أربع مربعات",
+        "ابتكر شخصية",
+        "أضف مشكلة مضحكة",
+        "اكتب فقاعات الكلام"
+      ],
+      "requiredItems": [
+        "ورق",
+        "أقلام"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-breakfast-in-bed",
@@ -1520,7 +2605,20 @@
     ],
     "requiredItems": [
       "Tray"
-    ]
+    ],
+    "ar": {
+      "title": "فطور في السرير",
+      "description": "دلّل نفسك أو أحد غيرك.",
+      "instructions": [
+        "حضّر فطورًا بسيطًا",
+        "جهّز صينية",
+        "أضف وردة أو ورقة لطيفة",
+        "قدّمه في السرير"
+      ],
+      "requiredItems": [
+        "صينية"
+      ]
+    }
   },
   {
     "seedKey": "atHome.do-a-plank-challenge",
@@ -1536,7 +2634,18 @@
       "Rest and try again",
       "Write your record"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تحدّي البلانك",
+      "description": "كم تقدر تصمد؟",
+      "instructions": [
+        "سوِّ إحماء",
+        "اثبت على وضعية البلانك قد ما تقدر",
+        "ارتح وحاول مرة ثانية",
+        "سجّل رقمك"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-mood-board",
@@ -1552,7 +2661,18 @@
       "Arrange on one canvas",
       "Save it as a wallpaper"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اصنع لوحة مزاج",
+      "description": "اجمع إحساسًا معينًا في صور.",
+      "instructions": [
+        "اختر مزاجًا أو فصلًا",
+        "اجمع صورًا من النت",
+        "رتّبها في تصميم واحد",
+        "احفظها خلفية للجوال"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.try-mindful-eating",
@@ -1568,7 +2688,18 @@
       "Eat very slowly",
       "Notice every flavor"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب الأكل بتمهّل",
+      "description": "تذوّق الأكل كأنها أول مرة.",
+      "instructions": [
+        "اختر سناك صغير",
+        "تأمّله وشمّه",
+        "كُله ببطء شديد",
+        "لاحظ كل نكهة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-family-recipe",
@@ -1584,7 +2715,18 @@
       "Cook it together",
       "Write the recipe down"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اطبخ وصفة عائلية",
+      "description": "اطبخ طبقًا مليانًا ذكريات.",
+      "instructions": [
+        "اطلب وصفة من أحد أقاربك",
+        "جهّز المكونات",
+        "اطبخوها مع بعض",
+        "اكتب الوصفة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.organize-a-drawer",
@@ -1600,7 +2742,18 @@
       "Group similar things",
       "Put back neatly"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "رتّب درجًا",
+      "description": "إنجاز صغير للترتيب.",
+      "instructions": [
+        "فرّغ درجًا واحدًا",
+        "ارمِ اللي ما تحتاجه",
+        "جمّع الأشياء المتشابهة",
+        "رجّعها بترتيب"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.have-a-game-tournament",
@@ -1618,7 +2771,20 @@
     ],
     "requiredItems": [
       "Game console"
-    ]
+    ],
+    "ar": {
+      "title": "سوِّ بطولة ألعاب",
+      "description": "ألعاب فيديو بجدول مباريات.",
+      "instructions": [
+        "اختر لعبة",
+        "سوِّ جدول المباريات",
+        "العبوا المباريات",
+        "توّجوا البطل"
+      ],
+      "requiredItems": [
+        "جهاز ألعاب"
+      ]
+    }
   },
   {
     "seedKey": "atHome.learn-chess-openings",
@@ -1636,7 +2802,20 @@
     ],
     "requiredItems": [
       "Chess set"
-    ]
+    ],
+    "ar": {
+      "title": "تعلّم افتتاحيات الشطرنج",
+      "description": "ابدأ كل مباراة أقوى.",
+      "instructions": [
+        "رتّب الرقعة",
+        "تعلّم افتتاحية مشهورة",
+        "العبها عشر مرات",
+        "العب مباراة حقيقية"
+      ],
+      "requiredItems": [
+        "رقعة شطرنج"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-candles",
@@ -1656,7 +2835,22 @@
       "Wax",
       "Wick",
       "Jar"
-    ]
+    ],
+    "ar": {
+      "title": "اصنع شموعًا",
+      "description": "اصنع شمعتك المعطّرة بنفسك.",
+      "instructions": [
+        "ذوّب الشمع بهدوء",
+        "أضف العطر",
+        "صبّه في برطمان مع فتيل",
+        "خلّه يتماسك طول الليل"
+      ],
+      "requiredItems": [
+        "شمع",
+        "فتيل",
+        "برطمان"
+      ]
+    }
   },
   {
     "seedKey": "atHome.read-poetry-aloud",
@@ -1672,7 +2866,18 @@
       "Read them out loud",
       "Write a line of your own"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اقرأ شعرًا بصوت عالٍ",
+      "description": "أعطِ الكلمات صوتًا.",
+      "instructions": [
+        "اختر ديوانًا أو موقع شعر",
+        "اختر ثلاث قصائد",
+        "اقرأها بصوت عالٍ",
+        "اكتب بيتًا من عندك"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-fruit-platter",
@@ -1690,7 +2895,20 @@
     ],
     "requiredItems": [
       "Fruit"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل طبق فواكه",
+      "description": "حوّل الفواكه لفن.",
+      "instructions": [
+        "اختر فواكه ملونة",
+        "قطّعها بأشكال",
+        "رتّبها في طبق كبير",
+        "شاركها مع العائلة"
+      ],
+      "requiredItems": [
+        "فواكه"
+      ]
+    }
   },
   {
     "seedKey": "atHome.write-a-thank-you-note",
@@ -1706,7 +2924,18 @@
       "Say how it helped",
       "Send it"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اكتب رسالة شكر",
+      "description": "الامتنان يفرّح شخصين.",
+      "instructions": [
+        "فكّر بشخص ساعدك",
+        "اكتب وش سوّى",
+        "قل له كيف فرق معك",
+        "أرسلها"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.do-a-stretching-routine",
@@ -1722,7 +2951,18 @@
       "Stretch your legs",
       "Breathe deeply"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "سوِّ روتين تمدّد",
+      "description": "فكّ العضلات المشدودة.",
+      "instructions": [
+        "ابدأ برقبتك",
+        "انتقل للكتفين والظهر",
+        "مدّد رجولك",
+        "تنفّس بعمق"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.learn-to-knit",
@@ -1741,7 +2981,21 @@
     "requiredItems": [
       "Yarn",
       "Knitting needles"
-    ]
+    ],
+    "ar": {
+      "title": "تعلّم الحياكة",
+      "description": "ابدأ أول وشاح لك.",
+      "instructions": [
+        "جيب صوفًا وإبرًا",
+        "تعلّم بداية الغرز",
+        "تدرّب على الغرزة الأساسية",
+        "احِك عشر صفوف"
+      ],
+      "requiredItems": [
+        "صوف",
+        "إبر حياكة"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-a-healthy-snack-box",
@@ -1759,7 +3013,20 @@
     ],
     "requiredItems": [
       "Containers"
-    ]
+    ],
+    "ar": {
+      "title": "جهّز علبة سناكات صحية",
+      "description": "جهّز سناكات الأسبوع.",
+      "instructions": [
+        "اغسل الخضار وقطّعها",
+        "قسّم المكسرات والفواكه",
+        "عبّيها في علب",
+        "خزّنها في الثلاجة"
+      ],
+      "requiredItems": [
+        "علب"
+      ]
+    }
   },
   {
     "seedKey": "atHome.dance-party-for-one",
@@ -1775,7 +3042,18 @@
       "Dance like nobody is watching",
       "Cool down with water"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "حفلة رقص لحالك",
+      "description": "علّ الصوت وتحرّك.",
+      "instructions": [
+        "اختر أغاني حماسية",
+        "فضِّ مساحة",
+        "ارقص كأن ما أحد يشوفك",
+        "برّد نفسك بشربة ماء"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.try-a-brain-game-app",
@@ -1791,7 +3069,18 @@
       "Beat your best score",
       "Try a harder level"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب تطبيق ألعاب ذكاء",
+      "description": "ألغاز سريعة لعقل حاد.",
+      "instructions": [
+        "نزّل تطبيق ألغاز",
+        "العب ثلاث ألعاب",
+        "اكسر أعلى رقم لك",
+        "جرّب مستوى أصعب"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-homemade-pasta",
@@ -1810,7 +3099,21 @@
     "requiredItems": [
       "Flour",
       "Eggs"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل باستا في البيت",
+      "description": "الباستا الطازجة طعمها خيالي.",
+      "instructions": [
+        "اخلط الطحين والبيض",
+        "اعجن العجينة",
+        "افردها وقطّعها رفيعة",
+        "اسلقها دقيقتين"
+      ],
+      "requiredItems": [
+        "طحين",
+        "بيض"
+      ]
+    }
   },
   {
     "seedKey": "atHome.decorate-a-tote-bag",
@@ -1829,7 +3132,21 @@
     "requiredItems": [
       "Tote bag",
       "Fabric paint"
-    ]
+    ],
+    "ar": {
+      "title": "زيّن شنطة قماش",
+      "description": "شنطة لك أنت وبس.",
+      "instructions": [
+        "جيب شنطة قماش سادة",
+        "ارسم تصميمًا مبدئيًا",
+        "لوّنها بألوان القماش",
+        "خلّها تنشف"
+      ],
+      "requiredItems": [
+        "شنطة قماش",
+        "ألوان قماش"
+      ]
+    }
   },
   {
     "seedKey": "atHome.rewatch-a-childhood-cartoon",
@@ -1845,7 +3162,18 @@
       "Watch an episode",
       "Share a memory"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "أعد مشاهدة كرتون طفولتك",
+      "description": "رحلة حنين للماضي.",
+      "instructions": [
+        "اختر كرتونك المفضل",
+        "سوِّ سناك من أيام الطفولة",
+        "شاهد حلقة",
+        "شارك ذكرى"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.learn-basic-first-aid",
@@ -1861,7 +3189,18 @@
       "Learn the emergency number",
       "Check your first aid kit"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تعلّم أساسيات الإسعافات الأولية",
+      "description": "مهارة ممكن تساعد أحد.",
+      "instructions": [
+        "شاهد فيديو موثوق عن الإسعافات الأولية",
+        "تعلّم كيف تعالج الجروح الصغيرة",
+        "احفظ رقم الطوارئ",
+        "شيّك على شنطة الإسعافات"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.practice-photography-at-home",
@@ -1877,7 +3216,18 @@
       "Try different angles",
       "Edit your best shot"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تدرّب على التصوير في البيت",
+      "description": "لقِ الجمال في الأشياء اليومية.",
+      "instructions": [
+        "اختر خمس أشياء",
+        "لقِ إضاءة حلوة من الشباك",
+        "جرّب زوايا مختلفة",
+        "عدّل أحلى لقطة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-recipe-book",
@@ -1895,7 +3245,20 @@
     ],
     "requiredItems": [
       "Notebook"
-    ]
+    ],
+    "ar": {
+      "title": "اصنع كتاب وصفات",
+      "description": "اجمع وصفاتك المفضلة.",
+      "instructions": [
+        "اجمع الوصفات اللي تحبها",
+        "اكتبها أو اطبعها",
+        "قسّمها حسب نوع الوجبة",
+        "زيّن الغلاف"
+      ],
+      "requiredItems": [
+        "دفتر"
+      ]
+    }
   },
   {
     "seedKey": "atHome.try-embroidery",
@@ -1915,7 +3278,22 @@
       "Fabric",
       "Hoop",
       "Thread"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب التطريز",
+      "description": "طرّز تصميمًا صغيرًا.",
+      "instructions": [
+        "ارسم تصميمًا بسيطًا على القماش",
+        "ثبّته في الطارة",
+        "تدرّب على الغرزة الخلفية",
+        "كمّل الحدود"
+      ],
+      "requiredItems": [
+        "قماش",
+        "طارة",
+        "خيط"
+      ]
+    }
   },
   {
     "seedKey": "atHome.rate-your-snacks",
@@ -1933,7 +3311,20 @@
     ],
     "requiredItems": [
       "Snacks"
-    ]
+    ],
+    "ar": {
+      "title": "قيّم سناكاتك",
+      "description": "صِر ناقد سناكات.",
+      "instructions": [
+        "اختر خمس سناكات",
+        "تذوّق كل وحدة",
+        "قيّم الطعم والقرمشة",
+        "توّج الفائز"
+      ],
+      "requiredItems": [
+        "سناكات"
+      ]
+    }
   },
   {
     "seedKey": "atHome.write-a-song",
@@ -1949,7 +3340,18 @@
       "Add two verses",
       "Hum a melody"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اكتب أغنية",
+      "description": "حوّل مشاعرك لموسيقى.",
+      "instructions": [
+        "اختر فكرة",
+        "اكتب الكورس أول",
+        "أضف مقطعين",
+        "دندن لحنًا"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-dream-room-plan",
@@ -1965,7 +3367,18 @@
       "Sketch the layout",
       "List what to change first"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "خطّط لغرفة أحلامك",
+      "description": "صمّم غرفتك المثالية.",
+      "instructions": [
+        "قِس غرفتك",
+        "اجمع صورًا ملهمة",
+        "ارسم التوزيع",
+        "اكتب وش تغيّر أول"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.learn-to-make-arabic-coffee",
@@ -1985,7 +3398,22 @@
       "Arabic coffee",
       "Cardamom",
       "Dates"
-    ]
+    ],
+    "ar": {
+      "title": "تعلّم تسوي قهوة عربية",
+      "description": "أتقن القهوة العربية الأصيلة.",
+      "instructions": [
+        "حمّس القهوة تحميصًا خفيفًا أو جهّزها",
+        "اغلها مع الهيل",
+        "خلّها تركد",
+        "قدّمها مع التمر"
+      ],
+      "requiredItems": [
+        "قهوة عربية",
+        "هيل",
+        "تمر"
+      ]
+    }
   },
   {
     "seedKey": "atHome.try-a-silent-hour",
@@ -2001,7 +3429,18 @@
       "Stay silent for one hour",
       "Notice how you feel"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب ساعة صمت",
+      "description": "ساعة تركيز بهدوء.",
+      "instructions": [
+        "طفِّ الأصوات",
+        "اختر نشاطًا هادئًا",
+        "اصمت لمدة ساعة",
+        "لاحظ وش تحس"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-shadow-puppets",
@@ -2019,7 +3458,20 @@
     ],
     "requiredItems": [
       "Flashlight"
-    ]
+    ],
+    "ar": {
+      "title": "اصنع خيال الظل",
+      "description": "سوِّ حيوانات بيدينك.",
+      "instructions": [
+        "طفِّ الأنوار",
+        "وجّه كشافًا على الجدار",
+        "تعلّم ثلاث أشكال",
+        "احكِ قصة"
+      ],
+      "requiredItems": [
+        "كشاف"
+      ]
+    }
   },
   {
     "seedKey": "atHome.play-charades",
@@ -2035,7 +3487,18 @@
       "Act without words",
       "Keep score"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "العب بدون كلام (تمثيل صامت)",
+      "description": "مثّلها بدون ما تتكلم.",
+      "instructions": [
+        "اكتب أسماء أفلام أو حيوانات",
+        "قسّموا أنفسكم فرقًا",
+        "مثّلوا بدون كلام",
+        "سجّلوا النقاط"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.start-a-daily-habit",
@@ -2051,7 +3514,18 @@
       "Do it today",
       "Track it for a week"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "ابدأ عادة يومية",
+      "description": "خطوات صغيرة وتغيير كبير.",
+      "instructions": [
+        "اختر عادة صغيرة جدًا",
+        "اربطها بشيء تسويه أصلًا",
+        "سوّها اليوم",
+        "تابعها أسبوعًا"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-map-of-your-dreams",
@@ -2070,7 +3544,21 @@
     "requiredItems": [
       "Map",
       "Markers"
-    ]
+    ],
+    "ar": {
+      "title": "اصنع خريطة أحلامك",
+      "description": "الأماكن اللي تبي تشوفها.",
+      "instructions": [
+        "اطبع خريطة العالم أو ارسمها",
+        "حدّد الأماكن اللي تبي تزورها",
+        "أضف صورًا",
+        "علّقها"
+      ],
+      "requiredItems": [
+        "خريطة",
+        "أقلام تحديد"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-chocolate-covered-fruit",
@@ -2089,7 +3577,21 @@
     "requiredItems": [
       "Chocolate",
       "Fruit"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل فواكه بالشوكولاتة",
+      "description": "حلى بسيط وفخم.",
+      "instructions": [
+        "ذوّب الشوكولاتة",
+        "غمّس الفراولة أو الموز",
+        "أضف السبرينكلز",
+        "برّدها لين تتماسك"
+      ],
+      "requiredItems": [
+        "شوكولاتة",
+        "فواكه"
+      ]
+    }
   },
   {
     "seedKey": "atHome.learn-basic-sewing",
@@ -2108,7 +3610,21 @@
     "requiredItems": [
       "Needle",
       "Thread"
-    ]
+    ],
+    "ar": {
+      "title": "تعلّم أساسيات الخياطة",
+      "description": "ركّب زرًا مثل المحترفين.",
+      "instructions": [
+        "أدخل الخيط في الإبرة",
+        "تعلّم الغرزة الأساسية",
+        "خيّط زرًا",
+        "صلّح قطعة ملابس"
+      ],
+      "requiredItems": [
+        "إبرة",
+        "خيط"
+      ]
+    }
   },
   {
     "seedKey": "atHome.clean-up-your-inbox",
@@ -2124,7 +3640,18 @@
       "Archive the rest",
       "Make folders"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "نظّف بريدك الإلكتروني",
+      "description": "صندوق بريد فاضي إحساس رهيب.",
+      "instructions": [
+        "ألغِ الاشتراكات المزعجة",
+        "احذف الرسائل القديمة",
+        "أرشف الباقي",
+        "سوِّ مجلدات"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.do-a-room-tour-video",
@@ -2140,7 +3667,18 @@
       "Record smoothly",
       "Add music"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "صوّر جولة في غرفتك",
+      "description": "استعرض مساحتك.",
+      "instructions": [
+        "رتّب المكان",
+        "خطّط مسار التصوير",
+        "صوّر بسلاسة",
+        "أضف موسيقى"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.create-a-family-tree",
@@ -2156,7 +3694,18 @@
       "Add dates and photos",
       "Share it with family"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اصنع شجرة العائلة",
+      "description": "اكتشف من وين جيت.",
+      "instructions": [
+        "اسأل أقاربك عن الأسماء",
+        "ارسم الشجرة",
+        "أضف التواريخ والصور",
+        "شاركها مع العائلة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.learn-mental-math-tricks",
@@ -2172,7 +3721,18 @@
       "Practice ten problems",
       "Challenge someone"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تعلّم حيل الحساب الذهني",
+      "description": "كن سريعًا مع الأرقام.",
+      "instructions": [
+        "تعلّم الضرب في 11",
+        "تعلّم النسب المئوية السريعة",
+        "حل عشر مسائل",
+        "تحدَّ أحدًا"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-rice-krispie-treats",
@@ -2192,7 +3752,22 @@
       "Cereal",
       "Marshmallows",
       "Butter"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل مربعات رايس كريسبي",
+      "description": "مقرمشة ولزجة وسهلة.",
+      "instructions": [
+        "ذوّب الزبدة والمارشميلو",
+        "اخلط معها حبوب الرز",
+        "اضغطها في صينية",
+        "قطّعها مربعات"
+      ],
+      "requiredItems": [
+        "حبوب رز مقرمشة",
+        "مارشميلو",
+        "زبدة"
+      ]
+    }
   },
   {
     "seedKey": "atHome.write-down-your-life-story",
@@ -2208,7 +3783,18 @@
       "Add how it shaped you",
       "Save it in a folder"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اكتب قصة حياتك",
+      "description": "أول فصل من مذكراتك.",
+      "instructions": [
+        "اختر أقدم ذكرى عندك",
+        "اكتب عنها بالتفصيل",
+        "أضف كيف أثّرت فيك",
+        "احفظها في ملف"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.play-would-you-rather",
@@ -2224,7 +3810,18 @@
       "Explain your choices",
       "Laugh a lot"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "العب لو خيروك",
+      "description": "اختيارات صعبة ومضحكة.",
+      "instructions": [
+        "اكتب عشر أسئلة",
+        "جاوبوا بالدور",
+        "اشرحوا اختياراتكم",
+        "اضحكوا كثير"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-cozy-reading-nook",
@@ -2243,7 +3840,21 @@
     "requiredItems": [
       "Pillows",
       "Lamp"
-    ]
+    ],
+    "ar": {
+      "title": "سوِّ ركن قراءة مريح",
+      "description": "سوِّ زاوية مخصصة للكتب.",
+      "instructions": [
+        "اختر زاوية",
+        "أضف مخدات وبطانية",
+        "أضف أباجورة",
+        "رصّ الكتب قريب"
+      ],
+      "requiredItems": [
+        "مخدات",
+        "أباجورة"
+      ]
+    }
   },
   {
     "seedKey": "atHome.learn-about-space",
@@ -2259,7 +3870,18 @@
       "Learn five facts",
       "Find it in the sky tonight"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تعلّم عن الفضاء",
+      "description": "استكشف الكون وأنت على الكنب.",
+      "instructions": [
+        "اختر كوكبًا",
+        "شاهد فيديو قصيرًا",
+        "تعلّم خمس معلومات",
+        "لقِه في السما الليلة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-tie-dye-shirts",
@@ -2278,7 +3900,21 @@
     "requiredItems": [
       "White shirt",
       "Fabric dye"
-    ]
+    ],
+    "ar": {
+      "title": "اصبغ تيشيرت بالربط",
+      "description": "دوامات من ألوان زاهية.",
+      "instructions": [
+        "لفّ تيشيرت أبيض",
+        "حط الصبغة",
+        "غلّفه وانتظر",
+        "اشطفه واكتشف النتيجة"
+      ],
+      "requiredItems": [
+        "تيشيرت أبيض",
+        "صبغة قماش"
+      ]
+    }
   },
   {
     "seedKey": "atHome.have-a-memory-lane-night",
@@ -2294,7 +3930,18 @@
       "Share stories",
       "Pick a favorite"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "ليلة الذكريات",
+      "description": "ارجع للأيام الحلوة.",
+      "instructions": [
+        "لقِ صورًا أو فيديوهات قديمة",
+        "شاهدوها مع بعض",
+        "تبادلوا القصص",
+        "اختاروا الأحلى"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-granola",
@@ -2314,7 +3961,22 @@
       "Oats",
       "Nuts",
       "Honey"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل جرانولا",
+      "description": "مقرمشة وأحلى من الجاهزة.",
+      "instructions": [
+        "اخلط الشوفان والمكسرات والعسل",
+        "افردها في صينية",
+        "اخبزها لين تتحمّر",
+        "خزّنها في برطمان"
+      ],
+      "requiredItems": [
+        "شوفان",
+        "مكسرات",
+        "عسل"
+      ]
+    }
   },
   {
     "seedKey": "atHome.try-speed-cleaning",
@@ -2330,7 +3992,18 @@
       "Put on upbeat music",
       "Stop when time is up"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب التنظيف السريع",
+      "description": "اضبط مؤقتًا وسابقه.",
+      "instructions": [
+        "اضبط مؤقتًا 15 دقيقة",
+        "نظّف غرفة وحدة بسرعة",
+        "شغّل موسيقى حماسية",
+        "وقّف لما يخلص الوقت"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.design-your-own-t-shirt",
@@ -2349,7 +4022,21 @@
     "requiredItems": [
       "Paper",
       "Markers"
-    ]
+    ],
+    "ar": {
+      "title": "صمّم تيشيرتك",
+      "description": "البس فنّك.",
+      "instructions": [
+        "ارسم أفكارًا مبدئية",
+        "اختر الألوان",
+        "ارسم التصميم النهائي",
+        "احفظه للطباعة"
+      ],
+      "requiredItems": [
+        "ورق",
+        "أقلام تلوين"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-a-birthday-calendar",
@@ -2365,7 +4052,18 @@
       "Set reminders",
       "Decorate it"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اصنع تقويم أعياد الميلاد",
+      "description": "لا تنسَ أي عيد ميلاد بعد اليوم.",
+      "instructions": [
+        "اكتب أسماء الأصدقاء والعائلة",
+        "أضف أعياد ميلادهم للتقويم",
+        "اضبط تذكيرات",
+        "زيّنه"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.play-a-memory-game",
@@ -2383,7 +4081,20 @@
     ],
     "requiredItems": [
       "Cards"
-    ]
+    ],
+    "ar": {
+      "title": "العب لعبة الذاكرة",
+      "description": "درّب ذاكرتك.",
+      "instructions": [
+        "رصّ البطاقات مقلوبة",
+        "اقلب اثنتين كل مرة",
+        "لقِ الأزواج المتطابقة",
+        "اكسر وقتك"
+      ],
+      "requiredItems": [
+        "بطاقات"
+      ]
+    }
   },
   {
     "seedKey": "atHome.learn-basic-photoshop",
@@ -2401,7 +4112,20 @@
     ],
     "requiredItems": [
       "Computer"
-    ]
+    ],
+    "ar": {
+      "title": "تعلّم أساسيات تعديل الصور",
+      "description": "عدّل مثل المصممين.",
+      "instructions": [
+        "افتح برنامج تعديل مجاني",
+        "تعلّم الطبقات",
+        "احذف خلفية صورة",
+        "سوِّ تعديلًا ممتعًا"
+      ],
+      "requiredItems": [
+        "كمبيوتر"
+      ]
+    }
   },
   {
     "seedKey": "atHome.make-kunafa",
@@ -2421,7 +4145,22 @@
       "Kunafa dough",
       "Cheese",
       "Syrup"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل كنافة",
+      "description": "حلى شرقي أصيل.",
+      "instructions": [
+        "جهّز العجينة بالزبدة",
+        "رصّ الجبن أو القشطة",
+        "اخبزها لين تتحمّر",
+        "صبّ القطر وقدّمها"
+      ],
+      "requiredItems": [
+        "عجينة كنافة",
+        "جبن",
+        "قطر"
+      ]
+    }
   },
   {
     "seedKey": "atHome.play-pictionary",
@@ -2440,7 +4179,21 @@
     "requiredItems": [
       "Paper",
       "Pen"
-    ]
+    ],
+    "ar": {
+      "title": "العب ارسم وخمّن",
+      "description": "ارسمها وخمّنها.",
+      "instructions": [
+        "اكتب كلمات على أوراق",
+        "قسّموا أنفسكم فرقًا",
+        "ارسم بدون حروف",
+        "خمّنوا قبل ما يخلص الوقت"
+      ],
+      "requiredItems": [
+        "ورق",
+        "قلم"
+      ]
+    }
   },
   {
     "seedKey": "atHome.have-a-no-spend-day",
@@ -2456,7 +4209,18 @@
       "Cook from what you have",
       "Note how much you saved"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "يوم بدون صرف",
+      "description": "استمتع بيوم بدون ما تشتري شيء.",
+      "instructions": [
+        "خطّط لأنشطة مجانية",
+        "احذف تطبيقات التسوق لهاليوم",
+        "اطبخ من الموجود",
+        "سجّل كم وفّرت"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-personal-website-plan",
@@ -2472,7 +4236,18 @@
       "Write a short bio",
       "Pick a name"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "خطّط لموقعك الشخصي",
+      "description": "خطّط لركنك في الإنترنت.",
+      "instructions": [
+        "حدّد الهدف منه",
+        "ارسم الصفحات",
+        "اكتب نبذة قصيرة",
+        "اختر اسمًا"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.learn-bird-calls",
@@ -2488,7 +4263,18 @@
       "Listen at the window",
       "Record what you hear"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تعلّم أصوات الطيور",
+      "description": "تعرّف على الطيور اللي حولك.",
+      "instructions": [
+        "لقِ تطبيق أصوات طيور",
+        "تعلّم ثلاثة أصوات شائعة",
+        "استمع من الشباك",
+        "سجّل اللي تسمعه"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-stuffed-dates",
@@ -2507,7 +4293,21 @@
     "requiredItems": [
       "Dates",
       "Nuts"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل تمرًا محشيًا",
+      "description": "حلى بسيط وأنيق.",
+      "instructions": [
+        "انزع نوى التمر",
+        "احشه بالمكسرات أو القشطة",
+        "غمّسه بالشوكولاتة إذا تبي",
+        "رتّبه في طبق"
+      ],
+      "requiredItems": [
+        "تمر",
+        "مكسرات"
+      ]
+    }
   },
   {
     "seedKey": "atHome.teach-someone-a-skill",
@@ -2523,7 +4323,18 @@
       "Teach a friend or family member",
       "Ask how it went"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "علّم أحدًا مهارة",
+      "description": "التعليم يعني تتعلم مرتين.",
+      "instructions": [
+        "اختر شيئًا تتقنه",
+        "خطّط لدرس صغير",
+        "علّمه صديقًا أو أحدًا من العائلة",
+        "اسأله عن رأيه"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.do-a-puzzle-box-challenge",
@@ -2539,7 +4350,18 @@
       "Hide clues around the house",
       "Watch someone solve it"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تحدّي صندوق الألغاز",
+      "description": "خبِّ هدية داخل ألغاز.",
+      "instructions": [
+        "اختر هدية صغيرة",
+        "اكتب ثلاثة ألغاز",
+        "خبِّ الأدلة في البيت",
+        "شاهد أحدًا يحلها"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-cozy-hot-chocolate",
@@ -2558,7 +4380,21 @@
     "requiredItems": [
       "Milk",
       "Chocolate"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل هوت شوكلت دافئ",
+      "description": "أدفى مشروب ممكن.",
+      "instructions": [
+        "سخّن الحليب",
+        "ذوّب فيه الشوكولاتة",
+        "أضف المارشميلو",
+        "اشربه تحت البطانية"
+      ],
+      "requiredItems": [
+        "حليب",
+        "شوكولاتة"
+      ]
+    }
   },
   {
     "seedKey": "atHome.practice-public-speaking",
@@ -2574,7 +4410,18 @@
       "Record yourself",
       "Watch and improve"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تدرّب على الإلقاء",
+      "description": "اكسب ثقة بصوتك.",
+      "instructions": [
+        "اختر موضوعًا تحبه",
+        "جهّز كلمة مدتها دقيقتين",
+        "صوّر نفسك",
+        "شاهد وطوّر"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-an-herbal-tea-blend",
@@ -2593,7 +4440,21 @@
     "requiredItems": [
       "Dried herbs",
       "Jar"
-    ]
+    ],
+    "ar": {
+      "title": "اصنع خلطة شاي أعشاب",
+      "description": "شايك الخاص بتوقيعك.",
+      "instructions": [
+        "اجمع نعناعًا أو بابونجًا أو مريمية",
+        "اخلطها في برطمان",
+        "حضّر كوبًا",
+        "سمِّ خلطتك"
+      ],
+      "requiredItems": [
+        "أعشاب مجففة",
+        "برطمان"
+      ]
+    }
   },
   {
     "seedKey": "atHome.have-a-quiet-art-hour",
@@ -2609,7 +4470,18 @@
       "Create freely for an hour",
       "Keep your favorite piece"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "ساعة فن هادئة",
+      "description": "فن بدون قوانين.",
+      "instructions": [
+        "اجمع أي أدوات فنية",
+        "شغّل موسيقى هادئة",
+        "أبدع بحرية لمدة ساعة",
+        "احتفظ بأحلى قطعة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-balcony-garden-corner",
@@ -2628,7 +4500,21 @@
     "requiredItems": [
       "Plants",
       "Pots"
-    ]
+    ],
+    "ar": {
+      "title": "سوِّ ركن حديقة في البلكونة",
+      "description": "حوّل زاوية صغيرة لمساحة خضراء.",
+      "instructions": [
+        "اختر زاوية مشمسة",
+        "أضف أصصًا ونباتات",
+        "حط كرسيًا صغيرًا",
+        "اسقها واستمتع"
+      ],
+      "requiredItems": [
+        "نباتات",
+        "أصص"
+      ]
+    }
   },
   {
     "seedKey": "atHome.try-a-cold-brew-coffee",
@@ -2647,7 +4533,21 @@
     "requiredItems": [
       "Coffee",
       "Jar"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب قهوة مقطّرة باردة",
+      "description": "قهوة ناعمة لبكرة.",
+      "instructions": [
+        "اخلط قهوة مطحونة خشن مع ماء بارد",
+        "خلّها في الثلاجة طول الليل",
+        "صفّها الصبح",
+        "قدّمها على ثلج"
+      ],
+      "requiredItems": [
+        "قهوة",
+        "برطمان"
+      ]
+    }
   },
   {
     "seedKey": "atHome.build-a-paper-airplane-contest",
@@ -2665,7 +4565,20 @@
     ],
     "requiredItems": [
       "Paper"
-    ]
+    ],
+    "ar": {
+      "title": "مسابقة طائرات ورقية",
+      "description": "طيارة مين توصل أبعد؟",
+      "instructions": [
+        "اطوِ ثلاث تصاميم مختلفة",
+        "حدّد خط البداية",
+        "ارمِ كل طيارة",
+        "قِس الفائزة"
+      ],
+      "requiredItems": [
+        "ورق"
+      ]
+    }
   },
   {
     "seedKey": "atHome.learn-five-arabic-proverbs",
@@ -2681,7 +4594,18 @@
       "Write them nicely",
       "Use one today"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تعلّم خمسة أمثال عربية",
+      "description": "حكمة في كلمات قليلة.",
+      "instructions": [
+        "لقِ خمسة أمثال",
+        "تعلّم معنى كل واحد",
+        "اكتبها بخط حلو",
+        "استخدم واحدًا اليوم"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "atHome.make-a-cozy-soup",
@@ -2700,7 +4624,21 @@
     "requiredItems": [
       "Vegetables",
       "Broth"
-    ]
+    ],
+    "ar": {
+      "title": "اعمل شوربة دافئة",
+      "description": "صحن دافئ يريّح.",
+      "instructions": [
+        "قطّع الخضار",
+        "اطبخها على نار هادئة مع المرق",
+        "تبّلها على ذوقك",
+        "قدّمها مع الخبز"
+      ],
+      "requiredItems": [
+        "خضار",
+        "مرق"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-new-cafe",
@@ -2718,7 +4656,20 @@
     ],
     "requiredItems": [
       "Wallet"
-    ]
+    ],
+    "ar": {
+      "title": "زُر كافيه جديد",
+      "description": "لقِ مكان قهوتك المفضل الجاي.",
+      "instructions": [
+        "ابحث عن كافيه ما جربته",
+        "اطلب شيئًا جديدًا",
+        "لقِ جلسة مريحة",
+        "قيّمه من عشرة"
+      ],
+      "requiredItems": [
+        "محفظة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.go-for-a-walk",
@@ -2736,7 +4687,20 @@
     ],
     "requiredItems": [
       "Comfy shoes"
-    ]
+    ],
+    "ar": {
+      "title": "اطلع تمشّى",
+      "description": "الهواء النقي يصفّي البال.",
+      "instructions": [
+        "البس حذاء مريح",
+        "اختر طريقًا جديدًا",
+        "امشِ بدون عجلة",
+        "لاحظ ثلاث أشياء جديدة"
+      ],
+      "requiredItems": [
+        "حذاء مريح"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-a-new-restaurant",
@@ -2754,7 +4718,20 @@
     ],
     "requiredItems": [
       "Wallet"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب مطعمًا جديدًا",
+      "description": "مغامرة نكهات جديدة.",
+      "instructions": [
+        "اختر مطبخًا نادرًا تاكل منه",
+        "احجز أو روح مباشرة",
+        "اطلب طبق المطعم المميز",
+        "شارك تقييمك"
+      ],
+      "requiredItems": [
+        "محفظة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-bookstore",
@@ -2770,7 +4747,18 @@
       "Read the first page of three books",
       "Pick one to take home"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر مكتبة لبيع الكتب",
+      "description": "ضيّع نفسك بين الرفوف.",
+      "instructions": [
+        "روح لمكتبة",
+        "تصفّح قسمًا ما تزوره عادة",
+        "اقرأ أول صفحة من ثلاث كتب",
+        "اختر واحدًا تاخذه"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-shopping",
@@ -2788,7 +4776,20 @@
     ],
     "requiredItems": [
       "Wallet"
-    ]
+    ],
+    "ar": {
+      "title": "روح تتسوّق",
+      "description": "شوية علاج بالتسوّق.",
+      "instructions": [
+        "اكتب قائمة قصيرة",
+        "زُر محلاتك المفضلة",
+        "جرّب لبسًا مختلفًا",
+        "التزم بميزانيتك"
+      ],
+      "requiredItems": [
+        "محفظة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.watch-a-movie",
@@ -2806,7 +4807,20 @@
     ],
     "requiredItems": [
       "Tickets"
-    ]
+    ],
+    "ar": {
+      "title": "شاهد فيلمًا في السينما",
+      "description": "شاشة كبيرة وسناكات أكبر.",
+      "instructions": [
+        "شيّك مواعيد العروض",
+        "احجز المقاعد",
+        "خذ فشار",
+        "استمتع بالفيلم"
+      ],
+      "requiredItems": [
+        "تذاكر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-bowling",
@@ -2822,7 +4836,18 @@
       "Play a full game",
       "Celebrate every strike"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب البولينج",
+      "description": "ضربات وضحك.",
+      "instructions": [
+        "لقِ صالة بولينج",
+        "استأجر الحذاء",
+        "العب جولة كاملة",
+        "احتفل بكل ضربة كاملة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-an-art-gallery",
@@ -2838,7 +4863,18 @@
       "Pick a favorite piece",
       "Learn about the artist"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر معرضًا فنيًا",
+      "description": "شوف العالم بعيون الفنانين.",
+      "instructions": [
+        "لقِ معرضًا قريبًا",
+        "امشِ على مهلك في كل قاعة",
+        "اختر قطعتك المفضلة",
+        "تعرّف على الفنان"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-flower-shop",
@@ -2854,7 +4890,18 @@
       "Pick a small bouquet",
       "Put it somewhere you will see it"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "روح محل ورد",
+      "description": "حاوط نفسك بالألوان.",
+      "instructions": [
+        "زُر محل ورد",
+        "شمّ ورودًا مختلفة",
+        "اختر باقة صغيرة",
+        "حطها في مكان تشوفه"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-picnic",
@@ -2873,7 +4920,21 @@
     "requiredItems": [
       "Blanket",
       "Snacks"
-    ]
+    ],
+    "ar": {
+      "title": "سوِّ نزهة",
+      "description": "الأكل أطعم في الهواء الطلق.",
+      "instructions": [
+        "جهّز سناكات ومشروبات",
+        "خذ بطانية",
+        "لقِ مكانًا مظللًا في حديقة",
+        "استرخِ واستمتع"
+      ],
+      "requiredItems": [
+        "بطانية",
+        "سناكات"
+      ]
+    }
   },
   {
     "seedKey": "goOut.explore-a-new-neighborhood",
@@ -2889,7 +4950,18 @@
       "Find one hidden gem",
       "Take a photo"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "استكشف حيًا جديدًا",
+      "description": "كن سائحًا في مدينتك.",
+      "instructions": [
+        "اختر منطقة ما تزورها",
+        "امشِ في شارعها الرئيسي",
+        "لقِ مكانًا مخفيًا مميزًا",
+        "صوّر صورة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.take-random-photos",
@@ -2907,7 +4979,20 @@
     ],
     "requiredItems": [
       "Phone"
-    ]
+    ],
+    "ar": {
+      "title": "صوّر صورًا عشوائية",
+      "description": "شوف الأشياء العادية بطريقة جديدة.",
+      "instructions": [
+        "اختر فكرة مثل الألوان أو الأبواب",
+        "تمشّى",
+        "صوّر 20 صورة",
+        "اختر أحلى ثلاث"
+      ],
+      "requiredItems": [
+        "جوال"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-a-new-dessert-place",
@@ -2923,7 +5008,18 @@
       "Share bites",
       "Rate it"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب محل حلويات جديد",
+      "description": "الحياة قصيرة، كُل حلى.",
+      "instructions": [
+        "لقِ محل حلويات",
+        "اطلب شيئًا ما جربته",
+        "تشاركوا اللقمات",
+        "قيّمه"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-museum",
@@ -2941,7 +5037,20 @@
     ],
     "requiredItems": [
       "Tickets"
-    ]
+    ],
+    "ar": {
+      "title": "زُر متحفًا",
+      "description": "سافر عبر الزمن والأفكار.",
+      "instructions": [
+        "اختر متحفًا",
+        "شيّك أوقات الدوام",
+        "استكشف كل الأدوار",
+        "تعلّم معلومة مدهشة"
+      ],
+      "requiredItems": [
+        "تذاكر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.go-cycling",
@@ -2960,7 +5069,21 @@
     "requiredItems": [
       "Bike",
       "Helmet"
-    ]
+    ],
+    "ar": {
+      "title": "اطلع بالدراجة",
+      "description": "حس بالهوا على عجلتين.",
+      "instructions": [
+        "جيب دراجة أو استأجر وحدة",
+        "اختر مسارًا آمنًا",
+        "سُق على راحتك",
+        "وقّف تشرب شيء"
+      ],
+      "requiredItems": [
+        "دراجة",
+        "خوذة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-pottery",
@@ -2976,7 +5099,18 @@
       "Shape a small bowl",
       "Pick a glaze"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب صناعة الفخار",
+      "description": "حط يدك في الطين.",
+      "instructions": [
+        "احجز جلسة فخار",
+        "تعلّم توسّط الطين",
+        "شكّل وعاء صغيرًا",
+        "اختر لون الطلاء"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.attend-a-workshop",
@@ -2992,7 +5126,18 @@
       "Join and participate",
       "Take home what you made"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "احضر ورشة عمل",
+      "description": "تعلّم مهارة جديدة مع غيرك.",
+      "instructions": [
+        "ابحث عن ورش قريبة",
+        "اختر وحدة تحمّسك",
+        "شارك وتفاعل",
+        "خذ معك اللي سويته"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-an-arcade",
@@ -3008,7 +5153,18 @@
       "Collect tickets",
       "Pick a prize"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "روح صالة ألعاب",
+      "description": "ألعاب وتذاكر وجوائز.",
+      "instructions": [
+        "اشحن بطاقة الألعاب",
+        "جرّب خمس ألعاب مختلفة",
+        "اجمع التذاكر",
+        "اختر جائزة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.watch-the-sunset",
@@ -3024,7 +5180,18 @@
       "Arrive 15 minutes early",
       "Watch the colors change"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تأمّل الغروب",
+      "description": "اختم يومك بسما حلوة.",
+      "instructions": [
+        "شيّك وقت الغروب",
+        "لقِ مكانًا مفتوحًا",
+        "وصِّل قبله بربع ساعة",
+        "شاهد الألوان تتغير"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.plan-a-mini-road-trip",
@@ -3043,7 +5210,21 @@
     "requiredItems": [
       "Car",
       "Snacks"
-    ]
+    ],
+    "ar": {
+      "title": "خطّط لرحلة برية قصيرة",
+      "description": "مغامرة قصيرة برّا المدينة.",
+      "instructions": [
+        "اختر مكانًا على بعد ساعة",
+        "سوِّ قائمة أغاني",
+        "جهّز سناكات",
+        "انطلق"
+      ],
+      "requiredItems": [
+        "سيارة",
+        "سناكات"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-new-park",
@@ -3059,7 +5240,18 @@
       "Find a bench to relax",
       "Look for birds"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر حديقة جديدة",
+      "description": "اكتشف مكانًا أخضر جديد.",
+      "instructions": [
+        "لقِ حديقة ما زرتها",
+        "امشِ في ممراتها",
+        "لقِ كرسيًا وارتح",
+        "دوّر على الطيور"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-a-new-brunch-place",
@@ -3075,7 +5267,18 @@
       "Try their signature dish",
       "Take your time"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب مكان برانش جديد",
+      "description": "أحلى وجبة في الويكند.",
+      "instructions": [
+        "لقِ مكان برانش",
+        "روح مع صديق",
+        "جرّب طبقهم المميز",
+        "خذ وقتك"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-farmers-market",
@@ -3093,7 +5296,20 @@
     ],
     "requiredItems": [
       "Bag"
-    ]
+    ],
+    "ar": {
+      "title": "روح سوق المزارعين",
+      "description": "طازج ومحلي وملوّن.",
+      "instructions": [
+        "لقِ سوقًا قريبًا",
+        "لفّ على كل البسطات",
+        "تذوّق العينات",
+        "اشترِ شيئًا طازجًا"
+      ],
+      "requiredItems": [
+        "كيس"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-ice-skating",
@@ -3111,7 +5327,20 @@
     ],
     "requiredItems": [
       "Warm clothes"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب التزلج على الجليد",
+      "description": "انزلق وتمايل واضحك.",
+      "instructions": [
+        "لقِ حلبة تزلج",
+        "استأجر الزلاجات",
+        "امسك الجدار بالبداية",
+        "جرّب لفة كاملة لحالك"
+      ],
+      "requiredItems": [
+        "ملابس دافئة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-local-exhibition",
@@ -3127,7 +5356,18 @@
       "Explore it fully",
       "Share your favorite part"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر معرضًا محليًا",
+      "description": "شوف وش يصير في مدينتك.",
+      "instructions": [
+        "شيّك قائمة الفعاليات",
+        "اختر معرضًا",
+        "استكشفه كامل",
+        "شارك أحلى جزء"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-window-shopping",
@@ -3143,7 +5383,18 @@
       "Try on something fun",
       "Leave your wallet closed"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تسوّق بالعين بس",
+      "description": "كل المتعة بدون صرف.",
+      "instructions": [
+        "زُر مولًا أو شارعًا",
+        "تصفّح محلاتك المفضلة",
+        "جرّب شيئًا ممتعًا",
+        "خلِّ محفظتك مسكّرة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.explore-a-new-mall",
@@ -3159,7 +5410,18 @@
       "Find a new store",
       "Grab a snack"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "استكشف مولًا جديدًا",
+      "description": "محلات جديدة ولقطات جديدة.",
+      "instructions": [
+        "اختر مولًا نادرًا تزوره",
+        "امشِ كل الأدوار",
+        "لقِ محلًا جديدًا",
+        "خذ سناك"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-dessert-date",
@@ -3175,7 +5437,18 @@
       "Order two things and share",
       "Rate them together"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "طلعة حلويات",
+      "description": "حلويات مع شخص حلو.",
+      "instructions": [
+        "ادعُ أحدًا",
+        "اختر محل حلويات",
+        "اطلبوا شيئين وتقاسموها",
+        "قيّموها مع بعض"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-a-fitness-class",
@@ -3193,7 +5466,20 @@
     ],
     "requiredItems": [
       "Sports clothes"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب حصة لياقة",
+      "description": "تحرّك مع مجموعة.",
+      "instructions": [
+        "لقِ حصة للمبتدئين",
+        "احجز حصة تجريبية",
+        "أعطِ أفضل ما عندك",
+        "تمدّد بعدها"
+      ],
+      "requiredItems": [
+        "ملابس رياضية"
+      ]
+    }
   },
   {
     "seedKey": "goOut.go-for-a-scenic-drive",
@@ -3211,7 +5497,20 @@
     ],
     "requiredItems": [
       "Car"
-    ]
+    ],
+    "ar": {
+      "title": "روح مشوار بالسيارة بإطلالة حلوة",
+      "description": "مناظر حلوة وموسيقى حلوة.",
+      "instructions": [
+        "اختر طريقًا بإطلالة",
+        "سوِّ قائمة أغاني",
+        "سُق على مهلك",
+        "وقّف للصور"
+      ],
+      "requiredItems": [
+        "سيارة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-library",
@@ -3227,7 +5526,18 @@
       "Read in a quiet corner",
       "Borrow a book"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر مكتبة عامة",
+      "description": "كنز هادئ مليان كتب.",
+      "instructions": [
+        "لقِ أقرب مكتبة عامة",
+        "تصفّح الكتب الجديدة",
+        "اقرأ في زاوية هادئة",
+        "استعر كتابًا"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-a-new-activity-class",
@@ -3243,7 +5553,18 @@
       "Listen to the instructor",
       "Have fun learning"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب حصة نشاط جديد",
+      "description": "رماية، تسلق، طبخ أو غيرها.",
+      "instructions": [
+        "اختر شيئًا جديدًا",
+        "احجز حصة",
+        "استمع للمدرب",
+        "استمتع بالتعلّم"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-beach",
@@ -3262,7 +5583,21 @@
     "requiredItems": [
       "Sunscreen",
       "Towel"
-    ]
+    ],
+    "ar": {
+      "title": "روح البحر",
+      "description": "شمس ورمل ونسمة بحر.",
+      "instructions": [
+        "جهّز واقي شمس وماء",
+        "لقِ مكانًا حلوًا",
+        "اسبح أو امشِ على الشاطئ",
+        "تأمّل الموج"
+      ],
+      "requiredItems": [
+        "واقي شمس",
+        "منشفة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-pet-cafe",
@@ -3278,7 +5613,18 @@
       "Order a drink",
       "Play with the animals"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر كافيه حيوانات",
+      "description": "قهوة مع أصدقاء بفرو.",
+      "instructions": [
+        "لقِ كافيه قطط أو حيوانات",
+        "اتبع قوانينهم",
+        "اطلب مشروبًا",
+        "العب مع الحيوانات"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-coffee-walk",
@@ -3294,7 +5640,18 @@
       "Talk or listen to music",
       "Enjoy the moment"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "مشوار قهوة",
+      "description": "القهوة في يدك والبال رايق.",
+      "instructions": [
+        "خذ قهوة سفري",
+        "امشِ في شارع حلو",
+        "سولف أو اسمع موسيقى",
+        "استمتع باللحظة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-mini-golf",
@@ -3310,7 +5667,18 @@
       "Play all the holes",
       "Celebrate hole-in-ones"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب الجولف المصغّر",
+      "description": "عقبات مضحكة ومنافسة ودية.",
+      "instructions": [
+        "لقِ ملعب جولف مصغّر",
+        "خذ مضربًا",
+        "العب كل الحفر",
+        "احتفل بكل ضربة من أول مرة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-cultural-center",
@@ -3326,7 +5694,18 @@
       "Explore exhibits",
       "Learn one new tradition"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر مركزًا ثقافيًا",
+      "description": "تعرّف على الثقافة والتراث.",
+      "instructions": [
+        "لقِ مركزًا ثقافيًا",
+        "شيّك الفعاليات الحالية",
+        "استكشف المعروضات",
+        "تعلّم عادة جديدة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-stargazing",
@@ -3344,7 +5723,20 @@
     ],
     "requiredItems": [
       "Blanket"
-    ]
+    ],
+    "ar": {
+      "title": "روح تتأمّل النجوم",
+      "description": "ابعد عن أضواء المدينة.",
+      "instructions": [
+        "سُق لمكان مظلم",
+        "خذ بطانية",
+        "استخدم تطبيق نجوم",
+        "لقِ شهابًا"
+      ],
+      "requiredItems": [
+        "بطانية"
+      ]
+    }
   },
   {
     "seedKey": "goOut.explore-a-new-restaurant-area",
@@ -3360,7 +5752,18 @@
       "Try one small bite in two places",
       "Save one for next time"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "استكشف منطقة مطاعم جديدة",
+      "description": "تمشّى في شارع مليان أكل.",
+      "instructions": [
+        "اختر شارع مطاعم",
+        "امشِ للآخر",
+        "جرّب لقمة صغيرة من مكانين",
+        "خلِّ واحدًا للمرة الجاية"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.take-a-spontaneous-adventure",
@@ -3376,7 +5779,18 @@
       "Say yes to something new",
       "Tell the story later"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "مغامرة عفوية",
+      "description": "بدون خطة، بس انطلق.",
+      "instructions": [
+        "اختر اتجاهًا عشوائيًا",
+        "وقّف عند أي شيء يلفت انتباهك",
+        "قل نعم لشيء جديد",
+        "احكِ القصة بعدين"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-kayaking",
@@ -3394,7 +5808,20 @@
     ],
     "requiredItems": [
       "Life jacket"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب التجديف بالكاياك",
+      "description": "جدّف فوق ماء هادئ.",
+      "instructions": [
+        "احجز كاياك",
+        "تعلّم حركة التجديف الأساسية",
+        "جدّف مع صديق",
+        "البس سترة النجاة"
+      ],
+      "requiredItems": [
+        "سترة نجاة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-rock-climbing",
@@ -3410,7 +5837,18 @@
       "Try beginner routes",
       "Celebrate reaching the top"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب التسلق",
+      "description": "اوصل لقمم جديدة.",
+      "instructions": [
+        "لقِ صالة تسلق",
+        "خذ مقدمة السلامة",
+        "جرّب مسارات المبتدئين",
+        "احتفل لما توصل فوق"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-zoo",
@@ -3428,7 +5866,20 @@
     ],
     "requiredItems": [
       "Tickets"
-    ]
+    ],
+    "ar": {
+      "title": "زُر حديقة حيوانات",
+      "description": "سلّم على حيوانات من كل العالم.",
+      "instructions": [
+        "شيّك أوقات الدوام",
+        "اختر حيوانات لازم تشوفها",
+        "احضر وقت الإطعام",
+        "صوّر كثير"
+      ],
+      "requiredItems": [
+        "تذاكر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.go-to-an-aquarium",
@@ -3446,7 +5897,20 @@
     ],
     "requiredItems": [
       "Tickets"
-    ]
+    ],
+    "ar": {
+      "title": "روح أكواريوم",
+      "description": "استكشف عالم ما تحت الماء.",
+      "instructions": [
+        "اشترِ التذاكر",
+        "زُر النفق",
+        "لقِ سمكتك المفضلة",
+        "تعلّم معلومة عن البحر"
+      ],
+      "requiredItems": [
+        "تذاكر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.ride-a-ferris-wheel",
@@ -3462,7 +5926,18 @@
       "Ride to the top",
       "Take a panorama photo"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "اركب عجلة دوّارة",
+      "description": "شوف المدينة من فوق.",
+      "instructions": [
+        "لقِ عجلة دوّارة",
+        "روح وقت الغروب",
+        "اطلع للقمة",
+        "صوّر بانوراما"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-an-amusement-park",
@@ -3480,7 +5955,20 @@
     ],
     "requiredItems": [
       "Tickets"
-    ]
+    ],
+    "ar": {
+      "title": "روح مدينة ملاهي",
+      "description": "ألعاب وصراخ ومتعة.",
+      "instructions": [
+        "اشترِ التذاكر",
+        "اختر الألعاب اللي لازم تجربها",
+        "كُل أكل الملاهي",
+        "اركب أخوف لعبة"
+      ],
+      "requiredItems": [
+        "تذاكر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.have-a-food-truck-crawl",
@@ -3496,7 +5984,18 @@
       "Share small portions",
       "Crown the best one"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جولة على عربات الأكل",
+      "description": "تذوّق أكل الشارع.",
+      "instructions": [
+        "لقِ منطقة عربات أكل",
+        "جرّب ثلاث عربات",
+        "تقاسموا حصصًا صغيرة",
+        "توّجوا الأفضل"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-historic-site",
@@ -3512,7 +6011,18 @@
       "Explore slowly",
       "Take photos of details"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر موقعًا تاريخيًا",
+      "description": "امشِ في مكان صار فيه التاريخ.",
+      "instructions": [
+        "اختر مكانًا تاريخيًا",
+        "اقرأ عنه أول",
+        "استكشف على مهلك",
+        "صوّر التفاصيل"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-horseback-riding",
@@ -3528,7 +6038,18 @@
       "Ride a calm trail",
       "Thank your horse"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب ركوب الخيل",
+      "description": "اركب خيلًا هادئًا.",
+      "instructions": [
+        "احجز في إسطبل",
+        "استمع للمرشد",
+        "اركب في مسار هادئ",
+        "اشكر خيلك"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-paintball",
@@ -3546,7 +6067,20 @@
     ],
     "requiredItems": [
       "Group of friends"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب البينت بول",
+      "description": "خطط جماعية وحماس.",
+      "instructions": [
+        "اجمع مجموعة",
+        "احجز جلسة",
+        "البس العدة كاملة",
+        "العب بنزاهة واستمتع"
+      ],
+      "requiredItems": [
+        "مجموعة أصدقاء"
+      ]
+    }
   },
   {
     "seedKey": "goOut.join-a-running-group",
@@ -3564,7 +6098,20 @@
     ],
     "requiredItems": [
       "Running shoes"
-    ]
+    ],
+    "ar": {
+      "title": "انضم لمجموعة جري",
+      "description": "اجروا مع بعض وروحوا أبعد.",
+      "instructions": [
+        "لقِ مجموعة للمبتدئين",
+        "سوِّ إحماء",
+        "اجرِ على سرعتك",
+        "تمدّدوا مع بعض"
+      ],
+      "requiredItems": [
+        "حذاء جري"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-botanical-garden",
@@ -3580,7 +6127,18 @@
       "Find the rarest plant",
       "Relax on a bench"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر حديقة نباتية",
+      "description": "عالم من النباتات والهدوء.",
+      "instructions": [
+        "شيّك أوقات الدوام",
+        "امشِ في كل الأقسام",
+        "لقِ أندر نبتة",
+        "ارتح على كرسي"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-karaoke-out",
@@ -3596,7 +6154,18 @@
       "Pick group songs",
       "Sing your heart out"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "كاريوكي برّا البيت",
+      "description": "غنّوا مع الأصدقاء في غرفة خاصة.",
+      "instructions": [
+        "احجز غرفة كاريوكي",
+        "ادعُ أصدقاءك",
+        "اختاروا أغاني جماعية",
+        "غنّوا من قلب"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-camping-for-the-night",
@@ -3616,7 +6185,22 @@
       "Tent",
       "Food",
       "Flashlight"
-    ]
+    ],
+    "ar": {
+      "title": "خيّم ليلة",
+      "description": "ليلة تحت النجوم.",
+      "instructions": [
+        "اختر مكان تخييم آمن",
+        "جهّز خيمة وأكل",
+        "نصّب الخيمة قبل الظلام",
+        "استمتع بشبّة النار"
+      ],
+      "requiredItems": [
+        "خيمة",
+        "أكل",
+        "كشاف"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-go-karting",
@@ -3632,7 +6216,18 @@
       "Race a few laps",
       "Check your lap times"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب الكارتينج",
+      "description": "سابق أصدقاءك.",
+      "instructions": [
+        "لقِ حلبة كارتينج",
+        "استمع لتعليمات السلامة",
+        "سابق كم لفة",
+        "شيّك أوقات لفاتك"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.volunteer-for-a-few-hours",
@@ -3648,7 +6243,18 @@
       "Help with a smile",
       "Reflect on the day"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تطوّع كم ساعة",
+      "description": "أعطِ من وقتك وحس بالرضا.",
+      "instructions": [
+        "لقِ مبادرة قريبة",
+        "سجّل في فترة",
+        "ساعد بابتسامة",
+        "تأمّل يومك"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-spice-market",
@@ -3664,7 +6270,18 @@
       "Ask the sellers questions",
       "Buy one new spice"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر سوق البهارات",
+      "description": "ألوان وروائح ونكهات.",
+      "instructions": [
+        "لقِ سوقًا شعبيًا",
+        "شمّ بهارات مختلفة",
+        "اسأل البيّاعين",
+        "اشترِ بهارًا جديدًا"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-live-show",
@@ -3682,7 +6299,20 @@
     ],
     "requiredItems": [
       "Tickets"
-    ]
+    ],
+    "ar": {
+      "title": "احضر عرضًا مباشرًا",
+      "description": "شاهد عرضًا على الطبيعة.",
+      "instructions": [
+        "شيّك الفعاليات القريبة",
+        "احجز التذاكر",
+        "تأنّق شوي",
+        "استمتع بالعرض"
+      ],
+      "requiredItems": [
+        "تذاكر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-an-escape-room",
@@ -3700,7 +6330,20 @@
     ],
     "requiredItems": [
       "Team"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب غرفة هروب",
+      "description": "حلّوا الألغاز قبل ما يخلص الوقت.",
+      "instructions": [
+        "احجز غرفة",
+        "خذ فريقك",
+        "فتّشوا كل زاوية",
+        "اهربوا في الوقت"
+      ],
+      "requiredItems": [
+        "فريق"
+      ]
+    }
   },
   {
     "seedKey": "goOut.go-trampoline-jumping",
@@ -3718,7 +6361,20 @@
     ],
     "requiredItems": [
       "Grip socks"
-    ]
+    ],
+    "ar": {
+      "title": "روح تنط على الترامبولين",
+      "description": "نُط كأنك طفل من جديد.",
+      "instructions": [
+        "لقِ صالة ترامبولين",
+        "البس جوارب مانعة للانزلاق",
+        "جرّب الشقلبات بأمان",
+        "العب الكرة الطائرة"
+      ],
+      "requiredItems": [
+        "جوارب مانعة للانزلاق"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-night-market",
@@ -3734,7 +6390,18 @@
       "Browse handmade goods",
       "Enjoy the atmosphere"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر سوقًا ليليًا",
+      "description": "أنوار وأكل وموسيقى.",
+      "instructions": [
+        "لقِ سوقًا ليليًا",
+        "جرّب أكل الشارع",
+        "تصفّح المنتجات اليدوية",
+        "استمتع بالأجواء"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-sunrise-breakfast",
@@ -3752,7 +6419,20 @@
     ],
     "requiredItems": [
       "Breakfast"
-    ]
+    ],
+    "ar": {
+      "title": "فطور مع الشروق",
+      "description": "ابدأ يومك مع الشمس.",
+      "instructions": [
+        "اصحَ بدري",
+        "جهّز فطورًا",
+        "لقِ إطلالة على الشرق",
+        "افطر والشمس تطلع"
+      ],
+      "requiredItems": [
+        "فطور"
+      ]
+    }
   },
   {
     "seedKey": "goOut.go-fishing",
@@ -3770,7 +6450,20 @@
     ],
     "requiredItems": [
       "Fishing rod"
-    ]
+    ],
+    "ar": {
+      "title": "روح تصيد سمك",
+      "description": "صبر وماء وهدوء.",
+      "instructions": [
+        "جيب عدة صيد أساسية",
+        "لقِ مكان صيد",
+        "ارمِ السنارة وانتظر",
+        "أطلقها أو خذها"
+      ],
+      "requiredItems": [
+        "سنارة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-archery",
@@ -3786,7 +6479,18 @@
       "Shoot a few rounds",
       "Track your best score"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب الرماية بالقوس",
+      "description": "ركّز وأصب الهدف.",
+      "instructions": [
+        "احجز جلسة رماية",
+        "تعلّم الوقفة",
+        "ارمِ كم جولة",
+        "سجّل أفضل نتيجة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.do-a-desert-trip",
@@ -3805,7 +6509,21 @@
     "requiredItems": [
       "Water",
       "Sunscreen"
-    ]
+    ],
+    "ar": {
+      "title": "رحلة للبر",
+      "description": "كثبان ذهبية وسما مفتوحة.",
+      "instructions": [
+        "انضم لرحلة برية",
+        "خذ معك ماء",
+        "جرّب التزلج على الرمل",
+        "تأمّل الغروب"
+      ],
+      "requiredItems": [
+        "ماء",
+        "واقي شمس"
+      ]
+    }
   },
   {
     "seedKey": "goOut.take-a-boat-ride",
@@ -3823,7 +6541,20 @@
     ],
     "requiredItems": [
       "Tickets"
-    ]
+    ],
+    "ar": {
+      "title": "جولة بالقارب",
+      "description": "استنشق نسمة البحر.",
+      "instructions": [
+        "لقِ جولة قارب",
+        "احجز مكانك",
+        "استمتع بالمنظر",
+        "صوّر من البحر"
+      ],
+      "requiredItems": [
+        "تذاكر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-science-center",
@@ -3841,7 +6572,20 @@
     ],
     "requiredItems": [
       "Tickets"
-    ]
+    ],
+    "ar": {
+      "title": "زُر مركزًا علميًا",
+      "description": "تعلّم باللمس واللعب.",
+      "instructions": [
+        "شيّك المعروضات",
+        "جرّب كل محطة تفاعلية",
+        "شاهد عرضًا مباشرًا",
+        "تعلّم معلومة رهيبة"
+      ],
+      "requiredItems": [
+        "تذاكر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-a-cooking-class",
@@ -3857,7 +6601,18 @@
       "Cook along",
       "Eat what you made"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب حصة طبخ",
+      "description": "تعلّم من شيف حقيقي.",
+      "instructions": [
+        "احجز حصة",
+        "البس ملابس مريحة",
+        "اطبخ معهم",
+        "كُل اللي سويته"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-sports-match",
@@ -3875,7 +6630,20 @@
     ],
     "requiredItems": [
       "Tickets"
-    ]
+    ],
+    "ar": {
+      "title": "احضر مباراة",
+      "description": "شجّع مع الجمهور.",
+      "instructions": [
+        "اختر مباراة",
+        "اشترِ التذاكر",
+        "البس ألوان الفريق",
+        "شجّع بصوت عالٍ"
+      ],
+      "requiredItems": [
+        "تذاكر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.have-a-board-game-cafe-night",
@@ -3891,7 +6659,18 @@
       "Learn a new game",
       "Order snacks"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "سهرة في كافيه ألعاب",
+      "description": "مئات الألعاب في مكان واحد.",
+      "instructions": [
+        "لقِ كافيه ألعاب طاولة",
+        "اطلب ترشيحًا من الموظفين",
+        "تعلّم لعبة جديدة",
+        "اطلب سناكات"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-on-a-photo-walk-at-night",
@@ -3909,7 +6688,20 @@
     ],
     "requiredItems": [
       "Phone"
-    ]
+    ],
+    "ar": {
+      "title": "جولة تصوير ليلية",
+      "description": "المدينة شكلها غير بالليل.",
+      "instructions": [
+        "اختر منطقة منوّرة",
+        "استخدم الوضع الليلي",
+        "صوّر الأنوار والانعكاسات",
+        "عدّل أحلى صورة"
+      ],
+      "requiredItems": [
+        "جوال"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-handmade-market",
@@ -3925,7 +6717,18 @@
       "Pick one handmade item",
       "Thank them"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر سوقًا للمنتجات اليدوية",
+      "description": "ادعم الصنّاع المحليين.",
+      "instructions": [
+        "لقِ سوق حرف",
+        "سولف مع الصنّاع",
+        "اختر قطعة يدوية",
+        "اشكرهم"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-bike-picnic",
@@ -3944,7 +6747,21 @@
     "requiredItems": [
       "Bike",
       "Snacks"
-    ]
+    ],
+    "ar": {
+      "title": "نزهة بالدراجة",
+      "description": "سُق لمكان حلو وكُل هناك.",
+      "instructions": [
+        "جهّز نزهة خفيفة",
+        "سُق لحديقة",
+        "كُل وارتح",
+        "ارجع على مهلك"
+      ],
+      "requiredItems": [
+        "دراجة",
+        "سناكات"
+      ]
+    }
   },
   {
     "seedKey": "goOut.go-swimming",
@@ -3963,7 +6780,21 @@
     "requiredItems": [
       "Swimsuit",
       "Towel"
-    ]
+    ],
+    "ar": {
+      "title": "روح تسبح",
+      "description": "تمرين منعش.",
+      "instructions": [
+        "لقِ مسبحًا",
+        "جهّز شنطة السباحة",
+        "اسبح كم لفة",
+        "ارتح بعدها"
+      ],
+      "requiredItems": [
+        "ملابس سباحة",
+        "منشفة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-padel",
@@ -3981,7 +6812,20 @@
     ],
     "requiredItems": [
       "Racket"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب البادل",
+      "description": "رياضة المضرب اللي الكل يحبها.",
+      "instructions": [
+        "احجز ملعبًا",
+        "لقِ ثلاثة أصدقاء",
+        "تعلّم الأساسيات",
+        "العبوا مباراة"
+      ],
+      "requiredItems": [
+        "مضرب"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-planetarium",
@@ -3999,7 +6843,20 @@
     ],
     "requiredItems": [
       "Tickets"
-    ]
+    ],
+    "ar": {
+      "title": "زُر قبة فلكية",
+      "description": "سافر في الفضاء داخل قبة.",
+      "instructions": [
+        "شيّك مواعيد العروض",
+        "خذ التذاكر",
+        "شاهد العرض",
+        "تعلّم عن كوكب"
+      ],
+      "requiredItems": [
+        "تذاكر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.go-to-a-car-show",
@@ -4015,7 +6872,18 @@
       "Pick your dream car",
       "Take photos"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "روح معرض سيارات",
+      "description": "سيارات لامعة وتصاميم رهيبة.",
+      "instructions": [
+        "لقِ معرض سيارات",
+        "تمشّى فيه",
+        "اختر سيارة أحلامك",
+        "صوّر"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-bubble-tea",
@@ -4031,7 +6899,18 @@
       "Choose your toppings",
       "Rate it"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب البابل تي",
+      "description": "مطاطي وحلو وممتع.",
+      "instructions": [
+        "لقِ محل بابل تي",
+        "اختر نكهة",
+        "اختر الإضافات",
+        "قيّمه"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.walk-along-the-corniche",
@@ -4047,7 +6926,18 @@
       "Watch the waves",
       "Grab a drink"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تمشّى على الكورنيش",
+      "description": "إطلالة بحر وهوا نقي.",
+      "instructions": [
+        "روح للواجهة البحرية",
+        "امشِ على راحتك",
+        "تأمّل الموج",
+        "خذ مشروبًا"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.do-a-treasure-hunt",
@@ -4063,7 +6953,18 @@
       "Invite friends to solve them",
       "Celebrate the finder"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "سوِّ رحلة بحث عن كنز",
+      "description": "استكشف بالأدلة.",
+      "instructions": [
+        "جهّز أدلة في حديقة",
+        "خبِّ جائزة صغيرة",
+        "ادعُ أصدقاءك يحلونها",
+        "احتفلوا باللي يلقاها"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-an-old-souq",
@@ -4079,7 +6980,18 @@
       "Try local snacks",
       "Buy a small souvenir"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر سوقًا قديمًا",
+      "description": "ادخل للماضي.",
+      "instructions": [
+        "روح لسوق شعبي",
+        "امشِ في الأزقة",
+        "جرّب سناكات محلية",
+        "اشترِ تذكارًا صغيرًا"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.take-a-dance-class",
@@ -4095,7 +7007,18 @@
       "Follow the teacher",
       "Have fun"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "خذ حصة رقص",
+      "description": "تحرّك على الإيقاع.",
+      "instructions": [
+        "لقِ حصة للمبتدئين",
+        "البس حذاء مريح",
+        "اتبع المدرب",
+        "استمتع"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-a-food-you-never-had",
@@ -4111,7 +7034,18 @@
       "Try at least three bites",
       "Rate it"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب أكلة ما جربتها",
+      "description": "كن شجاعًا مع ذوقك.",
+      "instructions": [
+        "لقِ مطعمًا من مطبخ جديد",
+        "اطلب شيئًا غريب عليك",
+        "جرّب ثلاث لقمات على الأقل",
+        "قيّمه"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-waterpark",
@@ -4130,7 +7064,21 @@
     "requiredItems": [
       "Swimsuit",
       "Sunscreen"
-    ]
+    ],
+    "ar": {
+      "title": "روح مدينة ألعاب مائية",
+      "description": "زحاليق ورشّ طول اليوم.",
+      "instructions": [
+        "اشترِ التذاكر",
+        "جهّز واقي شمس",
+        "جرّب كل زحليقة",
+        "استرخِ في النهر الكسول"
+      ],
+      "requiredItems": [
+        "ملابس سباحة",
+        "واقي شمس"
+      ]
+    }
   },
   {
     "seedKey": "goOut.go-hiking",
@@ -4149,7 +7097,21 @@
     "requiredItems": [
       "Water",
       "Shoes"
-    ]
+    ],
+    "ar": {
+      "title": "روح هايكنج",
+      "description": "مسارات وإطلالات وهوا نقي.",
+      "instructions": [
+        "اختر مسارًا للمبتدئين",
+        "جهّز ماء وسناكات",
+        "امشِ على سرعتك",
+        "استمتع بالمنظر من فوق"
+      ],
+      "requiredItems": [
+        "ماء",
+        "حذاء"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-friend-unannounced",
@@ -4167,7 +7129,20 @@
     ],
     "requiredItems": [
       "Small gift"
-    ]
+    ],
+    "ar": {
+      "title": "زُر صديقًا بدون موعد",
+      "description": "مفاجأة حلوة.",
+      "instructions": [
+        "اختر صديقًا قريبًا",
+        "أرسل له إنك قريب",
+        "خذ معك شيئًا حلوًا",
+        "استمتع بالسوالف"
+      ],
+      "requiredItems": [
+        "هدية صغيرة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.go-to-an-open-mic",
@@ -4183,7 +7158,18 @@
       "Cheer for the performers",
       "Maybe perform yourself"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "احضر أمسية مايك مفتوح",
+      "description": "شاهد مواهب جديدة تلمع.",
+      "instructions": [
+        "لقِ أمسية مايك مفتوح",
+        "خذ مقعدًا",
+        "شجّع المشاركين",
+        "يمكن تشارك أنت بعد"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-laser-tag",
@@ -4199,7 +7185,18 @@
       "Play two rounds",
       "Check the scoreboard"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب الليزر تاغ",
+      "description": "اركض واختبئ وسجّل.",
+      "instructions": [
+        "لقِ ساحة ليزر تاغ",
+        "كوّنوا فرقًا",
+        "العبوا جولتين",
+        "شيّكوا النتائج"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-rooftop-dinner",
@@ -4215,7 +7212,18 @@
       "Order slowly",
       "Enjoy the lights"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "عشاء على السطح",
+      "description": "عشاء بإطلالة على المدينة.",
+      "instructions": [
+        "لقِ مطعمًا على السطح",
+        "احجز طاولة وقت الغروب",
+        "اطلب على مهلك",
+        "استمتع بالأنوار"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-lake",
@@ -4231,7 +7239,18 @@
       "Feed the ducks",
       "Sit by the water"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر بحيرة",
+      "description": "ماء هادئ وسكينة.",
+      "instructions": [
+        "لقِ بحيرة قريبة",
+        "امشِ حولها",
+        "أطعم البط",
+        "اجلس جنب الماء"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-sandboarding",
@@ -4247,7 +7266,18 @@
       "Start on a small dune",
       "Try a bigger one"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب التزلج على الرمل",
+      "description": "تزلّج على الكثبان.",
+      "instructions": [
+        "انضم لرحلة برية",
+        "استأجر لوح تزلج",
+        "ابدأ من كثيب صغير",
+        "جرّب واحدًا أكبر"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-book-club",
@@ -4263,7 +7293,18 @@
       "Attend the meeting",
       "Share your thoughts"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "احضر نادي كتاب",
+      "description": "ناقش الكتب مع ناس جدد.",
+      "instructions": [
+        "لقِ نادي كتاب قريب",
+        "اقرأ الكتاب",
+        "احضر اللقاء",
+        "شارك رأيك"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-a-spa-day-out",
@@ -4279,7 +7320,18 @@
       "Turn off your phone",
       "Enjoy every minute"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "يوم سبا برّا البيت",
+      "description": "استرخِ في سبا حقيقي.",
+      "instructions": [
+        "احجز جلسة",
+        "وصِّل بدري",
+        "طفِّ جوالك",
+        "استمتع بكل دقيقة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.do-a-charity-run",
@@ -4295,7 +7347,18 @@
       "Train a little",
       "Run and raise support"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "شارك في جري خيري",
+      "description": "اجرِ لهدف نبيل.",
+      "instructions": [
+        "لقِ فعالية جري خيري",
+        "سجّل",
+        "تدرّب شوي",
+        "اجرِ وادعم القضية"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.explore-a-university-campus",
@@ -4311,7 +7374,18 @@
       "Visit the library",
       "Grab a coffee there"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "استكشف حرم جامعة",
+      "description": "تمشّى في حرم جامعي.",
+      "instructions": [
+        "اختر جامعة",
+        "امشِ في أهم مناطقها",
+        "زُر المكتبة",
+        "خذ قهوة من هناك"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-pottery-painting-studio",
@@ -4327,7 +7401,18 @@
       "Paint your design",
       "Pick it up after firing"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر مرسم تلوين فخار",
+      "description": "لوّن كوبك بنفسك.",
+      "instructions": [
+        "لقِ مرسمًا",
+        "اختر كوبًا أو صحنًا",
+        "لوّن تصميمك",
+        "استلمه بعد الحرق"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-bird-watching",
@@ -4345,7 +7430,20 @@
     ],
     "requiredItems": [
       "Binoculars"
-    ]
+    ],
+    "ar": {
+      "title": "روح تراقب الطيور",
+      "description": "لقِ الطيور في الطبيعة.",
+      "instructions": [
+        "لقِ حديقة أو أرض رطبة",
+        "خذ منظارًا",
+        "خلّك هادي",
+        "عُدّ الأنواع اللي تشوفها"
+      ],
+      "requiredItems": [
+        "منظار"
+      ]
+    }
   },
   {
     "seedKey": "goOut.go-to-a-comedy-show",
@@ -4363,7 +7461,20 @@
     ],
     "requiredItems": [
       "Tickets"
-    ]
+    ],
+    "ar": {
+      "title": "احضر عرض كوميدي",
+      "description": "اضحك لين يعورك بطنك.",
+      "instructions": [
+        "لقِ أمسية كوميدية",
+        "احجز التذاكر",
+        "اجلس مع أصدقاءك",
+        "اضحك براحتك"
+      ],
+      "requiredItems": [
+        "تذاكر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-skateboarding",
@@ -4382,7 +7493,21 @@
     "requiredItems": [
       "Helmet",
       "Pads"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب التزلج على اللوح",
+      "description": "تدحرج وتوازن وطِح بأمان.",
+      "instructions": [
+        "استأجر لوحًا أو استعره",
+        "البس الحمايات",
+        "تدرّب على أرض مستوية",
+        "جرّب منحدرًا خفيفًا"
+      ],
+      "requiredItems": [
+        "خوذة",
+        "واقيات"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-chocolate-shop",
@@ -4398,7 +7523,18 @@
       "Compare dark and milk",
       "Pick your favorite"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر محل شوكولاتة",
+      "description": "تذوّق شوكولاتة فاخرة.",
+      "instructions": [
+        "لقِ محل شوكولاتة فاخرة",
+        "جرّب علبة تذوق",
+        "قارن الداكنة بالحليب",
+        "اختر المفضلة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-ziplining",
@@ -4414,7 +7550,18 @@
       "Listen to the guide",
       "Enjoy the flight"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب الزيبلاين",
+      "description": "طِر في الهوا.",
+      "instructions": [
+        "لقِ مكان زيبلاين",
+        "البس الحزام",
+        "استمع للمرشد",
+        "استمتع بالطيران"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-shawarma-hunt",
@@ -4430,7 +7577,18 @@
       "Rate each one",
       "Crown the best"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "رحلة بحث عن أحلى شاورما",
+      "description": "لقِ أحلى شاورما في المدينة.",
+      "instructions": [
+        "اختر ثلاث محلات شاورما",
+        "اطلب نفس الطلب من كل محل",
+        "قيّم كل واحد",
+        "توّج الأفضل"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.tour-a-historic-mosque",
@@ -4446,7 +7604,18 @@
       "Admire the details",
       "Learn its history"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر مسجدًا تاريخيًا",
+      "description": "تأمّل جمال العمارة.",
+      "instructions": [
+        "لقِ مسجدًا مشهورًا مفتوحًا للزوار",
+        "البس لبسًا محتشمًا",
+        "تأمّل التفاصيل",
+        "تعرّف على تاريخه"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-pop-up-event",
@@ -4462,7 +7631,18 @@
       "Explore it",
       "Share a photo"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "احضر فعالية مؤقتة",
+      "description": "الحق عليها قبل ما تخلص.",
+      "instructions": [
+        "شيّك تطبيقات الفعاليات",
+        "اختر فعالية مؤقتة",
+        "استكشفها",
+        "شارك صورة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-a-mini-road-food-tour",
@@ -4478,7 +7658,18 @@
       "Drive or walk between them",
       "Pick a winner"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جولة أكل سريعة في المدينة",
+      "description": "كُل وأنت تلف المدينة.",
+      "instructions": [
+        "اكتب أربع أماكن مشهورة",
+        "اطلب طبقًا صغيرًا من كل مكان",
+        "سُق أو امشِ بينها",
+        "اختر الفائز"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-an-antique-shop",
@@ -4494,7 +7685,18 @@
       "Ask about one item's story",
       "Take a photo"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر محل تحف",
+      "description": "كنوز من الماضي.",
+      "instructions": [
+        "لقِ محل تحف",
+        "تصفّح على مهلك",
+        "اسأل عن قصة قطعة",
+        "صوّرها"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.join-a-community-cleanup",
@@ -4512,7 +7714,20 @@
     ],
     "requiredItems": [
       "Gloves"
-    ]
+    ],
+    "ar": {
+      "title": "شارك في حملة تنظيف",
+      "description": "خلِّ مدينتك تلمع.",
+      "instructions": [
+        "لقِ حملة تنظيف",
+        "خذ قفازات",
+        "اجمع النفايات",
+        "احتفلوا بالنتيجة"
+      ],
+      "requiredItems": [
+        "قفازات"
+      ]
+    }
   },
   {
     "seedKey": "goOut.go-to-a-drive-in-cinema",
@@ -4531,7 +7746,21 @@
     "requiredItems": [
       "Car",
       "Snacks"
-    ]
+    ],
+    "ar": {
+      "title": "روح سينما السيارات",
+      "description": "فيلم من داخل سيارتك.",
+      "instructions": [
+        "لقِ سينما سيارات",
+        "احجز مكانًا",
+        "خذ سناكات",
+        "استمتع بالفيلم تحت السما"
+      ],
+      "requiredItems": [
+        "سيارة",
+        "سناكات"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-indoor-skydiving",
@@ -4547,7 +7776,18 @@
       "Follow the instructor",
       "Enjoy the flight"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب القفز الحر الداخلي",
+      "description": "طِر بدون طيارة.",
+      "instructions": [
+        "احجز جلسة",
+        "شاهد فيديو السلامة",
+        "اتبع المدرب",
+        "استمتع بالطيران"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-juice-bar-tasting",
@@ -4563,7 +7803,18 @@
       "Compare flavors",
       "Pick your favorite"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تذوّق في محل عصيرات",
+      "description": "عصيرات وسموذي طازجة.",
+      "instructions": [
+        "لقِ محل عصيرات",
+        "اطلب تشكيلة تذوق أو مشروبين",
+        "قارن النكهات",
+        "اختر المفضل"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-farm",
@@ -4579,7 +7830,18 @@
       "Pick fruit if possible",
       "Buy fresh products"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر مزرعة",
+      "description": "تعرّف على الحيوانات والمنتجات الطازجة.",
+      "instructions": [
+        "لقِ مزرعة مفتوحة للزوار",
+        "أطعم الحيوانات",
+        "اقطف فواكه إذا ينفع",
+        "اشترِ منتجات طازجة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-snorkeling",
@@ -4597,7 +7859,20 @@
     ],
     "requiredItems": [
       "Swimsuit"
-    ]
+    ],
+    "ar": {
+      "title": "جرّب الغطس السطحي",
+      "description": "استكشف الشعاب المرجانية.",
+      "instructions": [
+        "احجز رحلة غطس سطحي",
+        "جهّز عدتك",
+        "اتبع المرشد",
+        "لقِ الأسماك الملونة"
+      ],
+      "requiredItems": [
+        "ملابس سباحة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-a-paint-and-sip-class",
@@ -4613,7 +7888,18 @@
       "Follow the painter",
       "Take home your canvas"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب حصة رسم مع مشروبات",
+      "description": "ارسم مع أصدقاءك مع موكتيلات.",
+      "instructions": [
+        "احجز حصة",
+        "خذ صديقًا معك",
+        "اتبع الرسّام",
+        "خذ لوحتك للبيت"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.explore-a-street-art-area",
@@ -4629,7 +7915,18 @@
       "Photograph your favorite murals",
       "Learn about the artists"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "استكشف منطقة فن الشارع",
+      "description": "لقِ الجداريات في المدينة.",
+      "instructions": [
+        "لقِ منطقة فن شارع",
+        "تمشّى فيها",
+        "صوّر جدارياتك المفضلة",
+        "تعرّف على الفنانين"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-late-night-snack-run",
@@ -4645,7 +7942,18 @@
       "Order something fun",
       "Enjoy the night air"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "مشوار سناك آخر الليل",
+      "description": "لقمة عفوية في نص الليل.",
+      "instructions": [
+        "اختر مكانًا يفتح لآخر الليل",
+        "روح مع صديق",
+        "اطلب شيئًا ممتعًا",
+        "استمتع بهوا الليل"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-tech-store",
@@ -4661,7 +7969,18 @@
       "Try a VR demo",
       "Make a wishlist"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر محل إلكترونيات",
+      "description": "جرّب أحدث الأجهزة.",
+      "instructions": [
+        "زُر محل إلكترونيات",
+        "جرّب الأجهزة الجديدة",
+        "جرّب تجربة واقع افتراضي",
+        "اكتب قائمة أمنيات"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-camel-riding",
@@ -4677,7 +7996,18 @@
       "Hold on tight",
       "Take a photo"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب ركوب الجمل",
+      "description": "تجربة صحراوية أصيلة.",
+      "instructions": [
+        "لقِ مكان لركوب الجمال",
+        "استمع للمسؤول",
+        "تمسّك زين",
+        "صوّر صورة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-festival",
@@ -4695,7 +8025,20 @@
     ],
     "requiredItems": [
       "Tickets"
-    ]
+    ],
+    "ar": {
+      "title": "احضر مهرجانًا",
+      "description": "موسيقى وأكل واحتفال.",
+      "instructions": [
+        "لقِ مهرجانًا قريبًا",
+        "خطّط يومك",
+        "جرّب الأكل",
+        "استمتع بالعروض"
+      ],
+      "requiredItems": [
+        "تذاكر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.have-a-coffee-tasting",
@@ -4711,7 +8054,18 @@
       "Compare the notes",
       "Pick your favorite bean"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تذوّق القهوة المختصة",
+      "description": "تذوّق القهوة مثل المحترفين.",
+      "instructions": [
+        "لقِ محل قهوة مختصة",
+        "اطلب تشكيلة تذوق",
+        "قارن النكهات",
+        "اختر حبوبك المفضلة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.take-a-public-city-tour",
@@ -4727,7 +8081,18 @@
       "Ask questions",
       "Thank the staff"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جولة عامة في المدينة",
+      "description": "شوف كيف تشتغل مدينتك.",
+      "instructions": [
+        "لقِ جولة عامة",
+        "احجز موعدًا",
+        "اسأل أسئلة",
+        "اشكر الموظفين"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-on-a-night-walk",
@@ -4743,7 +8108,18 @@
       "Enjoy the quiet",
       "Get a warm drink"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "مشي في الليل",
+      "description": "شوارع هادئة وهوا بارد.",
+      "instructions": [
+        "اختر طريقًا آمنًا ومنوّرًا",
+        "امشِ مع أحد",
+        "استمتع بالهدوء",
+        "خذ مشروبًا دافئًا"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-a-frozen-yogurt-bar",
@@ -4759,7 +8135,18 @@
       "Add fun toppings",
       "Rate your creation"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب محل فروزن يوقرت",
+      "description": "سوِّ كوبك على كيفك.",
+      "instructions": [
+        "لقِ محل فروزن يوقرت",
+        "اخلط النكهات",
+        "أضف إضافات ممتعة",
+        "قيّم ابتكارك"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.play-trampoline-dodgeball",
@@ -4775,7 +8162,18 @@
       "Play a few rounds",
       "Cool down"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "العب دودج بول على الترامبولين",
+      "description": "سريعة ونطاطة وصاخبة.",
+      "instructions": [
+        "لقِ صالة فيها دودج بول",
+        "كوّنوا فرقًا",
+        "العبوا كم جولة",
+        "ارتاحوا بعدها"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-flower-field",
@@ -4791,7 +8189,18 @@
       "Walk the rows",
       "Take photos"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر حقل ورود",
+      "description": "امشِ بين الزهور.",
+      "instructions": [
+        "لقِ حقل ورود موسمي",
+        "روح بدري",
+        "امشِ بين الصفوف",
+        "صوّر"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-spontaneous-photo-shoot",
@@ -4807,7 +8216,18 @@
       "Have a friend take photos",
       "Pick the best ones"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جلسة تصوير عفوية",
+      "description": "كن الموديل ليوم.",
+      "instructions": [
+        "اختر مكانًا حلوًا",
+        "تأنّق",
+        "خلِّ صديقك يصوّرك",
+        "اختر أحلى الصور"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.watch-a-horse-show",
@@ -4823,7 +8243,18 @@
       "Watch the jumps",
       "Cheer for your favorite"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "شاهد عرض خيل",
+      "description": "شاهد فرسانًا محترفين.",
+      "instructions": [
+        "لقِ فعالية فروسية",
+        "خذ مقعدًا",
+        "شاهد القفزات",
+        "شجّع المفضل عندك"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-lighthouse-or-viewpoint",
@@ -4839,7 +8270,18 @@
       "Enjoy the panorama",
       "Take a photo"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر منارة أو إطلالة",
+      "description": "اطلع فوق عشان المنظر.",
+      "instructions": [
+        "لقِ مكان إطلالة",
+        "روح قبل الغروب",
+        "استمتع بالبانوراما",
+        "صوّر"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-food-festival",
@@ -4855,7 +8297,18 @@
       "Try five small portions",
       "Vote for your favorite"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "احضر مهرجان أكل",
+      "description": "عشرات الأطباق في مكان واحد.",
+      "instructions": [
+        "لقِ مهرجان أكل",
+        "روح وأنت جوعان",
+        "جرّب خمس حصص صغيرة",
+        "صوّت للمفضل"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-sports-day-in-the-park",
@@ -4874,7 +8327,21 @@
     "requiredItems": [
       "Ball",
       "Frisbee"
-    ]
+    ],
+    "ar": {
+      "title": "يوم رياضي في الحديقة",
+      "description": "العب مع أصدقاءك.",
+      "instructions": [
+        "خذ كرة وصحنًا طائرًا",
+        "ادعُ أصدقاءك",
+        "العبوا كم لعبة",
+        "كلوا سناكات بعدها"
+      ],
+      "requiredItems": [
+        "كرة",
+        "صحن طائر"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-a-hammam-experience",
@@ -4890,7 +8357,18 @@
       "Enjoy the scrub",
       "Rest with tea after"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب تجربة الحمام المغربي",
+      "description": "طقس استحمام تقليدي.",
+      "instructions": [
+        "احجز حمامًا مغربيًا",
+        "استرخِ في غرفة البخار",
+        "استمتع بالتقشير",
+        "ارتح مع شاي بعدها"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-calligraphy-exhibition",
@@ -4906,7 +8384,18 @@
       "Find a favorite piece",
       "Learn about the style"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر معرض خط عربي",
+      "description": "تأمّل فن الحروف.",
+      "instructions": [
+        "لقِ معرضًا",
+        "دقّق في الضربات",
+        "اختر قطعتك المفضلة",
+        "تعرّف على نوع الخط"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-speed-puzzle-event",
@@ -4922,7 +8411,18 @@
       "Solve as fast as you can",
       "Meet other puzzlers"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "احضر مسابقة ألغاز سريعة",
+      "description": "تنافس في حل الألغاز.",
+      "instructions": [
+        "لقِ فعالية ألغاز",
+        "سجّل",
+        "حل بأسرع ما تقدر",
+        "تعرّف على ناس يحبون الألغاز"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.explore-a-new-coffee-district",
@@ -4938,7 +8438,18 @@
       "Try a small drink at each",
       "Pick a winner"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "استكشف منطقة كافيهات جديدة",
+      "description": "تنقّل بين الكافيهات.",
+      "instructions": [
+        "اختر منطقة فيها كافيهات كثير",
+        "زُر كافيهين أو ثلاثة",
+        "جرّب مشروبًا صغيرًا من كل واحد",
+        "اختر الفائز"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.take-a-surfing-lesson",
@@ -4956,7 +8467,20 @@
     ],
     "requiredItems": [
       "Swimsuit"
-    ]
+    ],
+    "ar": {
+      "title": "خذ درس ركوب أمواج",
+      "description": "الحق أول موجة لك.",
+      "instructions": [
+        "احجز درسًا للمبتدئين",
+        "تعلّم الوقوف على الأرض أول",
+        "جدّف للداخل",
+        "اركب موجة صغيرة"
+      ],
+      "requiredItems": [
+        "ملابس سباحة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-a-sculpture-park",
@@ -4972,7 +8496,18 @@
       "Pick a favorite sculpture",
       "Read about it"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر حديقة منحوتات",
+      "description": "فن في الهواء الطلق.",
+      "instructions": [
+        "لقِ حديقة منحوتات",
+        "امشِ في المسار",
+        "اختر منحوتتك المفضلة",
+        "اقرأ عنها"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-cat-or-dog-shelter",
@@ -4988,7 +8523,18 @@
       "Play with the animals",
       "Share their profiles"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر مأوى قطط أو كلاب",
+      "description": "أعطِ حب لحيوانات تنتظر بيتًا.",
+      "instructions": [
+        "لقِ مأوى قريبًا",
+        "اسأل عن الزيارة",
+        "العب مع الحيوانات",
+        "شارك صفحاتهم"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-picnic-breakfast",
@@ -5007,7 +8553,21 @@
     "requiredItems": [
       "Breakfast",
       "Blanket"
-    ]
+    ],
+    "ar": {
+      "title": "فطور نزهة",
+      "description": "فطور مع الطيور.",
+      "instructions": [
+        "جهّز فطورًا بسيطًا",
+        "اختر حديقة",
+        "روح بدري",
+        "استمتع بهدوء الصباح"
+      ],
+      "requiredItems": [
+        "فطور",
+        "بطانية"
+      ]
+    }
   },
   {
     "seedKey": "goOut.visit-an-observatory",
@@ -5023,7 +8583,18 @@
       "Look at the moon and planets",
       "Ask the astronomer questions"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر مرصدًا فلكيًا",
+      "description": "شوف من تلسكوب كبير.",
+      "instructions": [
+        "لقِ ليلة رصد",
+        "احجز مكانك",
+        "شوف القمر والكواكب",
+        "اسأل الفلكي"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.play-billiards-and-bowling",
@@ -5039,7 +8610,18 @@
       "Bowl a game",
       "Keep score"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "العب بلياردو وبولينج",
+      "description": "لعبتين في ليلة وحدة.",
+      "instructions": [
+        "لقِ صالة ألعاب",
+        "العب جولة بلياردو",
+        "العب جولة بولينج",
+        "سجّل النقاط"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-library-event",
@@ -5055,7 +8637,18 @@
       "Attend and participate",
       "Borrow a related book"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "احضر فعالية في المكتبة",
+      "description": "محاضرات وقراءات وورش.",
+      "instructions": [
+        "شيّك تقويم المكتبة",
+        "سجّل",
+        "احضر وشارك",
+        "استعر كتابًا عن الموضوع"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.walk-a-historic-street",
@@ -5071,7 +8664,18 @@
       "Notice the architecture",
       "Read the plaques"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "تمشّى في شارع تاريخي",
+      "description": "أبواب قديمة وقصص قديمة.",
+      "instructions": [
+        "اختر شارعًا تاريخيًا",
+        "امشِ على مهلك",
+        "لاحظ العمارة",
+        "اقرأ اللوحات"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-a-tea-house",
@@ -5087,7 +8691,18 @@
       "Sip slowly",
       "Talk or read"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب بيت شاي",
+      "description": "هدّي السرعة مع إبريق شاي.",
+      "instructions": [
+        "لقِ بيت شاي",
+        "اطلب شايًا جديدًا",
+        "ارتشفه على مهلك",
+        "سولف أو اقرأ"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-a-new-bakery",
@@ -5103,7 +8718,18 @@
       "Eat one warm there",
       "Take one home"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب مخبزًا جديدًا",
+      "description": "خبز طازج ومعجنات دافئة.",
+      "instructions": [
+        "لقِ مخبزًا ما جربته",
+        "اختر قطعتين",
+        "كُل وحدة دافئة هناك",
+        "خذ الثانية للبيت"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-roller-skating",
@@ -5119,7 +8745,18 @@
       "Hold the rail at first",
       "Skate a full lap"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب التزلج بالعجلات",
+      "description": "تزلّج على الموسيقى.",
+      "instructions": [
+        "لقِ حلبة تزلج",
+        "استأجر الزلاجات",
+        "امسك الحاجز بالبداية",
+        "تزلّج لفة كاملة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-waterfront-market",
@@ -5135,7 +8772,18 @@
       "Try a local snack",
       "Watch the boats"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "زُر سوقًا على الواجهة البحرية",
+      "description": "تسوّق جنب الماء.",
+      "instructions": [
+        "لقِ سوقًا على البحر",
+        "تصفّح البسطات",
+        "جرّب سناك محلي",
+        "شاهد القوارب"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.try-a-beginner-climbing-wall",
@@ -5151,7 +8799,18 @@
       "Climb an easy route",
       "Try one harder"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جرّب جدار تسلق للمبتدئين",
+      "description": "مسارات سهلة وابتسامات كبيرة.",
+      "instructions": [
+        "لقِ جدارًا للمبتدئين",
+        "البس الحزام",
+        "اطلع مسارًا سهلًا",
+        "جرّب واحدًا أصعب"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.have-a-gelato-crawl",
@@ -5167,7 +8826,18 @@
       "Compare flavors",
       "Crown the best"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "جولة جيلاتو",
+      "description": "ثلاث محلات وثلاث بولات.",
+      "instructions": [
+        "اختر ثلاث محلات جيلاتو",
+        "اطلب بولة من كل محل",
+        "قارن النكهات",
+        "توّج الأفضل"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.join-a-photography-meetup",
@@ -5183,7 +8853,18 @@
       "Shoot together",
       "Share your favorite shot"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "انضم للقاء تصوير",
+      "description": "تعلّم التصوير مع غيرك.",
+      "instructions": [
+        "لقِ لقاء تصوير قريب",
+        "خذ جوالك أو كاميرتك",
+        "صوّروا مع بعض",
+        "شارك أحلى لقطة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.go-to-a-pottery-market",
@@ -5199,7 +8880,18 @@
       "Ask how a piece was made",
       "Pick one favorite"
     ],
-    "requiredItems": []
+    "requiredItems": [],
+    "ar": {
+      "title": "روح سوق الفخار",
+      "description": "أوعية وأكواب مصنوعة باليد.",
+      "instructions": [
+        "لقِ سوق فخار",
+        "تصفّح البسطات",
+        "اسأل كيف انصنعت القطعة",
+        "اختر المفضلة"
+      ],
+      "requiredItems": []
+    }
   },
   {
     "seedKey": "goOut.visit-a-nature-reserve",
@@ -5217,7 +8909,20 @@
     ],
     "requiredItems": [
       "Water"
-    ]
+    ],
+    "ar": {
+      "title": "زُر محمية طبيعية",
+      "description": "حياة برية في بيتها.",
+      "instructions": [
+        "شيّك أنظمة الزيارة",
+        "خذ ماء",
+        "امشِ في المسارات المحددة",
+        "لقِ ثلاث حيوانات"
+      ],
+      "requiredItems": [
+        "ماء"
+      ]
+    }
   },
   {
     "seedKey": "goOut.try-a-volleyball-game",
@@ -5235,7 +8940,20 @@
     ],
     "requiredItems": [
       "Ball"
-    ]
+    ],
+    "ar": {
+      "title": "العب كرة طائرة",
+      "description": "ارفع ومرّر واضرب.",
+      "instructions": [
+        "لقِ ملعبًا أو شاطئًا",
+        "اجمع لاعبين",
+        "تعلّم الأساسيات",
+        "العبوا مباراة"
+      ],
+      "requiredItems": [
+        "كرة"
+      ]
+    }
   },
   {
     "seedKey": "goOut.have-a-cafe-games-night",
@@ -5253,6 +8971,19 @@
     ],
     "requiredItems": [
       "Cards"
-    ]
+    ],
+    "ar": {
+      "title": "سهرة ألعاب في كافيه",
+      "description": "جلسة كافيه مريحة مع الأصدقاء.",
+      "instructions": [
+        "اختر كافيه هادئ",
+        "ادعُ أصدقاءك",
+        "اطلبوا مشروبات دافئة",
+        "العبوا ورق"
+      ],
+      "requiredItems": [
+        "ورق لعب"
+      ]
+    }
   }
 ]

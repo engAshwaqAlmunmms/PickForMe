@@ -36,7 +36,7 @@ struct StatusBadge: View {
     let isCompleted: Bool
 
     var body: some View {
-        Text(isCompleted ? "Completed" : "Not Completed")
+        Text(isCompleted ? LocalizedStringKey("Completed") : LocalizedStringKey("Not Completed"))
             .font(AppTypography.caption)
             .foregroundStyle(isCompleted ? .white : AppColors.ink)
             .padding(.horizontal, 8)

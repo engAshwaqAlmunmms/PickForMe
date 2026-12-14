@@ -1,21 +1,27 @@
 import Foundation
 
+/// Durations written the way the user's language writes them
+/// (e.g. "1 hr, 30 min" in English, "ساعة واحدة و٣٠ دقيقة" in Arabic).
 enum DurationText {
-    /// 20 → "20 Min", 60 → "1 Hour", 90 → "1h 30m", 120 → "2 Hours"
-    static func short(_ minutes: Int) -> String {
-        guard minutes >= 60 else { return "\(max(minutes, 0)) Min" }
-        let hours = minutes / 60
-        let rest = minutes % 60
-        if rest == 0 { return hours == 1 ? "1 Hour" : "\(hours) Hours" }
-        return "\(hours)h \(rest)m"
+    /// Compact form for chips: "20 min", "2 hr".
+    static func short(_ minutes: Int, locale: Locale = .autoupdatingCurrent) -> String {
+        format(minutes, style: .short, locale: locale)
     }
 
-    /// 45 → "45 Minutes", 120 → "2 Hours"
-    static func long(_ minutes: Int) -> String {
-        guard minutes >= 60 else { return minutes == 1 ? "1 Minute" : "\(max(minutes, 0)) Minutes" }
-        let hours = minutes / 60
-        let rest = minutes % 60
-        let hourText = hours == 1 ? "1 Hour" : "\(hours) Hours"
-        return rest == 0 ? hourText : "\(hourText) \(rest) Minutes"
+    /// Full form for details: "45 minutes", "2 hours".
+    static func long(_ minutes: Int, locale: Locale = .autoupdatingCurrent) -> String {
+        format(minutes, style: .full, locale: locale)
+    }
+
+    private static func format(_ minutes: Int, style: DateComponentsFormatter.UnitsStyle, locale: Locale) -> String {
+        let formatter = DateComponentsFormatter()
+        formatter.allowedUnits = [.hour, .minute]
+        formatter.unitsStyle = style
+        formatter.zeroFormattingBehavior = .dropAll
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.locale = locale
+        formatter.calendar = calendar
+        let safeMinutes = max(minutes, 1)
+        return formatter.string(from: TimeInterval(safeMinutes * 60)) ?? "\(safeMinutes)"
     }
 }

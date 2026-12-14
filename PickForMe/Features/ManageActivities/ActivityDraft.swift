@@ -16,15 +16,17 @@ struct ActivityDraft: Equatable {
 
     init() {}
 
+    /// Starts from the activity as the user sees it (in the current language).
     init(activity: Activity) {
-        title = activity.title
-        details = activity.details
-        category = activity.category
-        duration = activity.duration
-        difficulty = activity.difficulty
-        emoji = activity.emoji
-        instructions = activity.instructions.isEmpty ? [""] : activity.instructions
-        requiredItemsText = activity.requiredItems.joined(separator: ", ")
+        let item = activity.item
+        title = item.title
+        details = item.details
+        category = item.category
+        duration = item.duration
+        difficulty = item.difficulty
+        emoji = item.emoji
+        instructions = item.instructions.isEmpty ? [""] : item.instructions
+        requiredItemsText = item.requiredItems.joined(separator: ", ")
     }
 
     var trimmedTitle: String { title.trimmingCharacters(in: .whitespacesAndNewlines) }
@@ -46,20 +48,20 @@ struct ActivityDraft: Equatable {
     func validationErrors(existingTitles: Set<String> = []) -> [String] {
         var errors: [String] = []
         if trimmedTitle.isEmpty {
-            errors.append("Give your activity a name.")
+            errors.append(String(localized: "Give your activity a name."))
         } else if trimmedTitle.count > Self.titleLimit {
-            errors.append("Keep the name under \(Self.titleLimit) characters.")
+            errors.append(String(localized: "Keep the name under \(Self.titleLimit) characters."))
         } else if existingTitles.contains(trimmedTitle.lowercased()) {
-            errors.append("You already have an activity with this name.")
+            errors.append(String(localized: "You already have an activity with this name."))
         }
         if !Self.isSingleEmoji(emoji) {
-            errors.append("Pick one emoji.")
+            errors.append(String(localized: "Pick one emoji."))
         }
         if !Self.durationRange.contains(duration) {
-            errors.append("Duration must be between \(Self.durationRange.lowerBound) and \(Self.durationRange.upperBound) minutes.")
+            errors.append(String(localized: "Duration must be between \(Self.durationRange.lowerBound) and \(Self.durationRange.upperBound) minutes."))
         }
         if cleanInstructions.isEmpty {
-            errors.append("Add at least one step.")
+            errors.append(String(localized: "Add at least one step."))
         }
         return errors
     }
@@ -77,6 +79,7 @@ struct ActivityDraft: Equatable {
         activity.emoji = emoji
         activity.instructions = cleanInstructions
         activity.requiredItems = cleanRequiredItems
+        activity.isUserEdited = true
     }
 
     func makeActivity() -> Activity {

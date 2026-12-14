@@ -13,24 +13,40 @@ struct IdeaTemplate {
     /// Values for `{x}`. Optionally `"Value|🙂"` to use a specific emoji for that value.
     let options: [String]
 
-    func makeIdea(option: String, twist: String?) -> ActivityItem {
-        let parts = option.split(separator: "|", maxSplits: 1).map(String.init)
-        let value = parts[0]
+    /// Builds one idea. The ID comes from the English title, so the same idea keeps
+    /// the same identity in every language.
+    func makeIdea(optionIndex: Int, twistIndex: Int? = nil, language: String = AppLanguage.english) -> ActivityItem {
+        let parts = options[optionIndex].split(separator: "|", maxSplits: 1).map(String.init)
+        let englishValue = parts[0]
         let emoji = parts.count > 1 ? parts[1] : self.emoji
-        let fill = { (text: String) in text.replacingOccurrences(of: "{x}", with: value) }
-        let title = fill(self.title)
-        var steps = self.steps.map(fill)
-        if let twist { steps.append("Bonus twist: \(twist)") }
+        let englishTitle = title.replacingOccurrences(of: "{x}", with: englishValue)
+
+        var text = (title: title, details: details, steps: steps, items: requiredItems, value: englishValue)
+        var twists = IdeaLibrary.twists
+        var bonusPrefix = "Bonus twist: "
+        if language == AppLanguage.arabic,
+           let arabic = IdeaLibrary.arabic[title],
+           arabic.options.indices.contains(optionIndex) {
+            text = (arabic.title, arabic.details, arabic.steps, arabic.requiredItems, arabic.options[optionIndex])
+            twists = IdeaLibrary.arabicTwists
+            bonusPrefix = "تحدٍّ إضافي: "
+        }
+
+        let fill = { (pattern: String) in pattern.replacingOccurrences(of: "{x}", with: text.value) }
+        var instructions = text.steps.map(fill)
+        if let twistIndex, twists.indices.contains(twistIndex) {
+            instructions.append(bonusPrefix + twists[twistIndex])
+        }
         return ActivityItem(
-            id: StableID.uuid(for: "idea:\(title.lowercased())"),
-            title: title,
+            id: StableID.uuid(for: "idea:\(englishTitle.lowercased())"),
+            title: fill(text.title),
             emoji: emoji,
-            details: fill(details),
+            details: fill(text.details),
             category: category,
             duration: duration,
             difficulty: difficulty,
-            instructions: steps,
-            requiredItems: requiredItems.map(fill),
+            instructions: instructions,
+            requiredItems: text.items.map(fill),
             source: .generated
         )
     }
@@ -39,7 +55,8 @@ struct IdeaTemplate {
 /// Creates fresh activity ideas by combining templates and values, so the wheel never runs dry.
 struct IdeaGenerator {
     var templates: [IdeaTemplate] = IdeaLibrary.templates
-    var twists: [String] = IdeaLibrary.twists
+    /// Language of the generated text.
+    var language: String = AppLanguage.current
 
     /// Number of distinct ideas this generator can make for a category.
     func combinationCount(for category: ActivityCategory) -> Int {
@@ -60,10 +77,10 @@ struct IdeaGenerator {
         var attempts = 0
         while results.count < count && attempts < count * 40 {
             attempts += 1
-            guard let template = pool.randomElement(using: &rng),
-                  let option = template.options.randomElement(using: &rng) else { continue }
-            let twist = Bool.random(using: &rng) ? twists.randomElement(using: &rng) : nil
-            let idea = template.makeIdea(option: option, twist: twist)
+            guard let template = pool.randomElement(using: &rng), !template.options.isEmpty else { continue }
+            let optionIndex = Int.random(in: template.options.indices, using: &rng)
+            let twistIndex = Bool.random(using: &rng) ? Int.random(in: IdeaLibrary.twists.indices, using: &rng) : nil
+            let idea = template.makeIdea(optionIndex: optionIndex, twistIndex: twistIndex, language: language)
             if seen.insert(idea.dedupeKey).inserted {
                 results.append(idea)
             }
