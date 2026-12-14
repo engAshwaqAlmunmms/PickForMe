@@ -11,6 +11,7 @@ struct WheelView: View {
     @Query(sort: \ActivityHistory.selectedAt, order: .reverse) private var history: [ActivityHistory]
 
     @State private var viewModel: WheelViewModel
+    @State private var showEditor = false
 
     init(mode: SpinMode) {
         _viewModel = State(initialValue: WheelViewModel(mode: mode))
@@ -38,6 +39,9 @@ struct WheelView: View {
             }
         }
         .navigationBarBackButtonHidden(viewModel.isSpinning)
+        .sheet(isPresented: $showEditor) {
+            ManageActivitiesView(presentedAsSheet: true, initialCategory: editorCategory)
+        }
         .onAppear(perform: refreshDeck)
         .onChange(of: librarySignature) { refreshDeck() }
         .onChange(of: history.count) { refreshDeck() }
@@ -110,6 +114,9 @@ struct WheelView: View {
                 .font(AppTypography.headline)
                 .foregroundStyle(AppColors.text)
                 .multilineTextAlignment(.center)
+            Button("Edit Activities") { showEditor = true }
+                .buttonStyle(BigButtonStyle(color: AppColors.secondary))
+                .frame(maxWidth: 220)
         }
         .padding(AppSpacing.xxl)
     }
@@ -124,11 +131,27 @@ struct WheelView: View {
             .buttonStyle(OutlineButtonStyle(color: AppColors.secondary))
             .disabled(viewModel.isSpinning)
             .accessibilityHint("Puts a new set of activities on the wheel")
+
+            Button {
+                showEditor = true
+            } label: {
+                Label("Edit Activities", systemImage: "pencil")
+            }
+            .buttonStyle(OutlineButtonStyle(color: AppColors.primary))
+            .disabled(viewModel.isSpinning)
         }
         .padding(.top, AppSpacing.l)
     }
 
     // MARK: Data
+
+    private var editorCategory: ActivityCategory? {
+        switch viewModel.mode {
+        case .atHome: .atHome
+        case .goOut: .goOut
+        case .surprise: nil
+        }
+    }
 
     private var librarySignature: [String] {
         activities.map {
