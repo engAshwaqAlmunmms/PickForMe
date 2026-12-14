@@ -1,0 +1,5258 @@
+[
+  {
+    "seedKey": "atHome.bake-something",
+    "title": "Bake Something",
+    "emoji": "🍪",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Warm cookies fresh from your own oven.",
+    "instructions": [
+      "Choose your favorite recipe",
+      "Prepare the ingredients",
+      "Mix everything together",
+      "Bake and enjoy!"
+    ],
+    "requiredItems": [
+      "Flour",
+      "Butter",
+      "Sugar",
+      "Chocolate Chips"
+    ]
+  },
+  {
+    "seedKey": "atHome.movie-night",
+    "title": "Movie Night",
+    "emoji": "🍿",
+    "category": "atHome",
+    "duration": 120,
+    "difficulty": "easy",
+    "description": "Tonight is for popcorn and a good movie.",
+    "instructions": [
+      "Choose your movie",
+      "Prepare your favorite snacks",
+      "Get comfortable and enjoy!"
+    ],
+    "requiredItems": [
+      "Popcorn",
+      "Blanket"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-pancakes",
+    "title": "Make Pancakes",
+    "emoji": "🥞",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Fluffy stacks with all the toppings you love.",
+    "instructions": [
+      "Whisk the batter",
+      "Heat a lightly buttered pan",
+      "Flip when bubbles appear",
+      "Stack and add toppings"
+    ],
+    "requiredItems": [
+      "Flour",
+      "Eggs",
+      "Milk",
+      "Syrup"
+    ]
+  },
+  {
+    "seedKey": "atHome.paint-something",
+    "title": "Paint Something",
+    "emoji": "🎨",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "No talent needed, just colors and a free mind.",
+    "instructions": [
+      "Pick a simple subject",
+      "Lay out paper and colors",
+      "Paint without judging",
+      "Sign your masterpiece"
+    ],
+    "requiredItems": [
+      "Paper",
+      "Paints",
+      "Brushes"
+    ]
+  },
+  {
+    "seedKey": "atHome.self-care-night",
+    "title": "Self Care Night",
+    "emoji": "🧴",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Slow down and treat yourself kindly.",
+    "instructions": [
+      "Put on calm music",
+      "Do a face mask or skincare routine",
+      "Make a warm drink",
+      "Rest without your phone"
+    ],
+    "requiredItems": [
+      "Face mask",
+      "Candle"
+    ]
+  },
+  {
+    "seedKey": "atHome.rearrange-your-room",
+    "title": "Rearrange Your Room",
+    "emoji": "🪴",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "medium",
+    "description": "A fresh layout makes the room feel new.",
+    "instructions": [
+      "Clear the floor",
+      "Try one new furniture position",
+      "Move the decor around",
+      "Enjoy your new space"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.create-a-playlist",
+    "title": "Create a Playlist",
+    "emoji": "🎵",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Build the soundtrack of your current mood.",
+    "instructions": [
+      "Pick a theme or mood",
+      "Add at least 15 songs",
+      "Give it a fun name and cover",
+      "Play it from the top"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.karaoke-night",
+    "title": "Karaoke Night",
+    "emoji": "🎤",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Sing loud, sing proud, nobody is judging.",
+    "instructions": [
+      "Pick five songs you love",
+      "Pull up lyric videos",
+      "Grab a hairbrush microphone",
+      "Perform like a star"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.diy-something",
+    "title": "DIY Something",
+    "emoji": "✂️",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Turn simple supplies into something useful.",
+    "instructions": [
+      "Find a quick DIY idea",
+      "Gather supplies around the house",
+      "Follow the steps",
+      "Show off your creation"
+    ],
+    "requiredItems": [
+      "Scissors",
+      "Glue"
+    ]
+  },
+  {
+    "seedKey": "atHome.try-a-new-hairstyle",
+    "title": "Try a New Hairstyle",
+    "emoji": "💇‍♀️",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Experiment with a look you have never tried.",
+    "instructions": [
+      "Find a tutorial you like",
+      "Prep your hair tools",
+      "Follow along slowly",
+      "Snap a picture of the result"
+    ],
+    "requiredItems": [
+      "Hair ties",
+      "Comb"
+    ]
+  },
+  {
+    "seedKey": "atHome.organize-your-photos",
+    "title": "Organize Your Photos",
+    "emoji": "📸",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Rediscover memories hiding in your camera roll.",
+    "instructions": [
+      "Delete blurry duplicates",
+      "Create albums by theme",
+      "Pick your top 10 favorites",
+      "Share one with a friend"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.board-game-night",
+    "title": "Board Game Night",
+    "emoji": "🎲",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Bring out the games and some friendly rivalry.",
+    "instructions": [
+      "Choose a game",
+      "Invite family or friends",
+      "Set up snacks",
+      "Play and crown a winner"
+    ],
+    "requiredItems": [
+      "Board game"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-a-vision-board",
+    "title": "Make a Vision Board",
+    "emoji": "✨",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Picture the life you are building.",
+    "instructions": [
+      "Write down your goals",
+      "Collect images and words",
+      "Arrange them on a board",
+      "Hang it where you will see it"
+    ],
+    "requiredItems": [
+      "Magazines",
+      "Glue",
+      "Board"
+    ]
+  },
+  {
+    "seedKey": "atHome.read-a-book",
+    "title": "Read a Book",
+    "emoji": "📖",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Escape into a story for a while.",
+    "instructions": [
+      "Pick a book",
+      "Find a cozy corner",
+      "Silence notifications",
+      "Read at least one chapter"
+    ],
+    "requiredItems": [
+      "Book"
+    ]
+  },
+  {
+    "seedKey": "atHome.indoor-picnic",
+    "title": "Indoor Picnic",
+    "emoji": "🧺",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "A picnic vibe without leaving home.",
+    "instructions": [
+      "Spread a blanket on the floor",
+      "Prepare finger foods",
+      "Add music and lights",
+      "Enjoy your picnic"
+    ],
+    "requiredItems": [
+      "Blanket",
+      "Snacks"
+    ]
+  },
+  {
+    "seedKey": "atHome.learn-a-dance",
+    "title": "Learn a Dance",
+    "emoji": "💃",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "medium",
+    "description": "Learn a fun routine one step at a time.",
+    "instructions": [
+      "Pick a beginner tutorial",
+      "Practice each eight-count slowly",
+      "Put it all together",
+      "Record your final run"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.do-a-puzzle",
+    "title": "Do a Puzzle",
+    "emoji": "🧩",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "A calm challenge for your brain.",
+    "instructions": [
+      "Find a puzzle",
+      "Sort edge pieces first",
+      "Group pieces by color",
+      "Finish a section at a time"
+    ],
+    "requiredItems": [
+      "Puzzle"
+    ]
+  },
+  {
+    "seedKey": "atHome.write-a-letter",
+    "title": "Write a Letter",
+    "emoji": "💌",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Words on paper mean more than a text.",
+    "instructions": [
+      "Choose someone special",
+      "Write what you appreciate about them",
+      "Decorate the envelope",
+      "Send or hand-deliver it"
+    ],
+    "requiredItems": [
+      "Paper",
+      "Pen"
+    ]
+  },
+  {
+    "seedKey": "atHome.try-a-new-makeup-look",
+    "title": "Try a New Makeup Look",
+    "emoji": "💄",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Play with colors and have fun.",
+    "instructions": [
+      "Pick an inspiration look",
+      "Lay out your products",
+      "Follow along step by step",
+      "Take a selfie"
+    ],
+    "requiredItems": [
+      "Makeup"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-homemade-pizza",
+    "title": "Make Homemade Pizza",
+    "emoji": "🍕",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Build the pizza of your dreams.",
+    "instructions": [
+      "Prepare or buy dough",
+      "Spread sauce and toppings",
+      "Bake until golden",
+      "Slice and share"
+    ],
+    "requiredItems": [
+      "Dough",
+      "Tomato sauce",
+      "Cheese"
+    ]
+  },
+  {
+    "seedKey": "atHome.digital-detox",
+    "title": "Digital Detox",
+    "emoji": "📵",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "One hour of real life, no screens.",
+    "instructions": [
+      "Put your phone in another room",
+      "Choose an offline activity",
+      "Notice how you feel",
+      "Write down one thought"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.try-origami",
+    "title": "Try Origami",
+    "emoji": "🦢",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "medium",
+    "description": "Fold a simple sheet into art.",
+    "instructions": [
+      "Find a beginner model",
+      "Use a square sheet",
+      "Fold carefully along creases",
+      "Display your creation"
+    ],
+    "requiredItems": [
+      "Square paper"
+    ]
+  },
+  {
+    "seedKey": "atHome.call-an-old-friend",
+    "title": "Call an Old Friend",
+    "emoji": "📞",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "Reconnect with someone you miss.",
+    "instructions": [
+      "Pick a friend you have not talked to lately",
+      "Send a quick hello",
+      "Call and catch up",
+      "Plan your next chat"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-dessert",
+    "title": "Make a Dessert",
+    "emoji": "🍰",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Something sweet made by you.",
+    "instructions": [
+      "Pick a dessert recipe",
+      "Prepare the ingredients",
+      "Follow the steps",
+      "Plate it nicely and enjoy"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.decorate-your-desk",
+    "title": "Decorate Your Desk",
+    "emoji": "🖇️",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Make your workspace a happy place.",
+    "instructions": [
+      "Clear the clutter",
+      "Add one plant or photo",
+      "Organize your supplies",
+      "Add a little color"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.learn-something-new",
+    "title": "Learn Something New",
+    "emoji": "🧠",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Feed your curiosity with a mini lesson.",
+    "instructions": [
+      "Pick a topic you know nothing about",
+      "Watch or read a short lesson",
+      "Write three things you learned",
+      "Tell someone about it"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.indoor-workout",
+    "title": "Indoor Workout",
+    "emoji": "🏋️",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "medium",
+    "description": "Get moving right in your living room.",
+    "instructions": [
+      "Pick a 20-minute routine",
+      "Warm up for 5 minutes",
+      "Complete the workout",
+      "Stretch and hydrate"
+    ],
+    "requiredItems": [
+      "Water bottle"
+    ]
+  },
+  {
+    "seedKey": "atHome.try-journaling",
+    "title": "Try Journaling",
+    "emoji": "📓",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Get your thoughts out of your head.",
+    "instructions": [
+      "Find a quiet spot",
+      "Answer: how do I feel today?",
+      "Write freely for 10 minutes",
+      "Note one thing you are grateful for"
+    ],
+    "requiredItems": [
+      "Notebook",
+      "Pen"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-your-own-coffee",
+    "title": "Make Your Own Coffee",
+    "emoji": "☕",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "Become your own favorite barista.",
+    "instructions": [
+      "Pick a drink to recreate",
+      "Brew your coffee",
+      "Froth or flavor your milk",
+      "Serve it in your best mug"
+    ],
+    "requiredItems": [
+      "Coffee",
+      "Milk"
+    ]
+  },
+  {
+    "seedKey": "atHome.closet-refresh",
+    "title": "Closet Refresh",
+    "emoji": "👗",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Clear out and rediscover your wardrobe.",
+    "instructions": [
+      "Take everything out of one section",
+      "Sort into keep, donate and repair",
+      "Fold and organize",
+      "Style a new outfit"
+    ],
+    "requiredItems": [
+      "Bags"
+    ]
+  },
+  {
+    "seedKey": "atHome.watch-a-documentary",
+    "title": "Watch a Documentary",
+    "emoji": "🎬",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Learn something fascinating from your couch.",
+    "instructions": [
+      "Pick a topic that interests you",
+      "Grab a snack",
+      "Watch with full attention",
+      "Share one surprising fact"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-photo-collage",
+    "title": "Make a Photo Collage",
+    "emoji": "🖼️",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Turn favorite memories into one picture.",
+    "instructions": [
+      "Choose 6 to 12 photos",
+      "Pick a collage app or print them",
+      "Arrange the layout",
+      "Save or hang it"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.try-a-new-mocktail",
+    "title": "Try a New Mocktail",
+    "emoji": "🍹",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "A fancy drink with zero effort.",
+    "instructions": [
+      "Pick a recipe",
+      "Mix juices and soda",
+      "Add ice and garnish",
+      "Serve in a pretty glass"
+    ],
+    "requiredItems": [
+      "Juice",
+      "Sparkling water",
+      "Ice"
+    ]
+  },
+  {
+    "seedKey": "atHome.flower-arranging",
+    "title": "Flower Arranging",
+    "emoji": "💐",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Bring a little nature indoors.",
+    "instructions": [
+      "Get some flowers or greenery",
+      "Trim the stems at an angle",
+      "Arrange tall to short",
+      "Place in a sunny spot"
+    ],
+    "requiredItems": [
+      "Flowers",
+      "Vase"
+    ]
+  },
+  {
+    "seedKey": "atHome.learn-a-magic-trick",
+    "title": "Learn a Magic Trick",
+    "emoji": "🎩",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "medium",
+    "description": "Amaze your family with a simple illusion.",
+    "instructions": [
+      "Find a beginner card or coin trick",
+      "Practice the move slowly",
+      "Rehearse in a mirror",
+      "Perform for someone"
+    ],
+    "requiredItems": [
+      "Deck of cards"
+    ]
+  },
+  {
+    "seedKey": "atHome.write-a-bucket-list",
+    "title": "Write a Bucket List",
+    "emoji": "📝",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Dream big and write it down.",
+    "instructions": [
+      "List 20 things you want to try",
+      "Mark three for this year",
+      "Pick one first step",
+      "Keep the list somewhere visible"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-homemade-ice-cream",
+    "title": "Make Homemade Ice Cream",
+    "emoji": "🍨",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Creamy and cool, made by you.",
+    "instructions": [
+      "Whip cream and condensed milk",
+      "Fold in your flavor",
+      "Pour into a container",
+      "Freeze and scoop later"
+    ],
+    "requiredItems": [
+      "Cream",
+      "Condensed milk"
+    ]
+  },
+  {
+    "seedKey": "atHome.try-a-new-craft",
+    "title": "Try a New Craft",
+    "emoji": "🧶",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Learn a craft with your hands.",
+    "instructions": [
+      "Pick a beginner craft",
+      "Gather the materials",
+      "Follow a tutorial",
+      "Finish one small piece"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.plan-your-dream-trip",
+    "title": "Plan Your Dream Trip",
+    "emoji": "✈️",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Travel there in your imagination first.",
+    "instructions": [
+      "Pick a destination",
+      "List places to visit",
+      "Estimate a budget",
+      "Save inspiring photos"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.have-a-relaxing-night",
+    "title": "Have a Relaxing Night",
+    "emoji": "🌙",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Slow down and recharge for tomorrow.",
+    "instructions": [
+      "Dim the lights",
+      "Take a warm shower",
+      "Make a calming tea",
+      "Go to bed early"
+    ],
+    "requiredItems": [
+      "Herbal tea"
+    ]
+  },
+  {
+    "seedKey": "atHome.build-a-blanket-fort",
+    "title": "Build a Blanket Fort",
+    "emoji": "🏰",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Childhood magic with pillows and blankets.",
+    "instructions": [
+      "Gather blankets and pillows",
+      "Drape them over chairs",
+      "Add fairy lights",
+      "Hang out inside"
+    ],
+    "requiredItems": [
+      "Blankets",
+      "Pillows"
+    ]
+  },
+  {
+    "seedKey": "atHome.have-a-spa-day",
+    "title": "Have a Spa Day",
+    "emoji": "🛁",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Turn your bathroom into a spa.",
+    "instructions": [
+      "Prepare towels and products",
+      "Light a candle",
+      "Do a hair and face mask",
+      "Relax with calm music"
+    ],
+    "requiredItems": [
+      "Face mask",
+      "Towels"
+    ]
+  },
+  {
+    "seedKey": "atHome.start-a-mini-herb-garden",
+    "title": "Start a Mini Herb Garden",
+    "emoji": "🌿",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "medium",
+    "description": "Grow your own mint, basil or parsley.",
+    "instructions": [
+      "Get small pots and soil",
+      "Plant seeds or cuttings",
+      "Place near a window",
+      "Water and label them"
+    ],
+    "requiredItems": [
+      "Pots",
+      "Soil",
+      "Seeds"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-sushi-rolls",
+    "title": "Make Sushi Rolls",
+    "emoji": "🍣",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "challenging",
+    "description": "Roll your own sushi at home.",
+    "instructions": [
+      "Cook and season the rice",
+      "Prepare your fillings",
+      "Roll with a mat",
+      "Slice and serve"
+    ],
+    "requiredItems": [
+      "Rice",
+      "Nori",
+      "Fillings"
+    ]
+  },
+  {
+    "seedKey": "atHome.paint-your-nails",
+    "title": "Paint Your Nails",
+    "emoji": "💅",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Try a fun color or nail art.",
+    "instructions": [
+      "Clean and shape your nails",
+      "Apply base coat",
+      "Paint two thin coats",
+      "Add a design and top coat"
+    ],
+    "requiredItems": [
+      "Nail polish"
+    ]
+  },
+  {
+    "seedKey": "atHome.learn-a-card-game",
+    "title": "Learn a Card Game",
+    "emoji": "🃏",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Pick up a classic card game.",
+    "instructions": [
+      "Choose a game like Baloot or Uno",
+      "Learn the rules",
+      "Play a practice round",
+      "Challenge someone"
+    ],
+    "requiredItems": [
+      "Deck of cards"
+    ]
+  },
+  {
+    "seedKey": "atHome.write-a-short-story",
+    "title": "Write a Short Story",
+    "emoji": "✍️",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Create a world in a few pages.",
+    "instructions": [
+      "Pick a character and a problem",
+      "Write the beginning",
+      "Add a twist",
+      "Finish with a surprising ending"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-scrapbook-page",
+    "title": "Make a Scrapbook Page",
+    "emoji": "📒",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Save a memory in a creative way.",
+    "instructions": [
+      "Pick a memory",
+      "Print photos or tickets",
+      "Decorate the page",
+      "Add a short caption"
+    ],
+    "requiredItems": [
+      "Paper",
+      "Glue",
+      "Stickers"
+    ]
+  },
+  {
+    "seedKey": "atHome.try-a-breathing-exercise",
+    "title": "Try a Breathing Exercise",
+    "emoji": "🫁",
+    "category": "atHome",
+    "duration": 10,
+    "difficulty": "easy",
+    "description": "Calm your mind in minutes.",
+    "instructions": [
+      "Sit comfortably",
+      "Breathe in for 4 counts",
+      "Hold for 4 and exhale for 6",
+      "Repeat for 5 minutes"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.do-a-yoga-session",
+    "title": "Do a Yoga Session",
+    "emoji": "🧘",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Stretch, breathe and feel lighter.",
+    "instructions": [
+      "Lay out a mat",
+      "Follow a beginner flow",
+      "Hold each pose gently",
+      "End lying down to relax"
+    ],
+    "requiredItems": [
+      "Yoga mat"
+    ]
+  },
+  {
+    "seedKey": "atHome.bake-bread",
+    "title": "Bake Bread",
+    "emoji": "🍞",
+    "category": "atHome",
+    "duration": 120,
+    "difficulty": "challenging",
+    "description": "Nothing smells better than fresh bread.",
+    "instructions": [
+      "Mix and knead the dough",
+      "Let it rise",
+      "Shape and bake",
+      "Let it cool before slicing"
+    ],
+    "requiredItems": [
+      "Flour",
+      "Yeast",
+      "Salt"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-smoothie-bowls",
+    "title": "Make Smoothie Bowls",
+    "emoji": "🥣",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "A colorful bowl full of goodness.",
+    "instructions": [
+      "Blend frozen fruit thick",
+      "Pour into a bowl",
+      "Add toppings in rows",
+      "Snap a photo then eat"
+    ],
+    "requiredItems": [
+      "Frozen fruit",
+      "Granola"
+    ]
+  },
+  {
+    "seedKey": "atHome.learn-to-draw-faces",
+    "title": "Learn to Draw Faces",
+    "emoji": "🙂",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "medium",
+    "description": "Learn the basic proportions of a face.",
+    "instructions": [
+      "Draw an oval guide",
+      "Mark the eye and nose lines",
+      "Sketch the features",
+      "Add shading"
+    ],
+    "requiredItems": [
+      "Pencil",
+      "Paper"
+    ]
+  },
+  {
+    "seedKey": "atHome.host-a-trivia-night",
+    "title": "Host a Trivia Night",
+    "emoji": "❓",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Test your family's knowledge.",
+    "instructions": [
+      "Prepare 20 questions",
+      "Split into teams",
+      "Keep score",
+      "Award a silly prize"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-friendship-bracelets",
+    "title": "Make Friendship Bracelets",
+    "emoji": "📿",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Tie colorful threads into gifts.",
+    "instructions": [
+      "Pick three colors of thread",
+      "Learn a basic knot pattern",
+      "Braid to wrist length",
+      "Gift one to a friend"
+    ],
+    "requiredItems": [
+      "Embroidery thread"
+    ]
+  },
+  {
+    "seedKey": "atHome.try-calligraphy",
+    "title": "Try Calligraphy",
+    "emoji": "🖋️",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "medium",
+    "description": "Turn letters into art.",
+    "instructions": [
+      "Learn basic strokes",
+      "Practice the alphabet",
+      "Write a favorite word",
+      "Frame your best piece"
+    ],
+    "requiredItems": [
+      "Brush pen",
+      "Paper"
+    ]
+  },
+  {
+    "seedKey": "atHome.clean-out-your-phone",
+    "title": "Clean Out Your Phone",
+    "emoji": "📱",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "A lighter, faster phone.",
+    "instructions": [
+      "Delete unused apps",
+      "Clear old screenshots",
+      "Organize your home screen",
+      "Pick a new wallpaper"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.have-a-tea-party",
+    "title": "Have a Tea Party",
+    "emoji": "🫖",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Fancy tea and tiny treats.",
+    "instructions": [
+      "Brew two kinds of tea",
+      "Prepare small snacks",
+      "Set a pretty table",
+      "Invite someone to join"
+    ],
+    "requiredItems": [
+      "Tea",
+      "Snacks"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-popsicles",
+    "title": "Make Popsicles",
+    "emoji": "🍡",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Frozen fruity treats for later.",
+    "instructions": [
+      "Blend fruit and juice",
+      "Pour into molds",
+      "Add sticks",
+      "Freeze for a few hours"
+    ],
+    "requiredItems": [
+      "Fruit",
+      "Juice",
+      "Molds"
+    ]
+  },
+  {
+    "seedKey": "atHome.watch-a-sunset-from-home",
+    "title": "Watch a Sunset From Home",
+    "emoji": "🌇",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Catch the sky changing colors.",
+    "instructions": [
+      "Check the sunset time",
+      "Find a window or balcony",
+      "Bring a warm drink",
+      "Watch until the last light"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.have-a-themed-dinner",
+    "title": "Have a Themed Dinner",
+    "emoji": "🍽️",
+    "category": "atHome",
+    "duration": 90,
+    "difficulty": "medium",
+    "description": "Pick a country and cook its food.",
+    "instructions": [
+      "Choose a country",
+      "Find one main and one dessert recipe",
+      "Cook together",
+      "Play that country's music"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.learn-sign-language-basics",
+    "title": "Learn Sign Language Basics",
+    "emoji": "🤟",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "medium",
+    "description": "Learn to sign simple words.",
+    "instructions": [
+      "Find a beginner lesson",
+      "Learn the alphabet",
+      "Practice ten common words",
+      "Sign your name"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.do-a-room-deep-clean",
+    "title": "Do a Room Deep Clean",
+    "emoji": "🧹",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "A clean room is a clear mind.",
+    "instructions": [
+      "Open the windows",
+      "Dust from top to bottom",
+      "Vacuum and wipe surfaces",
+      "Add a fresh scent"
+    ],
+    "requiredItems": [
+      "Cleaning supplies"
+    ]
+  },
+  {
+    "seedKey": "atHome.plan-a-week-of-meals",
+    "title": "Plan a Week of Meals",
+    "emoji": "🥗",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Make the week easier and healthier.",
+    "instructions": [
+      "List seven dinners",
+      "Write a grocery list",
+      "Prep one ingredient now",
+      "Stick it on the fridge"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.learn-a-song-on-an-instrument",
+    "title": "Learn a Song on an Instrument",
+    "emoji": "🎸",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "challenging",
+    "description": "Play your first song.",
+    "instructions": [
+      "Pick an instrument or app",
+      "Learn three basic chords",
+      "Practice a simple song",
+      "Play it start to finish"
+    ],
+    "requiredItems": [
+      "Instrument"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-a-time-capsule",
+    "title": "Make a Time Capsule",
+    "emoji": "⏳",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "A message to your future self.",
+    "instructions": [
+      "Write a letter to yourself",
+      "Add small keepsakes",
+      "Seal it in a box",
+      "Write the open date on it"
+    ],
+    "requiredItems": [
+      "Box",
+      "Paper"
+    ]
+  },
+  {
+    "seedKey": "atHome.try-watercolor-painting",
+    "title": "Try Watercolor Painting",
+    "emoji": "🖌️",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Soft colors that blend like magic.",
+    "instructions": [
+      "Wet the paper lightly",
+      "Drop colors in",
+      "Let them blend",
+      "Add details when dry"
+    ],
+    "requiredItems": [
+      "Watercolors",
+      "Paper"
+    ]
+  },
+  {
+    "seedKey": "atHome.stargaze-from-your-window",
+    "title": "Stargaze From Your Window",
+    "emoji": "🔭",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Find the brightest stars tonight.",
+    "instructions": [
+      "Turn off the lights",
+      "Use a star app",
+      "Find three constellations",
+      "Make a wish"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-lemonade",
+    "title": "Make Lemonade",
+    "emoji": "🍋",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "Fresh, sweet and sour.",
+    "instructions": [
+      "Squeeze lemons",
+      "Mix with water and sugar",
+      "Add mint and ice",
+      "Serve chilled"
+    ],
+    "requiredItems": [
+      "Lemons",
+      "Sugar",
+      "Mint"
+    ]
+  },
+  {
+    "seedKey": "atHome.have-a-pajama-day",
+    "title": "Have a Pajama Day",
+    "emoji": "🩳",
+    "category": "atHome",
+    "duration": 120,
+    "difficulty": "easy",
+    "description": "No plans, maximum comfort.",
+    "instructions": [
+      "Put on your comfiest pajamas",
+      "Make a lazy breakfast",
+      "Watch or read something fun",
+      "Nap if you want"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.write-your-goals-for-the-month",
+    "title": "Write Your Goals for the Month",
+    "emoji": "🎯",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Small goals, big progress.",
+    "instructions": [
+      "Write three goals",
+      "Break each into weekly steps",
+      "Schedule the first step",
+      "Celebrate when done"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.try-a-new-podcast",
+    "title": "Try a New Podcast",
+    "emoji": "🎧",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Find a new voice to learn from.",
+    "instructions": [
+      "Pick a topic",
+      "Find a highly rated show",
+      "Listen to one episode",
+      "Note one idea"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.build-something-with-lego",
+    "title": "Build Something With LEGO",
+    "emoji": "🧱",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Create anything with bricks.",
+    "instructions": [
+      "Dump out your bricks",
+      "Pick a challenge",
+      "Build without instructions",
+      "Give your build a name"
+    ],
+    "requiredItems": [
+      "LEGO bricks"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-handmade-cards",
+    "title": "Make Handmade Cards",
+    "emoji": "🎴",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "A card made by hand feels special.",
+    "instructions": [
+      "Fold cardstock",
+      "Decorate the front",
+      "Write a kind message",
+      "Save it for the right person"
+    ],
+    "requiredItems": [
+      "Cardstock",
+      "Markers"
+    ]
+  },
+  {
+    "seedKey": "atHome.try-a-home-escape-puzzle",
+    "title": "Try a Home Escape Puzzle",
+    "emoji": "🔐",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "challenging",
+    "description": "Solve riddles to escape.",
+    "instructions": [
+      "Find a printable escape game",
+      "Gather the players",
+      "Solve the puzzles in order",
+      "Beat the clock"
+    ],
+    "requiredItems": [
+      "Printer"
+    ]
+  },
+  {
+    "seedKey": "atHome.learn-to-juggle",
+    "title": "Learn to Juggle",
+    "emoji": "🤹",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "medium",
+    "description": "Two balls, then three.",
+    "instructions": [
+      "Start with one ball",
+      "Add a second ball",
+      "Practice the pattern",
+      "Try three"
+    ],
+    "requiredItems": [
+      "Three soft balls"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-fresh-juice",
+    "title": "Make Fresh Juice",
+    "emoji": "🧃",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "Fresh fruit, full of vitamins.",
+    "instructions": [
+      "Pick your fruits",
+      "Wash and chop",
+      "Blend or juice",
+      "Pour over ice"
+    ],
+    "requiredItems": [
+      "Fruit"
+    ]
+  },
+  {
+    "seedKey": "atHome.redecorate-with-lights",
+    "title": "Redecorate With Lights",
+    "emoji": "💡",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Light changes everything.",
+    "instructions": [
+      "Get fairy lights or lamps",
+      "Find dark corners",
+      "Hang or place them",
+      "Turn off the big light"
+    ],
+    "requiredItems": [
+      "Fairy lights"
+    ]
+  },
+  {
+    "seedKey": "atHome.do-a-coloring-book-page",
+    "title": "Do a Coloring Book Page",
+    "emoji": "🖍️",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Relaxing color therapy.",
+    "instructions": [
+      "Pick a page",
+      "Choose a color palette",
+      "Color slowly",
+      "Display it"
+    ],
+    "requiredItems": [
+      "Coloring book",
+      "Pencils"
+    ]
+  },
+  {
+    "seedKey": "atHome.learn-basic-coding",
+    "title": "Learn Basic Coding",
+    "emoji": "💻",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Write your first lines of code.",
+    "instructions": [
+      "Pick a beginner site",
+      "Learn print and variables",
+      "Write a tiny program",
+      "Run it"
+    ],
+    "requiredItems": [
+      "Computer"
+    ]
+  },
+  {
+    "seedKey": "atHome.bake-cupcakes-and-decorate",
+    "title": "Bake Cupcakes and Decorate",
+    "emoji": "🧁",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Tiny cakes, big creativity.",
+    "instructions": [
+      "Bake simple cupcakes",
+      "Make frosting",
+      "Pipe and add sprinkles",
+      "Share them"
+    ],
+    "requiredItems": [
+      "Flour",
+      "Sugar",
+      "Frosting"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-a-gratitude-jar",
+    "title": "Make a Gratitude Jar",
+    "emoji": "🫙",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Collect happy moments.",
+    "instructions": [
+      "Find a jar",
+      "Write ten good things on papers",
+      "Fold them in",
+      "Add one every day"
+    ],
+    "requiredItems": [
+      "Jar",
+      "Paper"
+    ]
+  },
+  {
+    "seedKey": "atHome.learn-a-language-for-20-minutes",
+    "title": "Learn a Language for 20 Minutes",
+    "emoji": "🗣️",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Small daily steps to a new language.",
+    "instructions": [
+      "Pick a language",
+      "Open a learning app",
+      "Learn ten new words",
+      "Use one in a sentence"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.create-a-comic-strip",
+    "title": "Create a Comic Strip",
+    "emoji": "💬",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Tell a story in four boxes.",
+    "instructions": [
+      "Draw four panels",
+      "Create a character",
+      "Add a funny problem",
+      "Write speech bubbles"
+    ],
+    "requiredItems": [
+      "Paper",
+      "Pens"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-breakfast-in-bed",
+    "title": "Make Breakfast in Bed",
+    "emoji": "🍳",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Spoil yourself or someone else.",
+    "instructions": [
+      "Make a simple breakfast",
+      "Set up a tray",
+      "Add a flower or note",
+      "Serve in bed"
+    ],
+    "requiredItems": [
+      "Tray"
+    ]
+  },
+  {
+    "seedKey": "atHome.do-a-plank-challenge",
+    "title": "Do a Plank Challenge",
+    "emoji": "💪",
+    "category": "atHome",
+    "duration": 10,
+    "difficulty": "medium",
+    "description": "How long can you hold?",
+    "instructions": [
+      "Warm up",
+      "Hold a plank as long as you can",
+      "Rest and try again",
+      "Write your record"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-mood-board",
+    "title": "Make a Mood Board",
+    "emoji": "🧷",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Collect a vibe in pictures.",
+    "instructions": [
+      "Pick a mood or season",
+      "Collect images online",
+      "Arrange on one canvas",
+      "Save it as a wallpaper"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.try-mindful-eating",
+    "title": "Try Mindful Eating",
+    "emoji": "🍓",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Taste food like it is the first time.",
+    "instructions": [
+      "Pick a small snack",
+      "Look and smell it",
+      "Eat very slowly",
+      "Notice every flavor"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-family-recipe",
+    "title": "Make a Family Recipe",
+    "emoji": "👵",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Cook a dish full of memories.",
+    "instructions": [
+      "Ask a relative for a recipe",
+      "Gather the ingredients",
+      "Cook it together",
+      "Write the recipe down"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.organize-a-drawer",
+    "title": "Organize a Drawer",
+    "emoji": "🗄️",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "One small win for order.",
+    "instructions": [
+      "Empty one drawer",
+      "Toss what you do not need",
+      "Group similar things",
+      "Put back neatly"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.have-a-game-tournament",
+    "title": "Have a Game Tournament",
+    "emoji": "🎮",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Video games with a bracket.",
+    "instructions": [
+      "Pick a game",
+      "Make a bracket",
+      "Play the matches",
+      "Crown the champion"
+    ],
+    "requiredItems": [
+      "Game console"
+    ]
+  },
+  {
+    "seedKey": "atHome.learn-chess-openings",
+    "title": "Learn Chess Openings",
+    "emoji": "♟️",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "medium",
+    "description": "Start every game stronger.",
+    "instructions": [
+      "Set up the board",
+      "Learn one classic opening",
+      "Play it ten times",
+      "Play a real game"
+    ],
+    "requiredItems": [
+      "Chess set"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-candles",
+    "title": "Make Candles",
+    "emoji": "🕯️",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "challenging",
+    "description": "Pour your own scented candle.",
+    "instructions": [
+      "Melt wax gently",
+      "Add fragrance",
+      "Pour into a jar with a wick",
+      "Let it set overnight"
+    ],
+    "requiredItems": [
+      "Wax",
+      "Wick",
+      "Jar"
+    ]
+  },
+  {
+    "seedKey": "atHome.read-poetry-aloud",
+    "title": "Read Poetry Aloud",
+    "emoji": "📜",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Give words a voice.",
+    "instructions": [
+      "Pick a poetry book or site",
+      "Choose three poems",
+      "Read them out loud",
+      "Write a line of your own"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-fruit-platter",
+    "title": "Make a Fruit Platter",
+    "emoji": "🍉",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Turn fruit into art.",
+    "instructions": [
+      "Pick colorful fruit",
+      "Cut into shapes",
+      "Arrange on a big plate",
+      "Share with family"
+    ],
+    "requiredItems": [
+      "Fruit"
+    ]
+  },
+  {
+    "seedKey": "atHome.write-a-thank-you-note",
+    "title": "Write a Thank You Note",
+    "emoji": "🙏",
+    "category": "atHome",
+    "duration": 10,
+    "difficulty": "easy",
+    "description": "Gratitude makes two people happy.",
+    "instructions": [
+      "Think of someone who helped you",
+      "Write what they did",
+      "Say how it helped",
+      "Send it"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.do-a-stretching-routine",
+    "title": "Do a Stretching Routine",
+    "emoji": "🤸",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "Loosen up tight muscles.",
+    "instructions": [
+      "Start with your neck",
+      "Move to shoulders and back",
+      "Stretch your legs",
+      "Breathe deeply"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.learn-to-knit",
+    "title": "Learn to Knit",
+    "emoji": "🧶",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "challenging",
+    "description": "Start your first scarf.",
+    "instructions": [
+      "Get yarn and needles",
+      "Learn to cast on",
+      "Practice the knit stitch",
+      "Knit ten rows"
+    ],
+    "requiredItems": [
+      "Yarn",
+      "Knitting needles"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-a-healthy-snack-box",
+    "title": "Make a Healthy Snack Box",
+    "emoji": "🥕",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Prep snacks for the week.",
+    "instructions": [
+      "Wash and chop veggies",
+      "Portion nuts and fruit",
+      "Pack into boxes",
+      "Store in the fridge"
+    ],
+    "requiredItems": [
+      "Containers"
+    ]
+  },
+  {
+    "seedKey": "atHome.dance-party-for-one",
+    "title": "Dance Party for One",
+    "emoji": "🪩",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "Turn up the music and move.",
+    "instructions": [
+      "Pick upbeat songs",
+      "Clear some space",
+      "Dance like nobody is watching",
+      "Cool down with water"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.try-a-brain-game-app",
+    "title": "Try a Brain Game App",
+    "emoji": "🧩",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "Quick puzzles for a sharp mind.",
+    "instructions": [
+      "Download a puzzle app",
+      "Play three games",
+      "Beat your best score",
+      "Try a harder level"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-homemade-pasta",
+    "title": "Make Homemade Pasta",
+    "emoji": "🍝",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "challenging",
+    "description": "Fresh pasta tastes amazing.",
+    "instructions": [
+      "Mix flour and eggs",
+      "Knead the dough",
+      "Roll and cut thin",
+      "Boil for two minutes"
+    ],
+    "requiredItems": [
+      "Flour",
+      "Eggs"
+    ]
+  },
+  {
+    "seedKey": "atHome.decorate-a-tote-bag",
+    "title": "Decorate a Tote Bag",
+    "emoji": "👜",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "A bag that is truly yours.",
+    "instructions": [
+      "Get a plain tote bag",
+      "Sketch a design",
+      "Paint with fabric paint",
+      "Let it dry"
+    ],
+    "requiredItems": [
+      "Tote bag",
+      "Fabric paint"
+    ]
+  },
+  {
+    "seedKey": "atHome.rewatch-a-childhood-cartoon",
+    "title": "Rewatch a Childhood Cartoon",
+    "emoji": "📺",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "A nostalgic trip back in time.",
+    "instructions": [
+      "Pick a favorite cartoon",
+      "Make a childhood snack",
+      "Watch an episode",
+      "Share a memory"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.learn-basic-first-aid",
+    "title": "Learn Basic First Aid",
+    "emoji": "🩹",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "medium",
+    "description": "A skill that can help someone.",
+    "instructions": [
+      "Watch a trusted first aid video",
+      "Learn how to treat small cuts",
+      "Learn the emergency number",
+      "Check your first aid kit"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.practice-photography-at-home",
+    "title": "Practice Photography at Home",
+    "emoji": "📷",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Find beauty in everyday objects.",
+    "instructions": [
+      "Pick five objects",
+      "Find good window light",
+      "Try different angles",
+      "Edit your best shot"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-recipe-book",
+    "title": "Make a Recipe Book",
+    "emoji": "📚",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Collect your favorite recipes.",
+    "instructions": [
+      "Gather recipes you love",
+      "Write or print them",
+      "Group by meal type",
+      "Decorate the cover"
+    ],
+    "requiredItems": [
+      "Notebook"
+    ]
+  },
+  {
+    "seedKey": "atHome.try-embroidery",
+    "title": "Try Embroidery",
+    "emoji": "🪡",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Stitch a small design.",
+    "instructions": [
+      "Draw a simple design on fabric",
+      "Put it in a hoop",
+      "Practice the backstitch",
+      "Finish the outline"
+    ],
+    "requiredItems": [
+      "Fabric",
+      "Hoop",
+      "Thread"
+    ]
+  },
+  {
+    "seedKey": "atHome.rate-your-snacks",
+    "title": "Rate Your Snacks",
+    "emoji": "🍫",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Become a snack critic.",
+    "instructions": [
+      "Pick five snacks",
+      "Taste each one",
+      "Rate taste and crunch",
+      "Crown the winner"
+    ],
+    "requiredItems": [
+      "Snacks"
+    ]
+  },
+  {
+    "seedKey": "atHome.write-a-song",
+    "title": "Write a Song",
+    "emoji": "🎶",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Put your feelings to music.",
+    "instructions": [
+      "Pick a theme",
+      "Write a chorus first",
+      "Add two verses",
+      "Hum a melody"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-dream-room-plan",
+    "title": "Make a Dream Room Plan",
+    "emoji": "🛋️",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Design your perfect room.",
+    "instructions": [
+      "Measure your room",
+      "Collect inspiration pictures",
+      "Sketch the layout",
+      "List what to change first"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.learn-to-make-arabic-coffee",
+    "title": "Learn to Make Arabic Coffee",
+    "emoji": "🫘",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Master the classic gahwa.",
+    "instructions": [
+      "Lightly roast or prepare coffee",
+      "Boil with cardamom",
+      "Let it settle",
+      "Serve with dates"
+    ],
+    "requiredItems": [
+      "Arabic coffee",
+      "Cardamom",
+      "Dates"
+    ]
+  },
+  {
+    "seedKey": "atHome.try-a-silent-hour",
+    "title": "Try a Silent Hour",
+    "emoji": "🤫",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "One hour of quiet focus.",
+    "instructions": [
+      "Turn off sounds",
+      "Pick a calm activity",
+      "Stay silent for one hour",
+      "Notice how you feel"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-shadow-puppets",
+    "title": "Make Shadow Puppets",
+    "emoji": "🦊",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "Make animals with your hands.",
+    "instructions": [
+      "Turn off the lights",
+      "Shine a flashlight on a wall",
+      "Learn three shapes",
+      "Tell a story"
+    ],
+    "requiredItems": [
+      "Flashlight"
+    ]
+  },
+  {
+    "seedKey": "atHome.play-charades",
+    "title": "Play Charades",
+    "emoji": "🎭",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Act it out, no talking.",
+    "instructions": [
+      "Write movie or animal names",
+      "Split into teams",
+      "Act without words",
+      "Keep score"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.start-a-daily-habit",
+    "title": "Start a Daily Habit",
+    "emoji": "📅",
+    "category": "atHome",
+    "duration": 10,
+    "difficulty": "easy",
+    "description": "Small steps, big change.",
+    "instructions": [
+      "Pick one tiny habit",
+      "Attach it to something you already do",
+      "Do it today",
+      "Track it for a week"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-map-of-your-dreams",
+    "title": "Make a Map of Your Dreams",
+    "emoji": "🗺️",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Places you want to see.",
+    "instructions": [
+      "Print or draw a world map",
+      "Mark places you want to visit",
+      "Add pictures",
+      "Hang it up"
+    ],
+    "requiredItems": [
+      "Map",
+      "Markers"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-chocolate-covered-fruit",
+    "title": "Make Chocolate Covered Fruit",
+    "emoji": "🍓",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "A simple fancy treat.",
+    "instructions": [
+      "Melt chocolate",
+      "Dip strawberries or bananas",
+      "Add sprinkles",
+      "Chill until set"
+    ],
+    "requiredItems": [
+      "Chocolate",
+      "Fruit"
+    ]
+  },
+  {
+    "seedKey": "atHome.learn-basic-sewing",
+    "title": "Learn Basic Sewing",
+    "emoji": "🧵",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "medium",
+    "description": "Fix a button like a pro.",
+    "instructions": [
+      "Thread a needle",
+      "Learn a running stitch",
+      "Sew on a button",
+      "Fix one piece of clothing"
+    ],
+    "requiredItems": [
+      "Needle",
+      "Thread"
+    ]
+  },
+  {
+    "seedKey": "atHome.clean-up-your-inbox",
+    "title": "Clean Up Your Inbox",
+    "emoji": "📧",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Inbox zero feels amazing.",
+    "instructions": [
+      "Unsubscribe from junk",
+      "Delete old emails",
+      "Archive the rest",
+      "Make folders"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.do-a-room-tour-video",
+    "title": "Do a Room Tour Video",
+    "emoji": "🎥",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Show off your space.",
+    "instructions": [
+      "Tidy up",
+      "Plan the route",
+      "Record smoothly",
+      "Add music"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.create-a-family-tree",
+    "title": "Create a Family Tree",
+    "emoji": "🌳",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Discover where you come from.",
+    "instructions": [
+      "Ask relatives about names",
+      "Draw the tree",
+      "Add dates and photos",
+      "Share it with family"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.learn-mental-math-tricks",
+    "title": "Learn Mental Math Tricks",
+    "emoji": "🔢",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "medium",
+    "description": "Be fast with numbers.",
+    "instructions": [
+      "Learn multiplying by 11",
+      "Learn quick percentages",
+      "Practice ten problems",
+      "Challenge someone"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-rice-krispie-treats",
+    "title": "Make Rice Krispie Treats",
+    "emoji": "🍬",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Crunchy, gooey, easy.",
+    "instructions": [
+      "Melt butter and marshmallows",
+      "Mix in the cereal",
+      "Press into a pan",
+      "Cut into squares"
+    ],
+    "requiredItems": [
+      "Cereal",
+      "Marshmallows",
+      "Butter"
+    ]
+  },
+  {
+    "seedKey": "atHome.write-down-your-life-story",
+    "title": "Write Down Your Life Story",
+    "emoji": "📖",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "The first chapter of your memoir.",
+    "instructions": [
+      "Pick your earliest memory",
+      "Write about it in detail",
+      "Add how it shaped you",
+      "Save it in a folder"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.play-would-you-rather",
+    "title": "Play Would You Rather",
+    "emoji": "🤔",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Funny tough choices.",
+    "instructions": [
+      "Write ten questions",
+      "Take turns answering",
+      "Explain your choices",
+      "Laugh a lot"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-cozy-reading-nook",
+    "title": "Make a Cozy Reading Nook",
+    "emoji": "🛋️",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Build a corner made for books.",
+    "instructions": [
+      "Pick a corner",
+      "Add pillows and a blanket",
+      "Add a lamp",
+      "Stack books nearby"
+    ],
+    "requiredItems": [
+      "Pillows",
+      "Lamp"
+    ]
+  },
+  {
+    "seedKey": "atHome.learn-about-space",
+    "title": "Learn About Space",
+    "emoji": "🪐",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Explore the universe from your couch.",
+    "instructions": [
+      "Pick a planet",
+      "Watch a short video",
+      "Learn five facts",
+      "Find it in the sky tonight"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-tie-dye-shirts",
+    "title": "Make Tie-Dye Shirts",
+    "emoji": "👕",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Swirls of bright color.",
+    "instructions": [
+      "Twist a white shirt",
+      "Apply dye",
+      "Wrap and wait",
+      "Rinse and reveal"
+    ],
+    "requiredItems": [
+      "White shirt",
+      "Fabric dye"
+    ]
+  },
+  {
+    "seedKey": "atHome.have-a-memory-lane-night",
+    "title": "Have a Memory Lane Night",
+    "emoji": "🎞️",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Look back at good times.",
+    "instructions": [
+      "Find old photos or videos",
+      "Watch them together",
+      "Share stories",
+      "Pick a favorite"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-granola",
+    "title": "Make Granola",
+    "emoji": "🥜",
+    "category": "atHome",
+    "duration": 40,
+    "difficulty": "easy",
+    "description": "Crunchy and better than store-bought.",
+    "instructions": [
+      "Mix oats, nuts and honey",
+      "Spread on a tray",
+      "Bake until golden",
+      "Store in a jar"
+    ],
+    "requiredItems": [
+      "Oats",
+      "Nuts",
+      "Honey"
+    ]
+  },
+  {
+    "seedKey": "atHome.try-speed-cleaning",
+    "title": "Try Speed Cleaning",
+    "emoji": "⏱️",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "Set a timer and race it.",
+    "instructions": [
+      "Set a 15-minute timer",
+      "Clean one room fast",
+      "Put on upbeat music",
+      "Stop when time is up"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.design-your-own-t-shirt",
+    "title": "Design Your Own T-Shirt",
+    "emoji": "🎽",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Wear your own art.",
+    "instructions": [
+      "Sketch ideas",
+      "Pick colors",
+      "Draw the final design",
+      "Save it for printing"
+    ],
+    "requiredItems": [
+      "Paper",
+      "Markers"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-a-birthday-calendar",
+    "title": "Make a Birthday Calendar",
+    "emoji": "🎂",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Never forget a birthday again.",
+    "instructions": [
+      "List friends and family",
+      "Add birthdays to a calendar",
+      "Set reminders",
+      "Decorate it"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.play-a-memory-game",
+    "title": "Play a Memory Game",
+    "emoji": "🧠",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Train your memory.",
+    "instructions": [
+      "Lay out cards face down",
+      "Flip two at a time",
+      "Find matching pairs",
+      "Beat your time"
+    ],
+    "requiredItems": [
+      "Cards"
+    ]
+  },
+  {
+    "seedKey": "atHome.learn-basic-photoshop",
+    "title": "Learn Basic Photoshop",
+    "emoji": "🖥️",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Edit like a designer.",
+    "instructions": [
+      "Open a free editor",
+      "Learn layers",
+      "Remove a background",
+      "Make a fun edit"
+    ],
+    "requiredItems": [
+      "Computer"
+    ]
+  },
+  {
+    "seedKey": "atHome.make-kunafa",
+    "title": "Make Kunafa",
+    "emoji": "🧀",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "A sweet Middle Eastern classic.",
+    "instructions": [
+      "Prepare the dough with butter",
+      "Layer cheese or cream",
+      "Bake until golden",
+      "Pour syrup and serve"
+    ],
+    "requiredItems": [
+      "Kunafa dough",
+      "Cheese",
+      "Syrup"
+    ]
+  },
+  {
+    "seedKey": "atHome.play-pictionary",
+    "title": "Play Pictionary",
+    "emoji": "✏️",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Draw it, guess it.",
+    "instructions": [
+      "Write words on papers",
+      "Split into teams",
+      "Draw without letters",
+      "Guess before the timer"
+    ],
+    "requiredItems": [
+      "Paper",
+      "Pen"
+    ]
+  },
+  {
+    "seedKey": "atHome.have-a-no-spend-day",
+    "title": "Have a No Spend Day",
+    "emoji": "💰",
+    "category": "atHome",
+    "duration": 120,
+    "difficulty": "medium",
+    "description": "Enjoy a day without buying anything.",
+    "instructions": [
+      "Plan free activities",
+      "Remove shopping apps for the day",
+      "Cook from what you have",
+      "Note how much you saved"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-personal-website-plan",
+    "title": "Make a Personal Website Plan",
+    "emoji": "🌐",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "medium",
+    "description": "Plan your corner of the internet.",
+    "instructions": [
+      "Decide what it is for",
+      "Sketch the pages",
+      "Write a short bio",
+      "Pick a name"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.learn-bird-calls",
+    "title": "Learn Bird Calls",
+    "emoji": "🐦",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Recognize the birds around you.",
+    "instructions": [
+      "Find a bird sounds app",
+      "Learn three common calls",
+      "Listen at the window",
+      "Record what you hear"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-stuffed-dates",
+    "title": "Make Stuffed Dates",
+    "emoji": "🌴",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "A simple, elegant treat.",
+    "instructions": [
+      "Pit the dates",
+      "Fill with nuts or cream",
+      "Dip in chocolate if you like",
+      "Arrange on a plate"
+    ],
+    "requiredItems": [
+      "Dates",
+      "Nuts"
+    ]
+  },
+  {
+    "seedKey": "atHome.teach-someone-a-skill",
+    "title": "Teach Someone a Skill",
+    "emoji": "👩‍🏫",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Teaching is learning twice.",
+    "instructions": [
+      "Pick something you are good at",
+      "Plan a mini lesson",
+      "Teach a friend or family member",
+      "Ask how it went"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.do-a-puzzle-box-challenge",
+    "title": "Do a Puzzle Box Challenge",
+    "emoji": "🎁",
+    "category": "atHome",
+    "duration": 30,
+    "difficulty": "medium",
+    "description": "Hide a gift inside riddles.",
+    "instructions": [
+      "Pick a small gift",
+      "Write three riddles",
+      "Hide clues around the house",
+      "Watch someone solve it"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-cozy-hot-chocolate",
+    "title": "Make a Cozy Hot Chocolate",
+    "emoji": "🍫",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "The coziest drink there is.",
+    "instructions": [
+      "Heat milk",
+      "Melt in chocolate",
+      "Top with marshmallows",
+      "Sip under a blanket"
+    ],
+    "requiredItems": [
+      "Milk",
+      "Chocolate"
+    ]
+  },
+  {
+    "seedKey": "atHome.practice-public-speaking",
+    "title": "Practice Public Speaking",
+    "emoji": "🎙️",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "medium",
+    "description": "Gain confidence with your voice.",
+    "instructions": [
+      "Pick a topic you love",
+      "Prepare a 2-minute talk",
+      "Record yourself",
+      "Watch and improve"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-an-herbal-tea-blend",
+    "title": "Make an Herbal Tea Blend",
+    "emoji": "🍵",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Your own signature tea.",
+    "instructions": [
+      "Gather mint, chamomile or sage",
+      "Mix in a jar",
+      "Brew a cup",
+      "Name your blend"
+    ],
+    "requiredItems": [
+      "Dried herbs",
+      "Jar"
+    ]
+  },
+  {
+    "seedKey": "atHome.have-a-quiet-art-hour",
+    "title": "Have a Quiet Art Hour",
+    "emoji": "🖼️",
+    "category": "atHome",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Art with no rules.",
+    "instructions": [
+      "Gather any art supplies",
+      "Play calm music",
+      "Create freely for an hour",
+      "Keep your favorite piece"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-balcony-garden-corner",
+    "title": "Make a Balcony Garden Corner",
+    "emoji": "🪴",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Turn a small corner green.",
+    "instructions": [
+      "Pick a sunny corner",
+      "Add pots and plants",
+      "Place a small seat",
+      "Water and enjoy"
+    ],
+    "requiredItems": [
+      "Plants",
+      "Pots"
+    ]
+  },
+  {
+    "seedKey": "atHome.try-a-cold-brew-coffee",
+    "title": "Try a Cold Brew Coffee",
+    "emoji": "🧊",
+    "category": "atHome",
+    "duration": 15,
+    "difficulty": "easy",
+    "description": "Smooth coffee for tomorrow.",
+    "instructions": [
+      "Mix coarse coffee with cold water",
+      "Leave it in the fridge overnight",
+      "Strain in the morning",
+      "Serve over ice"
+    ],
+    "requiredItems": [
+      "Coffee",
+      "Jar"
+    ]
+  },
+  {
+    "seedKey": "atHome.build-a-paper-airplane-contest",
+    "title": "Build a Paper Airplane Contest",
+    "emoji": "✈️",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Whose plane flies the farthest?",
+    "instructions": [
+      "Fold three different designs",
+      "Mark a start line",
+      "Throw each plane",
+      "Measure the winner"
+    ],
+    "requiredItems": [
+      "Paper"
+    ]
+  },
+  {
+    "seedKey": "atHome.learn-five-arabic-proverbs",
+    "title": "Learn Five Arabic Proverbs",
+    "emoji": "📜",
+    "category": "atHome",
+    "duration": 20,
+    "difficulty": "easy",
+    "description": "Wisdom in a few words.",
+    "instructions": [
+      "Find five proverbs",
+      "Learn what each means",
+      "Write them nicely",
+      "Use one today"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "atHome.make-a-cozy-soup",
+    "title": "Make a Cozy Soup",
+    "emoji": "🍲",
+    "category": "atHome",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "A warm bowl of comfort.",
+    "instructions": [
+      "Chop vegetables",
+      "Simmer with broth",
+      "Season to taste",
+      "Serve with bread"
+    ],
+    "requiredItems": [
+      "Vegetables",
+      "Broth"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-new-cafe",
+    "title": "Visit a New Cafe",
+    "emoji": "☕",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Find your next favorite coffee spot.",
+    "instructions": [
+      "Search for a cafe you have never tried",
+      "Order something new",
+      "Find a cozy seat",
+      "Rate it out of ten"
+    ],
+    "requiredItems": [
+      "Wallet"
+    ]
+  },
+  {
+    "seedKey": "goOut.go-for-a-walk",
+    "title": "Go for a Walk",
+    "emoji": "🚶‍♀️",
+    "category": "goOut",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Fresh air clears the mind.",
+    "instructions": [
+      "Put on comfy shoes",
+      "Pick a new route",
+      "Walk without rushing",
+      "Notice three new things"
+    ],
+    "requiredItems": [
+      "Comfy shoes"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-a-new-restaurant",
+    "title": "Try a New Restaurant",
+    "emoji": "🍽️",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "A new flavor adventure.",
+    "instructions": [
+      "Pick a cuisine you rarely eat",
+      "Book or walk in",
+      "Order the house special",
+      "Share your review"
+    ],
+    "requiredItems": [
+      "Wallet"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-bookstore",
+    "title": "Visit a Bookstore",
+    "emoji": "📚",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Get lost among the shelves.",
+    "instructions": [
+      "Head to a bookstore",
+      "Browse a section you never visit",
+      "Read the first page of three books",
+      "Pick one to take home"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-shopping",
+    "title": "Go Shopping",
+    "emoji": "🛍️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "A little retail therapy.",
+    "instructions": [
+      "Make a short list",
+      "Visit your favorite shops",
+      "Try something different on",
+      "Stick to your budget"
+    ],
+    "requiredItems": [
+      "Wallet"
+    ]
+  },
+  {
+    "seedKey": "goOut.watch-a-movie",
+    "title": "Watch a Movie",
+    "emoji": "🎬",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "easy",
+    "description": "Big screen, big snacks.",
+    "instructions": [
+      "Check showtimes",
+      "Book seats",
+      "Grab popcorn",
+      "Enjoy the film"
+    ],
+    "requiredItems": [
+      "Tickets"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-bowling",
+    "title": "Try Bowling",
+    "emoji": "🎳",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Strikes, spares and laughs.",
+    "instructions": [
+      "Find a bowling alley",
+      "Rent shoes",
+      "Play a full game",
+      "Celebrate every strike"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-an-art-gallery",
+    "title": "Visit an Art Gallery",
+    "emoji": "🖼️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "See the world through artists' eyes.",
+    "instructions": [
+      "Find a local gallery",
+      "Walk slowly through each room",
+      "Pick a favorite piece",
+      "Learn about the artist"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-flower-shop",
+    "title": "Go to a Flower Shop",
+    "emoji": "💐",
+    "category": "goOut",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Surround yourself with color.",
+    "instructions": [
+      "Visit a florist",
+      "Smell different flowers",
+      "Pick a small bouquet",
+      "Put it somewhere you will see it"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-picnic",
+    "title": "Have a Picnic",
+    "emoji": "🧺",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Food tastes better outdoors.",
+    "instructions": [
+      "Pack snacks and drinks",
+      "Bring a blanket",
+      "Find a shady park spot",
+      "Relax and enjoy"
+    ],
+    "requiredItems": [
+      "Blanket",
+      "Snacks"
+    ]
+  },
+  {
+    "seedKey": "goOut.explore-a-new-neighborhood",
+    "title": "Explore a New Neighborhood",
+    "emoji": "🏙️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Be a tourist in your own city.",
+    "instructions": [
+      "Pick an area you never visit",
+      "Walk the main street",
+      "Find one hidden gem",
+      "Take a photo"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.take-random-photos",
+    "title": "Take Random Photos",
+    "emoji": "📸",
+    "category": "goOut",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "See ordinary things in a new way.",
+    "instructions": [
+      "Pick a theme like colors or doors",
+      "Walk around",
+      "Snap 20 photos",
+      "Choose your best three"
+    ],
+    "requiredItems": [
+      "Phone"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-a-new-dessert-place",
+    "title": "Try a New Dessert Place",
+    "emoji": "🍰",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Life is short, eat dessert.",
+    "instructions": [
+      "Find a dessert spot",
+      "Order something you have never tried",
+      "Share bites",
+      "Rate it"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-museum",
+    "title": "Visit a Museum",
+    "emoji": "🏛️",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Travel through time and ideas.",
+    "instructions": [
+      "Pick a museum",
+      "Check opening hours",
+      "Explore every floor",
+      "Learn one surprising fact"
+    ],
+    "requiredItems": [
+      "Tickets"
+    ]
+  },
+  {
+    "seedKey": "goOut.go-cycling",
+    "title": "Go Cycling",
+    "emoji": "🚲",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "medium",
+    "description": "Feel the wind on two wheels.",
+    "instructions": [
+      "Get a bike or rent one",
+      "Pick a safe track",
+      "Ride at your own pace",
+      "Stop for a drink"
+    ],
+    "requiredItems": [
+      "Bike",
+      "Helmet"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-pottery",
+    "title": "Try Pottery",
+    "emoji": "🏺",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "medium",
+    "description": "Get your hands in the clay.",
+    "instructions": [
+      "Book a pottery session",
+      "Learn to center the clay",
+      "Shape a small bowl",
+      "Pick a glaze"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.attend-a-workshop",
+    "title": "Attend a Workshop",
+    "emoji": "🎨",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Learn a new skill with others.",
+    "instructions": [
+      "Search for local workshops",
+      "Pick one that excites you",
+      "Join and participate",
+      "Take home what you made"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-an-arcade",
+    "title": "Go to an Arcade",
+    "emoji": "🕹️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Games, tickets and prizes.",
+    "instructions": [
+      "Load a game card",
+      "Try five different games",
+      "Collect tickets",
+      "Pick a prize"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.watch-the-sunset",
+    "title": "Watch the Sunset",
+    "emoji": "🌅",
+    "category": "goOut",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "End the day with a beautiful sky.",
+    "instructions": [
+      "Check sunset time",
+      "Find an open view",
+      "Arrive 15 minutes early",
+      "Watch the colors change"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.plan-a-mini-road-trip",
+    "title": "Plan a Mini Road Trip",
+    "emoji": "🚗",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "medium",
+    "description": "A short adventure outside the city.",
+    "instructions": [
+      "Pick a place within one hour",
+      "Make a playlist",
+      "Pack snacks",
+      "Hit the road"
+    ],
+    "requiredItems": [
+      "Car",
+      "Snacks"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-new-park",
+    "title": "Visit a New Park",
+    "emoji": "🌳",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Discover a new green spot.",
+    "instructions": [
+      "Find a park you have never visited",
+      "Walk its paths",
+      "Find a bench to relax",
+      "Look for birds"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-a-new-brunch-place",
+    "title": "Try a New Brunch Place",
+    "emoji": "🥐",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "The best meal of the weekend.",
+    "instructions": [
+      "Find a brunch spot",
+      "Go with a friend",
+      "Try their signature dish",
+      "Take your time"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-farmers-market",
+    "title": "Go to a Farmers Market",
+    "emoji": "🥑",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Fresh, local and colorful.",
+    "instructions": [
+      "Find a market near you",
+      "Walk around every stall",
+      "Taste samples",
+      "Buy something fresh"
+    ],
+    "requiredItems": [
+      "Bag"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-ice-skating",
+    "title": "Try Ice Skating",
+    "emoji": "⛸️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Glide, wobble and laugh.",
+    "instructions": [
+      "Find an ice rink",
+      "Rent skates",
+      "Hold the wall at first",
+      "Try a full lap alone"
+    ],
+    "requiredItems": [
+      "Warm clothes"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-local-exhibition",
+    "title": "Visit a Local Exhibition",
+    "emoji": "🎭",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "See what is happening in your city.",
+    "instructions": [
+      "Check event listings",
+      "Pick an exhibition",
+      "Explore it fully",
+      "Share your favorite part"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-window-shopping",
+    "title": "Go Window Shopping",
+    "emoji": "👠",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "All the fun, none of the spending.",
+    "instructions": [
+      "Visit a mall or street",
+      "Browse your favorite stores",
+      "Try on something fun",
+      "Leave your wallet closed"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.explore-a-new-mall",
+    "title": "Explore a New Mall",
+    "emoji": "🛍️",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "New shops, new finds.",
+    "instructions": [
+      "Pick a mall you rarely visit",
+      "Walk every floor",
+      "Find a new store",
+      "Grab a snack"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-dessert-date",
+    "title": "Have a Dessert Date",
+    "emoji": "🍩",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Sweet treats with someone sweet.",
+    "instructions": [
+      "Invite someone",
+      "Pick a dessert place",
+      "Order two things and share",
+      "Rate them together"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-a-fitness-class",
+    "title": "Try a Fitness Class",
+    "emoji": "🧘‍♀️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Move with a group.",
+    "instructions": [
+      "Find a beginner class",
+      "Book a trial session",
+      "Give it your best",
+      "Stretch after"
+    ],
+    "requiredItems": [
+      "Sports clothes"
+    ]
+  },
+  {
+    "seedKey": "goOut.go-for-a-scenic-drive",
+    "title": "Go for a Scenic Drive",
+    "emoji": "🚘",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Good views and good music.",
+    "instructions": [
+      "Pick a scenic route",
+      "Make a playlist",
+      "Drive slowly",
+      "Stop for photos"
+    ],
+    "requiredItems": [
+      "Car"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-library",
+    "title": "Visit a Library",
+    "emoji": "📖",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "A quiet treasure full of books.",
+    "instructions": [
+      "Find your nearest library",
+      "Browse new arrivals",
+      "Read in a quiet corner",
+      "Borrow a book"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-a-new-activity-class",
+    "title": "Try a New Activity Class",
+    "emoji": "🎯",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Archery, climbing, cooking or more.",
+    "instructions": [
+      "Pick something new",
+      "Book a session",
+      "Listen to the instructor",
+      "Have fun learning"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-beach",
+    "title": "Go to a Beach",
+    "emoji": "🏖️",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "easy",
+    "description": "Sun, sand and sea breeze.",
+    "instructions": [
+      "Pack sunscreen and water",
+      "Find a nice spot",
+      "Swim or walk the shore",
+      "Watch the waves"
+    ],
+    "requiredItems": [
+      "Sunscreen",
+      "Towel"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-pet-cafe",
+    "title": "Visit a Pet Cafe",
+    "emoji": "🐱",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Coffee with furry friends.",
+    "instructions": [
+      "Find a cat or pet cafe",
+      "Follow their rules",
+      "Order a drink",
+      "Play with the animals"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-coffee-walk",
+    "title": "Have a Coffee Walk",
+    "emoji": "☕",
+    "category": "goOut",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Coffee in hand, mind at ease.",
+    "instructions": [
+      "Grab a coffee to go",
+      "Walk a pretty street",
+      "Talk or listen to music",
+      "Enjoy the moment"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-mini-golf",
+    "title": "Try Mini Golf",
+    "emoji": "⛳",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Silly obstacles and friendly competition.",
+    "instructions": [
+      "Find a mini golf course",
+      "Grab a club",
+      "Play all the holes",
+      "Celebrate hole-in-ones"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-cultural-center",
+    "title": "Visit a Cultural Center",
+    "emoji": "🏛️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Learn about culture and heritage.",
+    "instructions": [
+      "Find a cultural center",
+      "Check current events",
+      "Explore exhibits",
+      "Learn one new tradition"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-stargazing",
+    "title": "Go Stargazing",
+    "emoji": "🌟",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Escape the city lights.",
+    "instructions": [
+      "Drive to a dark area",
+      "Bring a blanket",
+      "Use a star app",
+      "Spot a shooting star"
+    ],
+    "requiredItems": [
+      "Blanket"
+    ]
+  },
+  {
+    "seedKey": "goOut.explore-a-new-restaurant-area",
+    "title": "Explore a New Restaurant Area",
+    "emoji": "🍴",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Wander a street full of food.",
+    "instructions": [
+      "Pick a food street",
+      "Walk its full length",
+      "Try one small bite in two places",
+      "Save one for next time"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.take-a-spontaneous-adventure",
+    "title": "Take a Spontaneous Adventure",
+    "emoji": "🎒",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "medium",
+    "description": "No plan, just go.",
+    "instructions": [
+      "Pick a random direction",
+      "Stop wherever looks interesting",
+      "Say yes to something new",
+      "Tell the story later"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-kayaking",
+    "title": "Go Kayaking",
+    "emoji": "🛶",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "challenging",
+    "description": "Paddle across calm water.",
+    "instructions": [
+      "Book a kayak rental",
+      "Learn the basic stroke",
+      "Paddle with a buddy",
+      "Wear a life jacket"
+    ],
+    "requiredItems": [
+      "Life jacket"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-rock-climbing",
+    "title": "Try Rock Climbing",
+    "emoji": "🧗",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "challenging",
+    "description": "Reach new heights.",
+    "instructions": [
+      "Find a climbing gym",
+      "Take the safety intro",
+      "Try beginner routes",
+      "Celebrate reaching the top"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-zoo",
+    "title": "Visit a Zoo",
+    "emoji": "🦒",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "easy",
+    "description": "Say hi to animals from around the world.",
+    "instructions": [
+      "Check opening hours",
+      "Pick animals you must see",
+      "Catch a feeding time",
+      "Take lots of photos"
+    ],
+    "requiredItems": [
+      "Tickets"
+    ]
+  },
+  {
+    "seedKey": "goOut.go-to-an-aquarium",
+    "title": "Go to an Aquarium",
+    "emoji": "🐠",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Explore the underwater world.",
+    "instructions": [
+      "Buy tickets",
+      "Visit the tunnel",
+      "Find your favorite fish",
+      "Learn a sea fact"
+    ],
+    "requiredItems": [
+      "Tickets"
+    ]
+  },
+  {
+    "seedKey": "goOut.ride-a-ferris-wheel",
+    "title": "Ride a Ferris Wheel",
+    "emoji": "🎡",
+    "category": "goOut",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "See the city from the sky.",
+    "instructions": [
+      "Find a ferris wheel",
+      "Go at sunset",
+      "Ride to the top",
+      "Take a panorama photo"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-an-amusement-park",
+    "title": "Go to an Amusement Park",
+    "emoji": "🎢",
+    "category": "goOut",
+    "duration": 180,
+    "difficulty": "medium",
+    "description": "Rides, screams and fun.",
+    "instructions": [
+      "Buy tickets",
+      "Pick must-try rides",
+      "Eat fun fair food",
+      "Ride the scariest one"
+    ],
+    "requiredItems": [
+      "Tickets"
+    ]
+  },
+  {
+    "seedKey": "goOut.have-a-food-truck-crawl",
+    "title": "Have a Food Truck Crawl",
+    "emoji": "🚚",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Taste the street food scene.",
+    "instructions": [
+      "Find a food truck area",
+      "Try three trucks",
+      "Share small portions",
+      "Crown the best one"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-historic-site",
+    "title": "Visit a Historic Site",
+    "emoji": "🏰",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Walk where history happened.",
+    "instructions": [
+      "Pick a historic place",
+      "Read about it first",
+      "Explore slowly",
+      "Take photos of details"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-horseback-riding",
+    "title": "Go Horseback Riding",
+    "emoji": "🐎",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Ride with a gentle horse.",
+    "instructions": [
+      "Book a stable",
+      "Listen to the guide",
+      "Ride a calm trail",
+      "Thank your horse"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-paintball",
+    "title": "Try Paintball",
+    "emoji": "🔫",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "medium",
+    "description": "Team strategy and adrenaline.",
+    "instructions": [
+      "Gather a group",
+      "Book a session",
+      "Wear full gear",
+      "Play fair and have fun"
+    ],
+    "requiredItems": [
+      "Group of friends"
+    ]
+  },
+  {
+    "seedKey": "goOut.join-a-running-group",
+    "title": "Join a Running Group",
+    "emoji": "🏃",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Run together, go further.",
+    "instructions": [
+      "Find a beginner group",
+      "Warm up",
+      "Run at your pace",
+      "Stretch together"
+    ],
+    "requiredItems": [
+      "Running shoes"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-botanical-garden",
+    "title": "Visit a Botanical Garden",
+    "emoji": "🌺",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "A world of plants and calm.",
+    "instructions": [
+      "Check the opening hours",
+      "Walk every section",
+      "Find the rarest plant",
+      "Relax on a bench"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-karaoke-out",
+    "title": "Have Karaoke Out",
+    "emoji": "🎤",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Sing with friends in a private room.",
+    "instructions": [
+      "Book a karaoke room",
+      "Invite friends",
+      "Pick group songs",
+      "Sing your heart out"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-camping-for-the-night",
+    "title": "Go Camping for the Night",
+    "emoji": "⛺",
+    "category": "goOut",
+    "duration": 240,
+    "difficulty": "challenging",
+    "description": "A night under the stars.",
+    "instructions": [
+      "Pick a safe camp spot",
+      "Pack a tent and food",
+      "Set up before dark",
+      "Enjoy a campfire"
+    ],
+    "requiredItems": [
+      "Tent",
+      "Food",
+      "Flashlight"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-go-karting",
+    "title": "Try Go Karting",
+    "emoji": "🏎️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Race your friends.",
+    "instructions": [
+      "Find a karting track",
+      "Listen to the safety briefing",
+      "Race a few laps",
+      "Check your lap times"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.volunteer-for-a-few-hours",
+    "title": "Volunteer for a Few Hours",
+    "emoji": "🤝",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "medium",
+    "description": "Give your time, feel great.",
+    "instructions": [
+      "Find a local cause",
+      "Sign up for a shift",
+      "Help with a smile",
+      "Reflect on the day"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-spice-market",
+    "title": "Visit a Spice Market",
+    "emoji": "🌶️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Colors, smells and flavors.",
+    "instructions": [
+      "Find a traditional market",
+      "Smell different spices",
+      "Ask the sellers questions",
+      "Buy one new spice"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-live-show",
+    "title": "Go to a Live Show",
+    "emoji": "🎟️",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "easy",
+    "description": "Watch a performance live.",
+    "instructions": [
+      "Check local events",
+      "Book tickets",
+      "Dress up a little",
+      "Enjoy the show"
+    ],
+    "requiredItems": [
+      "Tickets"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-an-escape-room",
+    "title": "Try an Escape Room",
+    "emoji": "🔑",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Solve puzzles before time runs out.",
+    "instructions": [
+      "Book a room",
+      "Bring a team",
+      "Search every corner",
+      "Escape in time"
+    ],
+    "requiredItems": [
+      "Team"
+    ]
+  },
+  {
+    "seedKey": "goOut.go-trampoline-jumping",
+    "title": "Go Trampoline Jumping",
+    "emoji": "🤾",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Bounce like a kid again.",
+    "instructions": [
+      "Find a trampoline park",
+      "Wear grip socks",
+      "Try flips safely",
+      "Play dodgeball"
+    ],
+    "requiredItems": [
+      "Grip socks"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-night-market",
+    "title": "Visit a Night Market",
+    "emoji": "🏮",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Lights, food and music.",
+    "instructions": [
+      "Find a night market",
+      "Try street food",
+      "Browse handmade goods",
+      "Enjoy the atmosphere"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-sunrise-breakfast",
+    "title": "Have a Sunrise Breakfast",
+    "emoji": "🌄",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Start the day with the sun.",
+    "instructions": [
+      "Wake up early",
+      "Pack breakfast",
+      "Find a view facing east",
+      "Eat as the sun rises"
+    ],
+    "requiredItems": [
+      "Breakfast"
+    ]
+  },
+  {
+    "seedKey": "goOut.go-fishing",
+    "title": "Go Fishing",
+    "emoji": "🎣",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "medium",
+    "description": "Patience, water and calm.",
+    "instructions": [
+      "Get basic fishing gear",
+      "Find a fishing spot",
+      "Cast and wait",
+      "Release or keep"
+    ],
+    "requiredItems": [
+      "Fishing rod"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-archery",
+    "title": "Try Archery",
+    "emoji": "🏹",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Focus and hit the target.",
+    "instructions": [
+      "Book an archery session",
+      "Learn the stance",
+      "Shoot a few rounds",
+      "Track your best score"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.do-a-desert-trip",
+    "title": "Do a Desert Trip",
+    "emoji": "🏜️",
+    "category": "goOut",
+    "duration": 180,
+    "difficulty": "medium",
+    "description": "Golden dunes and open skies.",
+    "instructions": [
+      "Join a desert trip",
+      "Pack water",
+      "Try sandboarding",
+      "Watch the sunset"
+    ],
+    "requiredItems": [
+      "Water",
+      "Sunscreen"
+    ]
+  },
+  {
+    "seedKey": "goOut.take-a-boat-ride",
+    "title": "Take a Boat Ride",
+    "emoji": "⛵",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Breathe in the sea breeze.",
+    "instructions": [
+      "Find a boat tour",
+      "Book a spot",
+      "Enjoy the view",
+      "Take photos from the water"
+    ],
+    "requiredItems": [
+      "Tickets"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-science-center",
+    "title": "Visit a Science Center",
+    "emoji": "🔬",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Learn by touching and playing.",
+    "instructions": [
+      "Check exhibits",
+      "Try every interactive station",
+      "Watch a live show",
+      "Learn one cool fact"
+    ],
+    "requiredItems": [
+      "Tickets"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-a-cooking-class",
+    "title": "Try a Cooking Class",
+    "emoji": "👩‍🍳",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "medium",
+    "description": "Learn from a real chef.",
+    "instructions": [
+      "Book a class",
+      "Wear comfy clothes",
+      "Cook along",
+      "Eat what you made"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-sports-match",
+    "title": "Go to a Sports Match",
+    "emoji": "🏟️",
+    "category": "goOut",
+    "duration": 150,
+    "difficulty": "easy",
+    "description": "Cheer with the crowd.",
+    "instructions": [
+      "Pick a game",
+      "Buy tickets",
+      "Wear team colors",
+      "Cheer loud"
+    ],
+    "requiredItems": [
+      "Tickets"
+    ]
+  },
+  {
+    "seedKey": "goOut.have-a-board-game-cafe-night",
+    "title": "Have a Board Game Cafe Night",
+    "emoji": "🎲",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Hundreds of games in one place.",
+    "instructions": [
+      "Find a board game cafe",
+      "Ask staff for a recommendation",
+      "Learn a new game",
+      "Order snacks"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-on-a-photo-walk-at-night",
+    "title": "Go on a Photo Walk at Night",
+    "emoji": "🌃",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "The city looks different at night.",
+    "instructions": [
+      "Pick a lit-up area",
+      "Use night mode",
+      "Capture lights and reflections",
+      "Edit your favorite"
+    ],
+    "requiredItems": [
+      "Phone"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-handmade-market",
+    "title": "Visit a Handmade Market",
+    "emoji": "🧵",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Support local makers.",
+    "instructions": [
+      "Find a craft market",
+      "Talk to makers",
+      "Pick one handmade item",
+      "Thank them"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-bike-picnic",
+    "title": "Have a Bike Picnic",
+    "emoji": "🚴",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "medium",
+    "description": "Ride somewhere nice and eat.",
+    "instructions": [
+      "Pack a light picnic",
+      "Ride to a park",
+      "Eat and rest",
+      "Ride back slowly"
+    ],
+    "requiredItems": [
+      "Bike",
+      "Snacks"
+    ]
+  },
+  {
+    "seedKey": "goOut.go-swimming",
+    "title": "Go Swimming",
+    "emoji": "🏊",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "A refreshing workout.",
+    "instructions": [
+      "Find a pool",
+      "Pack your swim bag",
+      "Swim some laps",
+      "Relax after"
+    ],
+    "requiredItems": [
+      "Swimsuit",
+      "Towel"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-padel",
+    "title": "Try Padel",
+    "emoji": "🎾",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "The fun racket sport everyone loves.",
+    "instructions": [
+      "Book a court",
+      "Find three friends",
+      "Learn the basics",
+      "Play a match"
+    ],
+    "requiredItems": [
+      "Racket"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-planetarium",
+    "title": "Visit a Planetarium",
+    "emoji": "🌌",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Travel through space in a dome.",
+    "instructions": [
+      "Check show times",
+      "Get tickets",
+      "Watch the show",
+      "Learn about one planet"
+    ],
+    "requiredItems": [
+      "Tickets"
+    ]
+  },
+  {
+    "seedKey": "goOut.go-to-a-car-show",
+    "title": "Go to a Car Show",
+    "emoji": "🚗",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Shiny cars and cool designs.",
+    "instructions": [
+      "Find a car show",
+      "Walk around",
+      "Pick your dream car",
+      "Take photos"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-bubble-tea",
+    "title": "Try Bubble Tea",
+    "emoji": "🧋",
+    "category": "goOut",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Chewy, sweet and fun.",
+    "instructions": [
+      "Find a bubble tea shop",
+      "Pick a flavor",
+      "Choose your toppings",
+      "Rate it"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.walk-along-the-corniche",
+    "title": "Walk Along the Corniche",
+    "emoji": "🌊",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Sea views and fresh air.",
+    "instructions": [
+      "Head to the waterfront",
+      "Walk at your own pace",
+      "Watch the waves",
+      "Grab a drink"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.do-a-treasure-hunt",
+    "title": "Do a Treasure Hunt",
+    "emoji": "🗝️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Explore with clues.",
+    "instructions": [
+      "Make clues for a park",
+      "Hide a small prize",
+      "Invite friends to solve them",
+      "Celebrate the finder"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-an-old-souq",
+    "title": "Visit an Old Souq",
+    "emoji": "🏺",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Step into the past.",
+    "instructions": [
+      "Go to a traditional souq",
+      "Walk the alleys",
+      "Try local snacks",
+      "Buy a small souvenir"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.take-a-dance-class",
+    "title": "Take a Dance Class",
+    "emoji": "💃",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Move with rhythm.",
+    "instructions": [
+      "Find a beginner class",
+      "Wear comfy shoes",
+      "Follow the teacher",
+      "Have fun"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-a-food-you-never-had",
+    "title": "Try a Food You Never Had",
+    "emoji": "🥘",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Be brave with your taste buds.",
+    "instructions": [
+      "Find a restaurant from a new cuisine",
+      "Order something unfamiliar",
+      "Try at least three bites",
+      "Rate it"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-waterpark",
+    "title": "Go to a Waterpark",
+    "emoji": "💦",
+    "category": "goOut",
+    "duration": 180,
+    "difficulty": "easy",
+    "description": "Slides and splashes all day.",
+    "instructions": [
+      "Buy tickets",
+      "Pack sunscreen",
+      "Try every slide",
+      "Relax in the lazy river"
+    ],
+    "requiredItems": [
+      "Swimsuit",
+      "Sunscreen"
+    ]
+  },
+  {
+    "seedKey": "goOut.go-hiking",
+    "title": "Go Hiking",
+    "emoji": "🥾",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "challenging",
+    "description": "Trails, views and fresh air.",
+    "instructions": [
+      "Pick a beginner trail",
+      "Pack water and snacks",
+      "Hike at your pace",
+      "Enjoy the view at the top"
+    ],
+    "requiredItems": [
+      "Water",
+      "Shoes"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-friend-unannounced",
+    "title": "Visit a Friend Unannounced",
+    "emoji": "🚪",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "A happy surprise.",
+    "instructions": [
+      "Pick a close friend",
+      "Text that you are nearby",
+      "Bring a small treat",
+      "Enjoy a chat"
+    ],
+    "requiredItems": [
+      "Small gift"
+    ]
+  },
+  {
+    "seedKey": "goOut.go-to-an-open-mic",
+    "title": "Go to an Open Mic",
+    "emoji": "🎙️",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Watch new talent shine.",
+    "instructions": [
+      "Find an open mic night",
+      "Grab a seat",
+      "Cheer for the performers",
+      "Maybe perform yourself"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-laser-tag",
+    "title": "Try Laser Tag",
+    "emoji": "🔦",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Run, hide and score.",
+    "instructions": [
+      "Find a laser tag arena",
+      "Form teams",
+      "Play two rounds",
+      "Check the scoreboard"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-rooftop-dinner",
+    "title": "Have a Rooftop Dinner",
+    "emoji": "🌆",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Dinner with a city view.",
+    "instructions": [
+      "Find a rooftop restaurant",
+      "Book a table at sunset",
+      "Order slowly",
+      "Enjoy the lights"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-lake",
+    "title": "Visit a Lake",
+    "emoji": "🏞️",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Calm water and peace.",
+    "instructions": [
+      "Find a lake nearby",
+      "Walk around it",
+      "Feed the ducks",
+      "Sit by the water"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-sandboarding",
+    "title": "Try Sandboarding",
+    "emoji": "🏂",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "challenging",
+    "description": "Surf the dunes.",
+    "instructions": [
+      "Join a desert tour",
+      "Rent a sandboard",
+      "Start on a small dune",
+      "Try a bigger one"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-book-club",
+    "title": "Go to a Book Club",
+    "emoji": "📗",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Talk books with new people.",
+    "instructions": [
+      "Find a local book club",
+      "Read the book",
+      "Attend the meeting",
+      "Share your thoughts"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-a-spa-day-out",
+    "title": "Try a Spa Day Out",
+    "emoji": "💆",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "easy",
+    "description": "Relax at a real spa.",
+    "instructions": [
+      "Book a treatment",
+      "Arrive early",
+      "Turn off your phone",
+      "Enjoy every minute"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.do-a-charity-run",
+    "title": "Do a Charity Run",
+    "emoji": "🎽",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "medium",
+    "description": "Run for a good cause.",
+    "instructions": [
+      "Find a charity run",
+      "Register",
+      "Train a little",
+      "Run and raise support"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.explore-a-university-campus",
+    "title": "Explore a University Campus",
+    "emoji": "🎓",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Walk around a campus.",
+    "instructions": [
+      "Pick a campus",
+      "Walk its main areas",
+      "Visit the library",
+      "Grab a coffee there"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-pottery-painting-studio",
+    "title": "Visit a Pottery Painting Studio",
+    "emoji": "🎨",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Paint your own mug.",
+    "instructions": [
+      "Find a studio",
+      "Pick a mug or plate",
+      "Paint your design",
+      "Pick it up after firing"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-bird-watching",
+    "title": "Go Bird Watching",
+    "emoji": "🦜",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Spot birds in the wild.",
+    "instructions": [
+      "Find a park or wetland",
+      "Bring binoculars",
+      "Stay quiet",
+      "Count the species you see"
+    ],
+    "requiredItems": [
+      "Binoculars"
+    ]
+  },
+  {
+    "seedKey": "goOut.go-to-a-comedy-show",
+    "title": "Go to a Comedy Show",
+    "emoji": "😂",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Laugh until your stomach hurts.",
+    "instructions": [
+      "Find a comedy night",
+      "Book tickets",
+      "Sit with friends",
+      "Laugh freely"
+    ],
+    "requiredItems": [
+      "Tickets"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-skateboarding",
+    "title": "Try Skateboarding",
+    "emoji": "🛹",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Roll, balance and fall safely.",
+    "instructions": [
+      "Rent or borrow a board",
+      "Wear protective gear",
+      "Practice on flat ground",
+      "Try a gentle slope"
+    ],
+    "requiredItems": [
+      "Helmet",
+      "Pads"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-chocolate-shop",
+    "title": "Visit a Chocolate Shop",
+    "emoji": "🍫",
+    "category": "goOut",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Taste fine chocolate.",
+    "instructions": [
+      "Find a chocolatier",
+      "Try a tasting box",
+      "Compare dark and milk",
+      "Pick your favorite"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-ziplining",
+    "title": "Go Ziplining",
+    "emoji": "🪂",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "challenging",
+    "description": "Fly through the air.",
+    "instructions": [
+      "Find a zipline park",
+      "Get harnessed",
+      "Listen to the guide",
+      "Enjoy the flight"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-shawarma-hunt",
+    "title": "Have a Shawarma Hunt",
+    "emoji": "🌯",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Find the best shawarma in town.",
+    "instructions": [
+      "Pick three shawarma spots",
+      "Order the same item at each",
+      "Rate each one",
+      "Crown the best"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.tour-a-historic-mosque",
+    "title": "Tour a Historic Mosque",
+    "emoji": "🕌",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Admire beautiful architecture.",
+    "instructions": [
+      "Find a famous mosque open to visitors",
+      "Dress respectfully",
+      "Admire the details",
+      "Learn its history"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-pop-up-event",
+    "title": "Go to a Pop-Up Event",
+    "emoji": "⭐",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Catch something before it is gone.",
+    "instructions": [
+      "Check event apps",
+      "Pick a pop-up",
+      "Explore it",
+      "Share a photo"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-a-mini-road-food-tour",
+    "title": "Try a Mini Road Food Tour",
+    "emoji": "🍢",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "medium",
+    "description": "Eat your way through the city.",
+    "instructions": [
+      "List four famous spots",
+      "Order one small dish at each",
+      "Drive or walk between them",
+      "Pick a winner"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-an-antique-shop",
+    "title": "Visit an Antique Shop",
+    "emoji": "🕰️",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Treasures from the past.",
+    "instructions": [
+      "Find an antique shop",
+      "Browse slowly",
+      "Ask about one item's story",
+      "Take a photo"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.join-a-community-cleanup",
+    "title": "Join a Community Cleanup",
+    "emoji": "🌍",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "medium",
+    "description": "Make your city shine.",
+    "instructions": [
+      "Find a cleanup event",
+      "Bring gloves",
+      "Collect trash",
+      "Celebrate the results"
+    ],
+    "requiredItems": [
+      "Gloves"
+    ]
+  },
+  {
+    "seedKey": "goOut.go-to-a-drive-in-cinema",
+    "title": "Go to a Drive-In Cinema",
+    "emoji": "🚙",
+    "category": "goOut",
+    "duration": 150,
+    "difficulty": "easy",
+    "description": "A movie from your car.",
+    "instructions": [
+      "Find a drive-in",
+      "Book a spot",
+      "Bring snacks",
+      "Enjoy the film under the sky"
+    ],
+    "requiredItems": [
+      "Car",
+      "Snacks"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-indoor-skydiving",
+    "title": "Try Indoor Skydiving",
+    "emoji": "🌬️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "challenging",
+    "description": "Fly without a plane.",
+    "instructions": [
+      "Book a session",
+      "Watch the safety video",
+      "Follow the instructor",
+      "Enjoy the flight"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-juice-bar-tasting",
+    "title": "Have a Juice Bar Tasting",
+    "emoji": "🥤",
+    "category": "goOut",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Fresh juices and smoothies.",
+    "instructions": [
+      "Find a juice bar",
+      "Order a flight or two drinks",
+      "Compare flavors",
+      "Pick your favorite"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-farm",
+    "title": "Visit a Farm",
+    "emoji": "🐄",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "easy",
+    "description": "Meet animals and fresh produce.",
+    "instructions": [
+      "Find a farm open to visitors",
+      "Feed the animals",
+      "Pick fruit if possible",
+      "Buy fresh products"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-snorkeling",
+    "title": "Go Snorkeling",
+    "emoji": "🤿",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "challenging",
+    "description": "Explore the reef.",
+    "instructions": [
+      "Book a snorkel trip",
+      "Get your gear",
+      "Follow the guide",
+      "Spot colorful fish"
+    ],
+    "requiredItems": [
+      "Swimsuit"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-a-paint-and-sip-class",
+    "title": "Try a Paint and Sip Class",
+    "emoji": "🖼️",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "easy",
+    "description": "Paint with friends and mocktails.",
+    "instructions": [
+      "Book a class",
+      "Bring a friend",
+      "Follow the painter",
+      "Take home your canvas"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.explore-a-street-art-area",
+    "title": "Explore a Street Art Area",
+    "emoji": "🖌️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Find murals around the city.",
+    "instructions": [
+      "Find a street art area",
+      "Walk around",
+      "Photograph your favorite murals",
+      "Learn about the artists"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-late-night-snack-run",
+    "title": "Have a Late Night Snack Run",
+    "emoji": "🌮",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "A spontaneous midnight bite.",
+    "instructions": [
+      "Pick a late-night spot",
+      "Go with a friend",
+      "Order something fun",
+      "Enjoy the night air"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-tech-store",
+    "title": "Visit a Tech Store",
+    "emoji": "📱",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Try the newest gadgets.",
+    "instructions": [
+      "Visit an electronics store",
+      "Test new gadgets",
+      "Try a VR demo",
+      "Make a wishlist"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-camel-riding",
+    "title": "Try Camel Riding",
+    "emoji": "🐪",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "A classic desert experience.",
+    "instructions": [
+      "Find a camel ride spot",
+      "Listen to the handler",
+      "Hold on tight",
+      "Take a photo"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-festival",
+    "title": "Go to a Festival",
+    "emoji": "🎊",
+    "category": "goOut",
+    "duration": 180,
+    "difficulty": "easy",
+    "description": "Music, food and celebration.",
+    "instructions": [
+      "Find a local festival",
+      "Plan your day",
+      "Try the food",
+      "Enjoy the shows"
+    ],
+    "requiredItems": [
+      "Tickets"
+    ]
+  },
+  {
+    "seedKey": "goOut.have-a-coffee-tasting",
+    "title": "Have a Coffee Tasting",
+    "emoji": "🫘",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Taste coffee like a pro.",
+    "instructions": [
+      "Find a specialty coffee shop",
+      "Order a tasting flight",
+      "Compare the notes",
+      "Pick your favorite bean"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.take-a-public-city-tour",
+    "title": "Take a Public City Tour",
+    "emoji": "🚒",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "See how your city works.",
+    "instructions": [
+      "Find a public tour",
+      "Book a time",
+      "Ask questions",
+      "Thank the staff"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-on-a-night-walk",
+    "title": "Go on a Night Walk",
+    "emoji": "🌙",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Calm streets and cool air.",
+    "instructions": [
+      "Pick a safe lit path",
+      "Walk with someone",
+      "Enjoy the quiet",
+      "Get a warm drink"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-a-frozen-yogurt-bar",
+    "title": "Try a Frozen Yogurt Bar",
+    "emoji": "🍦",
+    "category": "goOut",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Build your own cup.",
+    "instructions": [
+      "Find a frozen yogurt bar",
+      "Mix flavors",
+      "Add fun toppings",
+      "Rate your creation"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.play-trampoline-dodgeball",
+    "title": "Play Trampoline Dodgeball",
+    "emoji": "🤸",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Fast, bouncy and loud.",
+    "instructions": [
+      "Find a park with dodgeball",
+      "Form teams",
+      "Play a few rounds",
+      "Cool down"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-flower-field",
+    "title": "Visit a Flower Field",
+    "emoji": "🌻",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Walk among the blooms.",
+    "instructions": [
+      "Find a seasonal flower field",
+      "Go early",
+      "Walk the rows",
+      "Take photos"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-spontaneous-photo-shoot",
+    "title": "Have a Spontaneous Photo Shoot",
+    "emoji": "🤳",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Be the model for a day.",
+    "instructions": [
+      "Pick a pretty location",
+      "Dress up",
+      "Have a friend take photos",
+      "Pick the best ones"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.watch-a-horse-show",
+    "title": "Watch a Horse Show",
+    "emoji": "🏇",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Watch skilled riders.",
+    "instructions": [
+      "Find an equestrian event",
+      "Get a seat",
+      "Watch the jumps",
+      "Cheer for your favorite"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-lighthouse-or-viewpoint",
+    "title": "Visit a Lighthouse or Viewpoint",
+    "emoji": "🗼",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Climb up for a view.",
+    "instructions": [
+      "Find a viewpoint",
+      "Go before sunset",
+      "Enjoy the panorama",
+      "Take a photo"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-food-festival",
+    "title": "Go to a Food Festival",
+    "emoji": "🍔",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "easy",
+    "description": "Dozens of dishes in one place.",
+    "instructions": [
+      "Find a food festival",
+      "Bring an appetite",
+      "Try five small portions",
+      "Vote for your favorite"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-sports-day-in-the-park",
+    "title": "Have a Sports Day in the Park",
+    "emoji": "⚽",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Play games with friends.",
+    "instructions": [
+      "Bring a ball and frisbee",
+      "Invite friends",
+      "Play a few games",
+      "Have snacks after"
+    ],
+    "requiredItems": [
+      "Ball",
+      "Frisbee"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-a-hammam-experience",
+    "title": "Try a Hammam Experience",
+    "emoji": "🛀",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "A traditional bath ritual.",
+    "instructions": [
+      "Book a hammam",
+      "Relax in the steam room",
+      "Enjoy the scrub",
+      "Rest with tea after"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-calligraphy-exhibition",
+    "title": "Visit a Calligraphy Exhibition",
+    "emoji": "🖋️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Admire the art of letters.",
+    "instructions": [
+      "Find an exhibition",
+      "Look closely at the strokes",
+      "Find a favorite piece",
+      "Learn about the style"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-speed-puzzle-event",
+    "title": "Go to a Speed Puzzle Event",
+    "emoji": "🧩",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "medium",
+    "description": "Compete solving puzzles.",
+    "instructions": [
+      "Find a puzzle event",
+      "Register",
+      "Solve as fast as you can",
+      "Meet other puzzlers"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.explore-a-new-coffee-district",
+    "title": "Explore a New Coffee District",
+    "emoji": "🗺️",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Hop between cafes.",
+    "instructions": [
+      "Pick a cafe-dense area",
+      "Visit two or three cafes",
+      "Try a small drink at each",
+      "Pick a winner"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.take-a-surfing-lesson",
+    "title": "Take a Surfing Lesson",
+    "emoji": "🏄",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "challenging",
+    "description": "Catch your first wave.",
+    "instructions": [
+      "Book a beginner lesson",
+      "Learn to pop up on land",
+      "Paddle out",
+      "Ride a small wave"
+    ],
+    "requiredItems": [
+      "Swimsuit"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-a-sculpture-park",
+    "title": "Visit a Sculpture Park",
+    "emoji": "🗿",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Art in the open air.",
+    "instructions": [
+      "Find a sculpture park",
+      "Walk the trail",
+      "Pick a favorite sculpture",
+      "Read about it"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-cat-or-dog-shelter",
+    "title": "Go to a Cat or Dog Shelter",
+    "emoji": "🐶",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Give love to animals waiting for homes.",
+    "instructions": [
+      "Find a local shelter",
+      "Ask about visiting",
+      "Play with the animals",
+      "Share their profiles"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-picnic-breakfast",
+    "title": "Have a Picnic Breakfast",
+    "emoji": "🥯",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Breakfast with the birds.",
+    "instructions": [
+      "Pack a simple breakfast",
+      "Pick a park",
+      "Arrive early",
+      "Enjoy the calm morning"
+    ],
+    "requiredItems": [
+      "Breakfast",
+      "Blanket"
+    ]
+  },
+  {
+    "seedKey": "goOut.visit-an-observatory",
+    "title": "Visit an Observatory",
+    "emoji": "🔭",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "medium",
+    "description": "Look through a big telescope.",
+    "instructions": [
+      "Find an observatory night",
+      "Book a spot",
+      "Look at the moon and planets",
+      "Ask the astronomer questions"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.play-billiards-and-bowling",
+    "title": "Play Billiards and Bowling",
+    "emoji": "🎱",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Two games in one night.",
+    "instructions": [
+      "Find a games lounge",
+      "Play a round of billiards",
+      "Bowl a game",
+      "Keep score"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-library-event",
+    "title": "Go to a Library Event",
+    "emoji": "🗓️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Talks, readings and workshops.",
+    "instructions": [
+      "Check the library calendar",
+      "Sign up",
+      "Attend and participate",
+      "Borrow a related book"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.walk-a-historic-street",
+    "title": "Walk a Historic Street",
+    "emoji": "🏘️",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Old doors, old stories.",
+    "instructions": [
+      "Pick a historic street",
+      "Walk slowly",
+      "Notice the architecture",
+      "Read the plaques"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-a-tea-house",
+    "title": "Try a Tea House",
+    "emoji": "🫖",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Slow down with a pot of tea.",
+    "instructions": [
+      "Find a tea house",
+      "Order a new tea",
+      "Sip slowly",
+      "Talk or read"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-a-new-bakery",
+    "title": "Try a New Bakery",
+    "emoji": "🥖",
+    "category": "goOut",
+    "duration": 30,
+    "difficulty": "easy",
+    "description": "Fresh bread and warm pastries.",
+    "instructions": [
+      "Find a bakery you never tried",
+      "Pick two pastries",
+      "Eat one warm there",
+      "Take one home"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-roller-skating",
+    "title": "Go Roller Skating",
+    "emoji": "🛼",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "medium",
+    "description": "Roll to the music.",
+    "instructions": [
+      "Find a skating rink",
+      "Rent skates",
+      "Hold the rail at first",
+      "Skate a full lap"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-waterfront-market",
+    "title": "Visit a Waterfront Market",
+    "emoji": "⚓",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Shopping by the water.",
+    "instructions": [
+      "Find a waterfront market",
+      "Browse the stalls",
+      "Try a local snack",
+      "Watch the boats"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.try-a-beginner-climbing-wall",
+    "title": "Try a Beginner Climbing Wall",
+    "emoji": "🧗‍♀️",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Easy routes, big smiles.",
+    "instructions": [
+      "Find a beginner wall",
+      "Get harnessed",
+      "Climb an easy route",
+      "Try one harder"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.have-a-gelato-crawl",
+    "title": "Have a Gelato Crawl",
+    "emoji": "🍨",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Three shops, three scoops.",
+    "instructions": [
+      "Pick three gelato shops",
+      "Order one scoop at each",
+      "Compare flavors",
+      "Crown the best"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.join-a-photography-meetup",
+    "title": "Join a Photography Meetup",
+    "emoji": "📷",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Learn photos with others.",
+    "instructions": [
+      "Find a local meetup",
+      "Bring your phone or camera",
+      "Shoot together",
+      "Share your favorite shot"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.go-to-a-pottery-market",
+    "title": "Go to a Pottery Market",
+    "emoji": "🏺",
+    "category": "goOut",
+    "duration": 45,
+    "difficulty": "easy",
+    "description": "Handmade bowls and mugs.",
+    "instructions": [
+      "Find a pottery market",
+      "Browse the stalls",
+      "Ask how a piece was made",
+      "Pick one favorite"
+    ],
+    "requiredItems": []
+  },
+  {
+    "seedKey": "goOut.visit-a-nature-reserve",
+    "title": "Visit a Nature Reserve",
+    "emoji": "🦌",
+    "category": "goOut",
+    "duration": 120,
+    "difficulty": "medium",
+    "description": "Wildlife in its home.",
+    "instructions": [
+      "Check visiting rules",
+      "Pack water",
+      "Walk the marked trails",
+      "Spot three animals"
+    ],
+    "requiredItems": [
+      "Water"
+    ]
+  },
+  {
+    "seedKey": "goOut.try-a-volleyball-game",
+    "title": "Try a Volleyball Game",
+    "emoji": "🏐",
+    "category": "goOut",
+    "duration": 60,
+    "difficulty": "easy",
+    "description": "Bump, set, spike.",
+    "instructions": [
+      "Find a court or beach",
+      "Gather players",
+      "Learn the basics",
+      "Play a match"
+    ],
+    "requiredItems": [
+      "Ball"
+    ]
+  },
+  {
+    "seedKey": "goOut.have-a-cafe-games-night",
+    "title": "Have a Cafe Games Night",
+    "emoji": "🌙",
+    "category": "goOut",
+    "duration": 90,
+    "difficulty": "easy",
+    "description": "Cozy cafe hangout with friends.",
+    "instructions": [
+      "Pick a calm cafe",
+      "Invite friends",
+      "Order warm drinks",
+      "Play a card game"
+    ],
+    "requiredItems": [
+      "Cards"
+    ]
+  }
+]

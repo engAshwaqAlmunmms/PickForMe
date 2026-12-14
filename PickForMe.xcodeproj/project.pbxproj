@@ -1,0 +1,387 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		FAAE83A533290A0499F92E88 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6BCDA444C9AB71F235303BC0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1FAA5B5C08C2FF8D3045688D;
+			remoteInfo = PickForMe;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C8257C209F66BB4346479627 /* PickForMe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PickForMe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BBD4EC4767C25440FDF2858 /* PickForMeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PickForMeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B6A2F516A4C410AF767E3A2F /* PickForMe */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PickForMe;
+			sourceTree = "<group>";
+		};
+		CAC7AB6A4E6A647309E57B96 /* PickForMeTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PickForMeTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4B7B87F61F4B2E7C76CC6E39 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		86927CCB2B7968BDCB561B3A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		62A87B8D12D5ADD7A49EFC52 = {
+			isa = PBXGroup;
+			children = (
+				B6A2F516A4C410AF767E3A2F /* PickForMe */,
+				CAC7AB6A4E6A647309E57B96 /* PickForMeTests */,
+				C3077C259EA3CE8BB10CC954 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C3077C259EA3CE8BB10CC954 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C8257C209F66BB4346479627 /* PickForMe.app */,
+				5BBD4EC4767C25440FDF2858 /* PickForMeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1FAA5B5C08C2FF8D3045688D /* PickForMe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EFC79B989F26BBF268D03F7E /* Build configuration list for PBXNativeTarget "PickForMe" */;
+			buildPhases = (
+				30079270F14293BCEE5DA0C0 /* Sources */,
+				4B7B87F61F4B2E7C76CC6E39 /* Frameworks */,
+				24E76D72D9DE1BE88D77F93A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B6A2F516A4C410AF767E3A2F /* PickForMe */,
+			);
+			name = PickForMe;
+			packageProductDependencies = (
+			);
+			productName = PickForMe;
+			productReference = C8257C209F66BB4346479627 /* PickForMe.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6D0CF2D56A7696A14173385A /* PickForMeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 074BC2CDF996B5C635F6C9F7 /* Build configuration list for PBXNativeTarget "PickForMeTests" */;
+			buildPhases = (
+				5C754F3DD872F3E98006D4DB /* Sources */,
+				86927CCB2B7968BDCB561B3A /* Frameworks */,
+				F43C23D6273B937E38747C9E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8CF86F589D8A157A5E9D8341 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CAC7AB6A4E6A647309E57B96 /* PickForMeTests */,
+			);
+			name = PickForMeTests;
+			packageProductDependencies = (
+			);
+			productName = PickForMeTests;
+			productReference = 5BBD4EC4767C25440FDF2858 /* PickForMeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6BCDA444C9AB71F235303BC0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1FAA5B5C08C2FF8D3045688D = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					6D0CF2D56A7696A14173385A = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 1FAA5B5C08C2FF8D3045688D;
+					};
+				};
+			};
+			buildConfigurationList = 1B3D7CC0037AF32E887F4197 /* Build configuration list for PBXProject "PickForMe" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 62A87B8D12D5ADD7A49EFC52;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C3077C259EA3CE8BB10CC954 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1FAA5B5C08C2FF8D3045688D /* PickForMe */,
+				6D0CF2D56A7696A14173385A /* PickForMeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		24E76D72D9DE1BE88D77F93A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F43C23D6273B937E38747C9E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		30079270F14293BCEE5DA0C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5C754F3DD872F3E98006D4DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8CF86F589D8A157A5E9D8341 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1FAA5B5C08C2FF8D3045688D /* PickForMe */;
+			targetProxy = FAAE83A533290A0499F92E88 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5E0799A1D5B753D6A12CF5CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4C004A730EE01B08F5E12C13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		839EE80C8451489B5BF1F635 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Pick for Me";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashwaq.PickForMe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3B8E49C47353E963B6CE62BE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Pick for Me";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashwaq.PickForMe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		ACE43387968FC2D4C938FC3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashwaq.PickForMeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PickForMe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PickForMe";
+			};
+			name = Debug;
+		};
+		D8ACEF4008E75DB757749331 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashwaq.PickForMeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PickForMe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PickForMe";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1B3D7CC0037AF32E887F4197 /* Build configuration list for PBXProject "PickForMe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E0799A1D5B753D6A12CF5CC /* Debug */,
+				4C004A730EE01B08F5E12C13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EFC79B989F26BBF268D03F7E /* Build configuration list for PBXNativeTarget "PickForMe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				839EE80C8451489B5BF1F635 /* Debug */,
+				3B8E49C47353E963B6CE62BE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		074BC2CDF996B5C635F6C9F7 /* Build configuration list for PBXNativeTarget "PickForMeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACE43387968FC2D4C938FC3A /* Debug */,
+				D8ACEF4008E75DB757749331 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6BCDA444C9AB71F235303BC0 /* Project object */;
+}

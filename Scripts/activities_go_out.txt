@@ -1,0 +1,153 @@
+# Title|Emoji|Minutes|Difficulty(e/m/c)|Description|Steps separated by ;|Required items separated by ,
+Visit a New Cafe|☕|60|e|Find your next favorite coffee spot.|Search for a cafe you have never tried;Order something new;Find a cozy seat;Rate it out of ten|Wallet
+Go for a Walk|🚶‍♀️|30|e|Fresh air clears the mind.|Put on comfy shoes;Pick a new route;Walk without rushing;Notice three new things|Comfy shoes
+Try a New Restaurant|🍽️|90|e|A new flavor adventure.|Pick a cuisine you rarely eat;Book or walk in;Order the house special;Share your review|Wallet
+Visit a Bookstore|📚|45|e|Get lost among the shelves.|Head to a bookstore;Browse a section you never visit;Read the first page of three books;Pick one to take home|
+Go Shopping|🛍️|60|e|A little retail therapy.|Make a short list;Visit your favorite shops;Try something different on;Stick to your budget|Wallet
+Watch a Movie|🎬|120|e|Big screen, big snacks.|Check showtimes;Book seats;Grab popcorn;Enjoy the film|Tickets
+Try Bowling|🎳|60|e|Strikes, spares and laughs.|Find a bowling alley;Rent shoes;Play a full game;Celebrate every strike|
+Visit an Art Gallery|🖼️|60|e|See the world through artists' eyes.|Find a local gallery;Walk slowly through each room;Pick a favorite piece;Learn about the artist|
+Go to a Flower Shop|💐|30|e|Surround yourself with color.|Visit a florist;Smell different flowers;Pick a small bouquet;Put it somewhere you will see it|
+Have a Picnic|🧺|60|e|Food tastes better outdoors.|Pack snacks and drinks;Bring a blanket;Find a shady park spot;Relax and enjoy|Blanket,Snacks
+Explore a New Neighborhood|🏙️|60|e|Be a tourist in your own city.|Pick an area you never visit;Walk the main street;Find one hidden gem;Take a photo|
+Take Random Photos|📸|30|e|See ordinary things in a new way.|Pick a theme like colors or doors;Walk around;Snap 20 photos;Choose your best three|Phone
+Try a New Dessert Place|🍰|45|e|Life is short, eat dessert.|Find a dessert spot;Order something you have never tried;Share bites;Rate it|
+Visit a Museum|🏛️|90|e|Travel through time and ideas.|Pick a museum;Check opening hours;Explore every floor;Learn one surprising fact|Tickets
+Go Cycling|🚲|45|m|Feel the wind on two wheels.|Get a bike or rent one;Pick a safe track;Ride at your own pace;Stop for a drink|Bike,Helmet
+Try Pottery|🏺|90|m|Get your hands in the clay.|Book a pottery session;Learn to center the clay;Shape a small bowl;Pick a glaze|
+Attend a Workshop|🎨|90|e|Learn a new skill with others.|Search for local workshops;Pick one that excites you;Join and participate;Take home what you made|
+Go to an Arcade|🕹️|60|e|Games, tickets and prizes.|Load a game card;Try five different games;Collect tickets;Pick a prize|
+Watch the Sunset|🌅|30|e|End the day with a beautiful sky.|Check sunset time;Find an open view;Arrive 15 minutes early;Watch the colors change|
+Plan a Mini Road Trip|🚗|120|m|A short adventure outside the city.|Pick a place within one hour;Make a playlist;Pack snacks;Hit the road|Car,Snacks
+Visit a New Park|🌳|45|e|Discover a new green spot.|Find a park you have never visited;Walk its paths;Find a bench to relax;Look for birds|
+Try a New Brunch Place|🥐|90|e|The best meal of the weekend.|Find a brunch spot;Go with a friend;Try their signature dish;Take your time|
+Go to a Farmers Market|🥑|60|e|Fresh, local and colorful.|Find a market near you;Walk around every stall;Taste samples;Buy something fresh|Bag
+Try Ice Skating|⛸️|60|m|Glide, wobble and laugh.|Find an ice rink;Rent skates;Hold the wall at first;Try a full lap alone|Warm clothes
+Visit a Local Exhibition|🎭|60|e|See what is happening in your city.|Check event listings;Pick an exhibition;Explore it fully;Share your favorite part|
+Go Window Shopping|👠|45|e|All the fun, none of the spending.|Visit a mall or street;Browse your favorite stores;Try on something fun;Leave your wallet closed|
+Explore a New Mall|🛍️|90|e|New shops, new finds.|Pick a mall you rarely visit;Walk every floor;Find a new store;Grab a snack|
+Have a Dessert Date|🍩|45|e|Sweet treats with someone sweet.|Invite someone;Pick a dessert place;Order two things and share;Rate them together|
+Try a Fitness Class|🧘‍♀️|60|m|Move with a group.|Find a beginner class;Book a trial session;Give it your best;Stretch after|Sports clothes
+Go for a Scenic Drive|🚘|45|e|Good views and good music.|Pick a scenic route;Make a playlist;Drive slowly;Stop for photos|Car
+Visit a Library|📖|45|e|A quiet treasure full of books.|Find your nearest library;Browse new arrivals;Read in a quiet corner;Borrow a book|
+Try a New Activity Class|🎯|60|m|Archery, climbing, cooking or more.|Pick something new;Book a session;Listen to the instructor;Have fun learning|
+Go to a Beach|🏖️|120|e|Sun, sand and sea breeze.|Pack sunscreen and water;Find a nice spot;Swim or walk the shore;Watch the waves|Sunscreen,Towel
+Visit a Pet Cafe|🐱|60|e|Coffee with furry friends.|Find a cat or pet cafe;Follow their rules;Order a drink;Play with the animals|
+Have a Coffee Walk|☕|30|e|Coffee in hand, mind at ease.|Grab a coffee to go;Walk a pretty street;Talk or listen to music;Enjoy the moment|
+Try Mini Golf|⛳|60|e|Silly obstacles and friendly competition.|Find a mini golf course;Grab a club;Play all the holes;Celebrate hole-in-ones|
+Visit a Cultural Center|🏛️|60|e|Learn about culture and heritage.|Find a cultural center;Check current events;Explore exhibits;Learn one new tradition|
+Go Stargazing|🌟|60|m|Escape the city lights.|Drive to a dark area;Bring a blanket;Use a star app;Spot a shooting star|Blanket
+Explore a New Restaurant Area|🍴|60|e|Wander a street full of food.|Pick a food street;Walk its full length;Try one small bite in two places;Save one for next time|
+Take a Spontaneous Adventure|🎒|90|m|No plan, just go.|Pick a random direction;Stop wherever looks interesting;Say yes to something new;Tell the story later|
+Go Kayaking|🛶|90|c|Paddle across calm water.|Book a kayak rental;Learn the basic stroke;Paddle with a buddy;Wear a life jacket|Life jacket
+Try Rock Climbing|🧗|90|c|Reach new heights.|Find a climbing gym;Take the safety intro;Try beginner routes;Celebrate reaching the top|
+Visit a Zoo|🦒|120|e|Say hi to animals from around the world.|Check opening hours;Pick animals you must see;Catch a feeding time;Take lots of photos|Tickets
+Go to an Aquarium|🐠|90|e|Explore the underwater world.|Buy tickets;Visit the tunnel;Find your favorite fish;Learn a sea fact|Tickets
+Ride a Ferris Wheel|🎡|30|e|See the city from the sky.|Find a ferris wheel;Go at sunset;Ride to the top;Take a panorama photo|
+Go to an Amusement Park|🎢|180|m|Rides, screams and fun.|Buy tickets;Pick must-try rides;Eat fun fair food;Ride the scariest one|Tickets
+Have a Food Truck Crawl|🚚|90|e|Taste the street food scene.|Find a food truck area;Try three trucks;Share small portions;Crown the best one|
+Visit a Historic Site|🏰|90|e|Walk where history happened.|Pick a historic place;Read about it first;Explore slowly;Take photos of details|
+Go Horseback Riding|🐎|60|m|Ride with a gentle horse.|Book a stable;Listen to the guide;Ride a calm trail;Thank your horse|
+Try Paintball|🔫|90|m|Team strategy and adrenaline.|Gather a group;Book a session;Wear full gear;Play fair and have fun|Group of friends
+Join a Running Group|🏃|60|m|Run together, go further.|Find a beginner group;Warm up;Run at your pace;Stretch together|Running shoes
+Visit a Botanical Garden|🌺|60|e|A world of plants and calm.|Check the opening hours;Walk every section;Find the rarest plant;Relax on a bench|
+Have Karaoke Out|🎤|90|e|Sing with friends in a private room.|Book a karaoke room;Invite friends;Pick group songs;Sing your heart out|
+Go Camping for the Night|⛺|240|c|A night under the stars.|Pick a safe camp spot;Pack a tent and food;Set up before dark;Enjoy a campfire|Tent,Food,Flashlight
+Try Go Karting|🏎️|60|m|Race your friends.|Find a karting track;Listen to the safety briefing;Race a few laps;Check your lap times|
+Volunteer for a Few Hours|🤝|120|m|Give your time, feel great.|Find a local cause;Sign up for a shift;Help with a smile;Reflect on the day|
+Visit a Spice Market|🌶️|60|e|Colors, smells and flavors.|Find a traditional market;Smell different spices;Ask the sellers questions;Buy one new spice|
+Go to a Live Show|🎟️|120|e|Watch a performance live.|Check local events;Book tickets;Dress up a little;Enjoy the show|Tickets
+Try an Escape Room|🔑|60|m|Solve puzzles before time runs out.|Book a room;Bring a team;Search every corner;Escape in time|Team
+Go Trampoline Jumping|🤾|60|e|Bounce like a kid again.|Find a trampoline park;Wear grip socks;Try flips safely;Play dodgeball|Grip socks
+Visit a Night Market|🏮|90|e|Lights, food and music.|Find a night market;Try street food;Browse handmade goods;Enjoy the atmosphere|
+Have a Sunrise Breakfast|🌄|60|m|Start the day with the sun.|Wake up early;Pack breakfast;Find a view facing east;Eat as the sun rises|Breakfast
+Go Fishing|🎣|120|m|Patience, water and calm.|Get basic fishing gear;Find a fishing spot;Cast and wait;Release or keep|Fishing rod
+Try Archery|🏹|60|m|Focus and hit the target.|Book an archery session;Learn the stance;Shoot a few rounds;Track your best score|
+Do a Desert Trip|🏜️|180|m|Golden dunes and open skies.|Join a desert trip;Pack water;Try sandboarding;Watch the sunset|Water,Sunscreen
+Take a Boat Ride|⛵|60|e|Breathe in the sea breeze.|Find a boat tour;Book a spot;Enjoy the view;Take photos from the water|Tickets
+Visit a Science Center|🔬|90|e|Learn by touching and playing.|Check exhibits;Try every interactive station;Watch a live show;Learn one cool fact|Tickets
+Try a Cooking Class|👩‍🍳|120|m|Learn from a real chef.|Book a class;Wear comfy clothes;Cook along;Eat what you made|
+Go to a Sports Match|🏟️|150|e|Cheer with the crowd.|Pick a game;Buy tickets;Wear team colors;Cheer loud|Tickets
+Have a Board Game Cafe Night|🎲|90|e|Hundreds of games in one place.|Find a board game cafe;Ask staff for a recommendation;Learn a new game;Order snacks|
+Go on a Photo Walk at Night|🌃|60|m|The city looks different at night.|Pick a lit-up area;Use night mode;Capture lights and reflections;Edit your favorite|Phone
+Visit a Handmade Market|🧵|60|e|Support local makers.|Find a craft market;Talk to makers;Pick one handmade item;Thank them|
+Have a Bike Picnic|🚴|90|m|Ride somewhere nice and eat.|Pack a light picnic;Ride to a park;Eat and rest;Ride back slowly|Bike,Snacks
+Go Swimming|🏊|60|e|A refreshing workout.|Find a pool;Pack your swim bag;Swim some laps;Relax after|Swimsuit,Towel
+Try Padel|🎾|60|m|The fun racket sport everyone loves.|Book a court;Find three friends;Learn the basics;Play a match|Racket
+Visit a Planetarium|🌌|60|e|Travel through space in a dome.|Check show times;Get tickets;Watch the show;Learn about one planet|Tickets
+Go to a Car Show|🚗|90|e|Shiny cars and cool designs.|Find a car show;Walk around;Pick your dream car;Take photos|
+Try Bubble Tea|🧋|30|e|Chewy, sweet and fun.|Find a bubble tea shop;Pick a flavor;Choose your toppings;Rate it|
+Walk Along the Corniche|🌊|45|e|Sea views and fresh air.|Head to the waterfront;Walk at your own pace;Watch the waves;Grab a drink|
+Do a Treasure Hunt|🗝️|60|m|Explore with clues.|Make clues for a park;Hide a small prize;Invite friends to solve them;Celebrate the finder|
+Visit an Old Souq|🏺|60|e|Step into the past.|Go to a traditional souq;Walk the alleys;Try local snacks;Buy a small souvenir|
+Take a Dance Class|💃|60|m|Move with rhythm.|Find a beginner class;Wear comfy shoes;Follow the teacher;Have fun|
+Try a Food You Never Had|🥘|60|e|Be brave with your taste buds.|Find a restaurant from a new cuisine;Order something unfamiliar;Try at least three bites;Rate it|
+Go to a Waterpark|💦|180|e|Slides and splashes all day.|Buy tickets;Pack sunscreen;Try every slide;Relax in the lazy river|Swimsuit,Sunscreen
+Go Hiking|🥾|120|c|Trails, views and fresh air.|Pick a beginner trail;Pack water and snacks;Hike at your pace;Enjoy the view at the top|Water,Shoes
+Visit a Friend Unannounced|🚪|60|e|A happy surprise.|Pick a close friend;Text that you are nearby;Bring a small treat;Enjoy a chat|Small gift
+Go to an Open Mic|🎙️|90|e|Watch new talent shine.|Find an open mic night;Grab a seat;Cheer for the performers;Maybe perform yourself|
+Try Laser Tag|🔦|60|e|Run, hide and score.|Find a laser tag arena;Form teams;Play two rounds;Check the scoreboard|
+Have a Rooftop Dinner|🌆|90|e|Dinner with a city view.|Find a rooftop restaurant;Book a table at sunset;Order slowly;Enjoy the lights|
+Visit a Lake|🏞️|90|e|Calm water and peace.|Find a lake nearby;Walk around it;Feed the ducks;Sit by the water|
+Try Sandboarding|🏂|90|c|Surf the dunes.|Join a desert tour;Rent a sandboard;Start on a small dune;Try a bigger one|
+Go to a Book Club|📗|90|e|Talk books with new people.|Find a local book club;Read the book;Attend the meeting;Share your thoughts|
+Try a Spa Day Out|💆|120|e|Relax at a real spa.|Book a treatment;Arrive early;Turn off your phone;Enjoy every minute|
+Do a Charity Run|🎽|90|m|Run for a good cause.|Find a charity run;Register;Train a little;Run and raise support|
+Explore a University Campus|🎓|60|e|Walk around a campus.|Pick a campus;Walk its main areas;Visit the library;Grab a coffee there|
+Visit a Pottery Painting Studio|🎨|90|e|Paint your own mug.|Find a studio;Pick a mug or plate;Paint your design;Pick it up after firing|
+Go Bird Watching|🦜|60|e|Spot birds in the wild.|Find a park or wetland;Bring binoculars;Stay quiet;Count the species you see|Binoculars
+Go to a Comedy Show|😂|90|e|Laugh until your stomach hurts.|Find a comedy night;Book tickets;Sit with friends;Laugh freely|Tickets
+Try Skateboarding|🛹|60|m|Roll, balance and fall safely.|Rent or borrow a board;Wear protective gear;Practice on flat ground;Try a gentle slope|Helmet,Pads
+Visit a Chocolate Shop|🍫|30|e|Taste fine chocolate.|Find a chocolatier;Try a tasting box;Compare dark and milk;Pick your favorite|
+Go Ziplining|🪂|60|c|Fly through the air.|Find a zipline park;Get harnessed;Listen to the guide;Enjoy the flight|
+Have a Shawarma Hunt|🌯|60|e|Find the best shawarma in town.|Pick three shawarma spots;Order the same item at each;Rate each one;Crown the best|
+Tour a Historic Mosque|🕌|60|e|Admire beautiful architecture.|Find a famous mosque open to visitors;Dress respectfully;Admire the details;Learn its history|
+Go to a Pop-Up Event|⭐|60|e|Catch something before it is gone.|Check event apps;Pick a pop-up;Explore it;Share a photo|
+Try a Mini Road Food Tour|🍢|120|m|Eat your way through the city.|List four famous spots;Order one small dish at each;Drive or walk between them;Pick a winner|
+Visit an Antique Shop|🕰️|45|e|Treasures from the past.|Find an antique shop;Browse slowly;Ask about one item's story;Take a photo|
+Join a Community Cleanup|🌍|90|m|Make your city shine.|Find a cleanup event;Bring gloves;Collect trash;Celebrate the results|Gloves
+Go to a Drive-In Cinema|🚙|150|e|A movie from your car.|Find a drive-in;Book a spot;Bring snacks;Enjoy the film under the sky|Car,Snacks
+Try Indoor Skydiving|🌬️|60|c|Fly without a plane.|Book a session;Watch the safety video;Follow the instructor;Enjoy the flight|
+Have a Juice Bar Tasting|🥤|30|e|Fresh juices and smoothies.|Find a juice bar;Order a flight or two drinks;Compare flavors;Pick your favorite|
+Visit a Farm|🐄|120|e|Meet animals and fresh produce.|Find a farm open to visitors;Feed the animals;Pick fruit if possible;Buy fresh products|
+Go Snorkeling|🤿|120|c|Explore the reef.|Book a snorkel trip;Get your gear;Follow the guide;Spot colorful fish|Swimsuit
+Try a Paint and Sip Class|🖼️|120|e|Paint with friends and mocktails.|Book a class;Bring a friend;Follow the painter;Take home your canvas|
+Explore a Street Art Area|🖌️|60|e|Find murals around the city.|Find a street art area;Walk around;Photograph your favorite murals;Learn about the artists|
+Have a Late Night Snack Run|🌮|45|e|A spontaneous midnight bite.|Pick a late-night spot;Go with a friend;Order something fun;Enjoy the night air|
+Visit a Tech Store|📱|45|e|Try the newest gadgets.|Visit an electronics store;Test new gadgets;Try a VR demo;Make a wishlist|
+Try Camel Riding|🐪|60|m|A classic desert experience.|Find a camel ride spot;Listen to the handler;Hold on tight;Take a photo|
+Go to a Festival|🎊|180|e|Music, food and celebration.|Find a local festival;Plan your day;Try the food;Enjoy the shows|Tickets
+Have a Coffee Tasting|🫘|45|e|Taste coffee like a pro.|Find a specialty coffee shop;Order a tasting flight;Compare the notes;Pick your favorite bean|
+Take a Public City Tour|🚒|60|e|See how your city works.|Find a public tour;Book a time;Ask questions;Thank the staff|
+Go on a Night Walk|🌙|45|e|Calm streets and cool air.|Pick a safe lit path;Walk with someone;Enjoy the quiet;Get a warm drink|
+Try a Frozen Yogurt Bar|🍦|30|e|Build your own cup.|Find a frozen yogurt bar;Mix flavors;Add fun toppings;Rate your creation|
+Play Trampoline Dodgeball|🤸|60|m|Fast, bouncy and loud.|Find a park with dodgeball;Form teams;Play a few rounds;Cool down|
+Visit a Flower Field|🌻|90|e|Walk among the blooms.|Find a seasonal flower field;Go early;Walk the rows;Take photos|
+Have a Spontaneous Photo Shoot|🤳|45|e|Be the model for a day.|Pick a pretty location;Dress up;Have a friend take photos;Pick the best ones|
+Watch a Horse Show|🏇|90|e|Watch skilled riders.|Find an equestrian event;Get a seat;Watch the jumps;Cheer for your favorite|
+Visit a Lighthouse or Viewpoint|🗼|60|e|Climb up for a view.|Find a viewpoint;Go before sunset;Enjoy the panorama;Take a photo|
+Go to a Food Festival|🍔|120|e|Dozens of dishes in one place.|Find a food festival;Bring an appetite;Try five small portions;Vote for your favorite|
+Have a Sports Day in the Park|⚽|90|e|Play games with friends.|Bring a ball and frisbee;Invite friends;Play a few games;Have snacks after|Ball,Frisbee
+Try a Hammam Experience|🛀|90|e|A traditional bath ritual.|Book a hammam;Relax in the steam room;Enjoy the scrub;Rest with tea after|
+Visit a Calligraphy Exhibition|🖋️|60|e|Admire the art of letters.|Find an exhibition;Look closely at the strokes;Find a favorite piece;Learn about the style|
+Go to a Speed Puzzle Event|🧩|90|m|Compete solving puzzles.|Find a puzzle event;Register;Solve as fast as you can;Meet other puzzlers|
+Explore a New Coffee District|🗺️|90|e|Hop between cafes.|Pick a cafe-dense area;Visit two or three cafes;Try a small drink at each;Pick a winner|
+Take a Surfing Lesson|🏄|120|c|Catch your first wave.|Book a beginner lesson;Learn to pop up on land;Paddle out;Ride a small wave|Swimsuit
+Visit a Sculpture Park|🗿|60|e|Art in the open air.|Find a sculpture park;Walk the trail;Pick a favorite sculpture;Read about it|
+Go to a Cat or Dog Shelter|🐶|60|e|Give love to animals waiting for homes.|Find a local shelter;Ask about visiting;Play with the animals;Share their profiles|
+Have a Picnic Breakfast|🥯|60|e|Breakfast with the birds.|Pack a simple breakfast;Pick a park;Arrive early;Enjoy the calm morning|Breakfast,Blanket
+Visit an Observatory|🔭|90|m|Look through a big telescope.|Find an observatory night;Book a spot;Look at the moon and planets;Ask the astronomer questions|
+Play Billiards and Bowling|🎱|60|e|Two games in one night.|Find a games lounge;Play a round of billiards;Bowl a game;Keep score|
+Go to a Library Event|🗓️|60|e|Talks, readings and workshops.|Check the library calendar;Sign up;Attend and participate;Borrow a related book|
+Walk a Historic Street|🏘️|60|e|Old doors, old stories.|Pick a historic street;Walk slowly;Notice the architecture;Read the plaques|
+Try a Tea House|🫖|60|e|Slow down with a pot of tea.|Find a tea house;Order a new tea;Sip slowly;Talk or read|
+Try a New Bakery|🥖|30|e|Fresh bread and warm pastries.|Find a bakery you never tried;Pick two pastries;Eat one warm there;Take one home|
+Go Roller Skating|🛼|60|m|Roll to the music.|Find a skating rink;Rent skates;Hold the rail at first;Skate a full lap|
+Visit a Waterfront Market|⚓|60|e|Shopping by the water.|Find a waterfront market;Browse the stalls;Try a local snack;Watch the boats|
+Try a Beginner Climbing Wall|🧗‍♀️|45|e|Easy routes, big smiles.|Find a beginner wall;Get harnessed;Climb an easy route;Try one harder|
+Have a Gelato Crawl|🍨|60|e|Three shops, three scoops.|Pick three gelato shops;Order one scoop at each;Compare flavors;Crown the best|
+Join a Photography Meetup|📷|90|e|Learn photos with others.|Find a local meetup;Bring your phone or camera;Shoot together;Share your favorite shot|
+Go to a Pottery Market|🏺|45|e|Handmade bowls and mugs.|Find a pottery market;Browse the stalls;Ask how a piece was made;Pick one favorite|
+Visit a Nature Reserve|🦌|120|m|Wildlife in its home.|Check visiting rules;Pack water;Walk the marked trails;Spot three animals|Water
+Try a Volleyball Game|🏐|60|e|Bump, set, spike.|Find a court or beach;Gather players;Learn the basics;Play a match|Ball
+Have a Cafe Games Night|🌙|90|e|Cozy cafe hangout with friends.|Pick a calm cafe;Invite friends;Order warm drinks;Play a card game|Cards
