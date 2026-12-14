@@ -8,8 +8,14 @@ struct PickForMeApp: App {
     @AppStorage(AppAppearance.storageKey) private var appearance: AppAppearance = .system
 
     init() {
-        let isUITesting = ProcessInfo.processInfo.arguments.contains("-uiTesting")
-        container = PersistenceManager.makeContainer(inMemory: isUITesting)
+        let arguments = ProcessInfo.processInfo.arguments
+        let inMemory = arguments.contains("-uiTesting") || arguments.contains("-demoScreen")
+        container = PersistenceManager.makeContainer(inMemory: inMemory)
+        #if DEBUG
+        let coordinator = AppCoordinator()
+        DemoMode.prepare(container: container, coordinator: coordinator)
+        _coordinator = State(initialValue: coordinator)
+        #endif
     }
 
     var body: some Scene {
