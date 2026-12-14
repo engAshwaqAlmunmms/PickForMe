@@ -1,8 +1,87 @@
-# 🎡 Pick for Me
+<p align="center">
+  <img src="docs/icon.png" width="128" alt="Pick for Me app icon">
+</p>
 
-**Less Thinking. More Living!**
+<h1 align="center">🎡 Pick for Me</h1>
 
-Pick for Me is a playful iOS app that helps you decide what to do today. Choose **At Home**, **Go Out** or **Surprise Me**, spin a colorful wheel, and get an activity with a small mission to start right away.
+<p align="center"><b>Less Thinking. More Living!</b><br>تفكير أقل… وحياة أكثر!</p>
+
+<p align="center">
+  iOS 17+ · SwiftUI · SwiftData · English & العربية · Light & Dark
+</p>
+
+---
+
+### Bored? Can't decide? Let the wheel decide! 🎉
+
+Stuck on the couch scrolling with no idea what to do today? **Pick for Me** turns "I don't know…" into **"Let's go!"** in one spin.
+
+Choose **At Home 🏠**, **Go Out 🌎** or **Surprise Me ✨**. Then hit **SPIN** and watch a bright wheel whirl, slow down and land on your next activity. There's confetti 🎊 and a **mini mission** so you can start right away.
+
+- 🎡 **A wheel that's actually fun.** It spins smoothly, the pointer lands exactly on the winner, and you feel the stop with haptics.
+- ♾️ **Ideas that never run out.** 300+ hand-picked activities, plus a generator with 480+ fresh ideas. Bake banana bread, go on a sunset walk, find the best shawarma in town… there's always something new.
+- ✏️ **Make it yours.** Add your own activities with your own emoji, steps and duration.
+- 🕘 **Track your adventures.** Every pick is saved, so you can see what you've done and what's still waiting.
+- 🌍🌙 **Arabic and English, light and dark.**
+
+**Less scrolling. More doing. Spin it! 🎡**
+
+---
+
+<div dir="rtl">
+
+### زهقان؟ محتار؟ خلّ العجلة تقرر عنك! 🎉
+
+قاعد على الكنب تقلّب الجوال وما تدري وش تسوي اليوم؟ **Pick for Me** يحوّل "ما أدري…" إلى **"يلا!"** بلفّة وحدة.
+
+اختر **في البيت 🏠** أو **برّا البيت 🌎** أو **فاجئني ✨**، واضغط **دوّر**، وتابع العجلة الملوّنة وهي تلف وتهدّي لين توقف على نشاطك الجاي. وبعدها يطلع لك احتفال 🎊 و**مهمة صغيرة** تبدأ فيها على طول.
+
+- 🎡 **عجلة ممتعة فعلًا:** تلف بنعومة، وتوقف بالضبط على النشاط الفائز، وتحس بوقفتها مع الاهتزاز.
+- ♾️ **أفكار ما تخلص:** أكثر من 300 نشاط مختار، ومعها أكثر من 480 فكرة جديدة تتولد لك. اخبز كيكة موز، اطلع تمشّى وقت الغروب، دوّر على أحلى شاورما في المدينة… دايمًا فيه شي جديد.
+- ✏️ **خلّه على ذوقك:** أضف أنشطتك الخاصة بإيموجي وخطوات ومدة من اختيارك.
+- 🕘 **تابع مغامراتك:** كل اختيار ينحفظ، وتشوف وش خلصت ووش باقي.
+- 🌍🌙 **عربي وإنجليزي، فاتح وداكن.**
+
+**تفكير أقل، وحياة أكثر. دوّرها! 🎡**
+
+</div>
+
+---
+
+## Screenshots
+
+**English · Light**
+
+| Home | Wheel | Result | Details | History | Manage |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| <img src="docs/screenshots/en-light-home.jpg" width="180"> | <img src="docs/screenshots/en-light-wheel.jpg" width="180"> | <img src="docs/screenshots/en-light-result.jpg" width="180"> | <img src="docs/screenshots/en-light-details.jpg" width="180"> | <img src="docs/screenshots/en-light-history.jpg" width="180"> | <img src="docs/screenshots/en-light-manage.jpg" width="180"> |
+
+<div dir="rtl">
+
+**العربية · داكن**
+
+</div>
+
+| الرئيسية | العجلة | النتيجة | التفاصيل | السجل | الإدارة |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| <img src="docs/screenshots/ar-dark-home.jpg" width="180"> | <img src="docs/screenshots/ar-dark-wheel.jpg" width="180"> | <img src="docs/screenshots/ar-dark-result.jpg" width="180"> | <img src="docs/screenshots/ar-dark-details.jpg" width="180"> | <img src="docs/screenshots/ar-dark-history.jpg" width="180"> | <img src="docs/screenshots/ar-dark-manage.jpg" width="180"> |
+
+<details>
+<summary><b>More: English · Dark and العربية · Light</b></summary>
+
+**English · Dark**
+
+| Home | Wheel | Result | Details | History | Manage |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| <img src="docs/screenshots/en-dark-home.jpg" width="180"> | <img src="docs/screenshots/en-dark-wheel.jpg" width="180"> | <img src="docs/screenshots/en-dark-result.jpg" width="180"> | <img src="docs/screenshots/en-dark-details.jpg" width="180"> | <img src="docs/screenshots/en-dark-history.jpg" width="180"> | <img src="docs/screenshots/en-dark-manage.jpg" width="180"> |
+
+**العربية · فاتح**
+
+| الرئيسية | العجلة | النتيجة | التفاصيل | السجل | الإدارة |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| <img src="docs/screenshots/ar-light-home.jpg" width="180"> | <img src="docs/screenshots/ar-light-wheel.jpg" width="180"> | <img src="docs/screenshots/ar-light-result.jpg" width="180"> | <img src="docs/screenshots/ar-light-details.jpg" width="180"> | <img src="docs/screenshots/ar-light-history.jpg" width="180"> | <img src="docs/screenshots/ar-light-manage.jpg" width="180"> |
+
+</details>
 
 ## Features
 
@@ -23,6 +102,10 @@ Pick for Me is a playful iOS app that helps you decide what to do today. Choose 
 
 - Xcode 16 or later
 - iOS 17 or later
+
+## Regenerating the screenshots
+
+The screenshots above come from a real iPhone simulator. To refresh them, run the **Screenshots** workflow in GitHub Actions. It captures every screen in both languages and both appearances, and publishes them to the `screenshots-output` branch.
 
 ## Getting started
 
@@ -83,3 +166,6 @@ Each feature was built on its own branch, and each branch has its own pull reque
 | `feature/polish-and-tests` | Accessibility, settings, more tests |
 | `feature/dark-mode` | Adaptive colors and an Appearance setting |
 | `feature/arabic-localization` | Arabic for the interface, activities and ideas, a Language button, RTL |
+| `fix/ui-polish` | Fixes found in the first simulator screenshots |
+| `feature/screenshots` | Debug demo mode and the screenshot workflow |
+| `feature/remove-wheel-toggle` | Simpler Manage screen and an "Add Your Own Activity" button |
