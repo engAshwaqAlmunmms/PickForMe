@@ -48,6 +48,15 @@ PickForMeTests/           # Unit tests
 Scripts/                  # Activity library sources and JSON generator
 ```
 
+## How the wheel picks
+
+1. `DeckComposer` chooses up to 8 activities for the round. It never repeats an activity, gives activities you picked recently a rest, splits Surprise Me evenly, and mixes in endless ideas when that setting is on.
+2. `SpinEngine` picks the winner at random first.
+3. `WheelGeometry` works out the exact stopping angle so the pointer lands inside the winning slice. It adds 5 to 7 full turns, and the wheel always spins forward.
+4. The view animates to that angle with an ease-out curve, then the app shows the result and saves it to History.
+
+Unit tests check across thousands of random spins that the pointer always lands on the chosen activity.
+
 ## Editing the default activity library
 
 The built-in activities are kept in `Scripts/activities_at_home.txt` and `Scripts/activities_go_out.txt`, one activity per line. After editing them, regenerate the JSON:
