@@ -64,20 +64,11 @@ final class ManageActivitiesViewModel {
             .map(\.activity)
     }
 
-    func enabledCount(_ activities: [Activity], category: ActivityCategory) -> Int {
-        activities.filter { $0.category == category && $0.isEnabled }.count
-    }
-
     func confirmDeletion(context: ModelContext) {
         guard let activity = pendingDeletion else { return }
         context.delete(activity)
         try? context.save()
         pendingDeletion = nil
-    }
-
-    func setAll(_ activities: [Activity], enabled: Bool, context: ModelContext) {
-        for activity in visible(activities) { activity.isEnabled = enabled }
-        try? context.save()
     }
 
     func restoreDefaults(context: ModelContext) {

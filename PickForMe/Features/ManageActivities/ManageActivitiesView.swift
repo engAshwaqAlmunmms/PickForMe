@@ -78,9 +78,14 @@ struct ManageActivitiesView: View {
                     .pickerStyle(.segmented)
                     .listRowBackground(Color.clear)
                     .listRowInsets(EdgeInsets())
-                    summary
-                        .listRowBackground(Color.clear)
-                        .listRowInsets(EdgeInsets(top: 8, leading: 0, bottom: 0, trailing: 0))
+                    Button {
+                        viewModel.isAdding = true
+                    } label: {
+                        Label("Add Your Own Activity", systemImage: "plus.circle.fill")
+                    }
+                    .buttonStyle(BigButtonStyle(color: AppColors.primary))
+                    .listRowBackground(Color.clear)
+                    .listRowInsets(EdgeInsets(top: 12, leading: 0, bottom: 4, trailing: 0))
                 }
 
                 Section {
@@ -124,14 +129,6 @@ struct ManageActivitiesView: View {
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
             .padding(.horizontal, AppSpacing.screenPadding)
-        }
-    }
-
-    private var summary: some View {
-        HStack(spacing: AppSpacing.s) {
-            Chip(text: String(localized: "\(viewModel.enabledCount(activities, category: .atHome)) on the wheel"), emoji: "🏠", color: AppColors.hotPink)
-            Chip(text: String(localized: "\(viewModel.enabledCount(activities, category: .goOut)) on the wheel"), emoji: "🌎", color: AppColors.cyan)
-            Spacer(minLength: 0)
         }
     }
 
@@ -193,22 +190,7 @@ struct ManageActivitiesView: View {
                     .font(AppTypography.headline)
             }
         }
-        ToolbarItemGroup(placement: .topBarTrailing) {
-            Menu {
-                Button {
-                    viewModel.setAll(activities, enabled: true, context: modelContext)
-                } label: {
-                    Label("Enable all shown", systemImage: "checkmark.circle")
-                }
-                Button {
-                    viewModel.setAll(activities, enabled: false, context: modelContext)
-                } label: {
-                    Label("Disable all shown", systemImage: "circle")
-                }
-            } label: {
-                Image(systemName: "ellipsis.circle")
-            }
-            .accessibilityLabel("More options")
+        ToolbarItem(placement: .topBarTrailing) {
             Button {
                 viewModel.isAdding = true
             } label: {
@@ -240,9 +222,9 @@ struct ManageActivitiesView: View {
     }
 }
 
-/// One activity in the Manage list, with an on/off switch for the wheel.
+/// One activity in the Manage list. Tap to edit; swipe to delete.
 struct ManageActivityRow: View {
-    @Bindable var activity: Activity
+    let activity: Activity
     let onEdit: () -> Void
 
     var body: some View {
@@ -267,19 +249,16 @@ struct ManageActivityRow: View {
                         .foregroundStyle(AppColors.textMuted)
                     }
                     Spacer(minLength: 0)
+                    Image(systemName: "chevron.forward")
+                        .font(.system(size: 14, weight: .bold))
+                        .foregroundStyle(AppColors.textMuted)
                 }
                 .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
             .accessibilityHint("Edit activity")
-
-            Toggle("On the wheel", isOn: $activity.isEnabled)
-                .labelsHidden()
-                .tint(AppColors.green)
-                .accessibilityLabel("\(item.title) on the wheel")
         }
         .padding(AppSpacing.m)
         .card(cornerRadius: AppSpacing.cornerSmall)
-        .opacity(activity.isEnabled ? 1 : 0.6)
     }
 }

@@ -11,7 +11,7 @@ Pick for Me is a playful iOS app that helps you decide what to do today. Choose 
 - ♾️ **Endless ideas**: 300+ built-in activities, plus a generator that keeps creating new ones.
 - 📋 **Result and details screens**: a mini mission, duration, difficulty, required items and steps.
 - 🕘 **History**: every pick is saved with a Completed or Not Completed status. Entries stay even if you delete the activity.
-- ✏️ **Manage activities**: add, edit, enable or disable, and delete activities, with an emoji picker. The wheel updates right away.
+- ✏️ **Manage activities**: add your own activities, edit and delete them, with an emoji picker. The wheel updates right away.
 - 🎉 Confetti, haptics, an optional spin sound with mute, and empty states.
 - 💾 Everything is stored on the device with **SwiftData**. No account and no backend.
 - 🌍 **English and Arabic**: the interface, all 305 activities and the endless ideas are translated, with a right-to-left layout in Arabic. The app follows the phone's language, and a **Language** button opens iOS Settings so you can pick the app's language.

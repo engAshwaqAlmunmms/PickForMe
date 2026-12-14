@@ -11,6 +11,8 @@ final class Activity {
     var categoryRaw: String
     var duration: Int
     var emoji: String
+    /// Kept so existing stores still open. The app no longer turns activities off:
+    /// every activity in the library is on the wheel.
     var isEnabled: Bool
     var instructions: [String]
     var requiredItems: [String]
