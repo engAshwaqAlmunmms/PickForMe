@@ -106,6 +106,7 @@ struct ActivityDetailsView: View {
                 .font(AppTypography.title2)
                 .foregroundStyle(AppColors.text)
             FlowChips(items: item.requiredItems)
+                .frame(maxWidth: .infinity, alignment: .leading)
         }
     }
 
@@ -203,7 +204,7 @@ struct FlowLayout: Layout {
         var widest: CGFloat = 0
         for subview in subviews {
             let size = subview.sizeThatFits(.unspecified)
-            if x > 0, x + size.width > maxWidth {
+            if x > 0, x + size.width > maxWidth + 0.5 {
                 y += rowHeight + spacing
                 x = 0
                 rowHeight = 0
@@ -221,7 +222,7 @@ struct FlowLayout: Layout {
         var rowHeight: CGFloat = 0
         for subview in subviews {
             let size = subview.sizeThatFits(.unspecified)
-            if x > bounds.minX, x + size.width > bounds.maxX {
+            if x > bounds.minX, x + size.width > bounds.maxX + 0.5 {
                 y += rowHeight + spacing
                 x = bounds.minX
                 rowHeight = 0

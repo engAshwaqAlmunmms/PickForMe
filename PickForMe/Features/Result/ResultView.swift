@@ -39,7 +39,8 @@ struct ResultView: View {
         VStack(spacing: AppSpacing.m) {
             Text("YOUR PICK IS…")
                 .font(AppTypography.headline)
-                .tracking(2)
+                // Letter spacing breaks Arabic letters apart, so only use it for Latin text.
+                .tracking(AppLanguage.isArabic ? 0 : 2)
                 .foregroundStyle(AppColors.secondary)
             ZStack {
                 StickerDecor(seed: 5)
