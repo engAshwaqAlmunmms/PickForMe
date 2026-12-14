@@ -8,7 +8,8 @@ struct WheelView: View {
     @AppStorage(SpinFeedback.soundEnabledKey) private var soundEnabled = true
     @AppStorage(AppSettings.endlessIdeasKey) private var endlessIdeas = true
 
-    @Query(filter: #Predicate<Activity> { $0.isEnabled }, sort: \Activity.title) private var activities: [Activity]
+    /// Every activity in the library goes on the wheel.
+    @Query(sort: \Activity.title) private var activities: [Activity]
     @Query(sort: \ActivityHistory.selectedAt, order: .reverse) private var history: [ActivityHistory]
 
     @State private var viewModel: WheelViewModel
