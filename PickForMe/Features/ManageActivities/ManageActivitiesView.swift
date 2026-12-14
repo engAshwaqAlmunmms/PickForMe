@@ -78,6 +78,14 @@ struct ManageActivitiesView: View {
                     .pickerStyle(.segmented)
                     .listRowBackground(Color.clear)
                     .listRowInsets(EdgeInsets())
+                    Button {
+                        viewModel.isAdding = true
+                    } label: {
+                        Label("Add Your Own Activity", systemImage: "plus.circle.fill")
+                    }
+                    .buttonStyle(BigButtonStyle(color: AppColors.primary))
+                    .listRowBackground(Color.clear)
+                    .listRowInsets(EdgeInsets(top: 12, leading: 0, bottom: 4, trailing: 0))
                 }
 
                 Section {

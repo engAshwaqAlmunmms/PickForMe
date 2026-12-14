@@ -41,6 +41,16 @@
         }
       }
     },
+    "Add Your Own Activity": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف نشاطك الخاص"
+          }
+        }
+      }
+    },
     "Add activity": {
       "localizations": {
         "ar": {
