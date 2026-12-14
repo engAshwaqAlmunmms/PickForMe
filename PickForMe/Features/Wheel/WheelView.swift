@@ -100,7 +100,7 @@ struct WheelView: View {
                 .frame(width: 84, height: 84)
                 .background(Circle().fill(Color.white))
                 .overlay(Circle().stroke(AppColors.yellow, lineWidth: 6))
-                .shadow(color: AppColors.text.opacity(0.25), radius: 8, y: 4)
+                .shadow(color: AppColors.shadow.opacity(0.25), radius: 8, y: 4)
         }
         .buttonStyle(.plain)
         .disabled(!viewModel.canSpin)

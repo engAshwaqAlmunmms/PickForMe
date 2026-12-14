@@ -38,7 +38,7 @@ struct StatusBadge: View {
     var body: some View {
         Text(isCompleted ? "Completed" : "Not Completed")
             .font(AppTypography.caption)
-            .foregroundStyle(isCompleted ? .white : AppColors.text)
+            .foregroundStyle(isCompleted ? .white : AppColors.ink)
             .padding(.horizontal, 8)
             .padding(.vertical, 5)
             .background(Capsule().fill(isCompleted ? AppColors.green : AppColors.yellow))

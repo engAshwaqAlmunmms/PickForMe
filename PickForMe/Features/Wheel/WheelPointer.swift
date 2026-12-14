@@ -7,7 +7,7 @@ struct WheelPointer: View {
             .fill(AppColors.text)
             .overlay(PointerShape().stroke(Color.white, lineWidth: 4))
             .frame(width: 38, height: 46)
-            .shadow(color: AppColors.text.opacity(0.3), radius: 4, y: 3)
+            .shadow(color: AppColors.shadow.opacity(0.3), radius: 4, y: 3)
             .overlay(
                 Circle()
                     .fill(AppColors.yellow)

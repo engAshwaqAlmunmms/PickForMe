@@ -36,7 +36,7 @@ struct CategoryCard: View {
             .background(
                 RoundedRectangle(cornerRadius: AppSpacing.cornerLarge, style: .continuous)
                     .fill(isSelected ? color : AppColors.card)
-                    .shadow(color: (isSelected ? color : AppColors.text).opacity(isSelected ? 0.35 : 0.08), radius: 12, y: 6)
+                    .shadow(color: (isSelected ? color : AppColors.shadow).opacity(isSelected ? 0.35 : 0.08), radius: 12, y: 6)
             )
             .overlay(
                 RoundedRectangle(cornerRadius: AppSpacing.cornerLarge, style: .continuous)
