@@ -1,0 +1,86 @@
+name: Screenshots
+
+on:
+  push:
+    branches: ["feature/screenshots"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  screenshots:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pick an iPhone simulator
+        id: sim
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          data = json.load(sys.stdin)["devices"]
+          runtimes = sorted((k for k in data if "iOS" in k), reverse=True)
+          for preferred in ("iPhone 16 Pro", "iPhone 16", "iPhone"):
+              for runtime in runtimes:
+                  for device in data[runtime]:
+                      if device["name"].startswith(preferred):
+                          print(device["udid"]); sys.exit(0)
+          sys.exit(1)
+          ')
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+
+      - name: Build the app
+        run: |
+          set -o pipefail
+          xcodebuild build \
+            -project PickForMe.xcodeproj \
+            -scheme PickForMe \
+            -configuration Debug \
+            -destination "id=${{ steps.sim.outputs.udid }}" \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO | tail -5
+
+      - name: Take screenshots
+        env:
+          UDID: ${{ steps.sim.outputs.udid }}
+        run: |
+          APP=build/Build/Products/Debug-iphonesimulator/PickForMe.app
+          BUNDLE=com.ashwaq.PickForMe
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 || true
+          xcrun simctl install "$UDID" "$APP"
+          mkdir -p shots
+          # Warm-up launch so the first real screenshot is not slowed down.
+          xcrun simctl launch "$UDID" "$BUNDLE" -demoScreen home; sleep 8; xcrun simctl terminate "$UDID" "$BUNDLE" || true
+          for lang in en ar; do
+            if [ "$lang" = "ar" ]; then LOCALE=ar_SA; else LOCALE=en_US; fi
+            for mode in light dark; do
+              xcrun simctl ui "$UDID" appearance "$mode"
+              for screen in home wheel result details history manage; do
+                xcrun simctl terminate "$UDID" "$BUNDLE" 2>/dev/null || true
+                xcrun simctl launch "$UDID" "$BUNDLE" -demoScreen "$screen" -AppleLanguages "($lang)" -AppleLocale "$LOCALE"
+                if [ "$screen" = "result" ]; then sleep 2.5; else sleep 5; fi
+                xcrun simctl io "$UDID" screenshot "shots/${lang}-${mode}-${screen}.png"
+              done
+            done
+          done
+          ls -la shots
+
+      - name: Publish screenshots to the screenshots-output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan screenshots-output
+          git rm -rf --cached . > /dev/null
+          git add shots
+          git commit -m "Screenshots from ${GITHUB_SHA::7}"
+          git push -f origin screenshots-output
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: shots
