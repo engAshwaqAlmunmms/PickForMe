@@ -29,9 +29,10 @@ struct RouteDestination: View {
         switch route {
         case .wheel(let mode):
             WheelView(mode: mode)
-        case .result(let item, _), .details(let item, _):
-            Text(item.displayTitle)
-                .font(AppTypography.title)
+        case .result(let item, let historyID):
+            ResultView(item: item, historyID: historyID)
+        case .details(let item, let historyID):
+            ActivityDetailsView(item: item, historyID: historyID, context: context)
         }
     }
 }
